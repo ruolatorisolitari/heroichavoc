@@ -7,6 +7,8 @@
 --    nel blocco YAML del sorgente (sostituisce la lista). Per un pezzo
 --    qualsiasi: ::: {.due-colonne} ... :::. Dentro le due colonne un salto
 --    pagina diventa un salto di colonna (in Google Docs era così).
+--    Nei capitoli su due colonne vanno 2 voci per colonna, 4 per pagina
+--    (`voci_per_colonna` nel blocco YAML per cambiarlo).
 --
 -- 2. Tabelle
 --    scritte qui invece che dal writer Typst di pandoc, per avere la
@@ -33,12 +35,29 @@ local function is_typst()
   return FORMAT:match 'typst'
 end
 
-local function two_columns(content)
+-- `per_col`: nei bestiari, quante voci (i titoli del livello più alto
+-- dentro le colonne) stanno in una colonna; poi si va a capo colonna, così
+-- ogni pagina ha 4 voci. Un salto esplicito nel sorgente ricomincia il conto.
+local function two_columns(content, per_col)
   local blocks = { pandoc.RawBlock('typst', '#columns(2, gutter: ' .. GUTTER .. ')[') }
+  local level
+  if per_col then
+    for _, b in ipairs(content) do
+      if b.t == 'Header' and (not level or b.level < level) then level = b.level end
+    end
+  end
+  local n = 0
   for _, b in ipairs(content) do
     if b.t == 'RawBlock' and b.format == 'typst' and b.text:match('^#pagebreak') then
       table.insert(blocks, pandoc.RawBlock('typst', '#colbreak(weak: true)'))
+      n = 0
     else
+      if level and b.t == 'Header' and b.level == level then
+        if n > 0 and n % per_col == 0 then
+          table.insert(blocks, pandoc.RawBlock('typst', '#colbreak(weak: true)'))
+        end
+        n = n + 1
+      end
       table.insert(blocks, b)
     end
   end
@@ -61,10 +80,14 @@ local function chapters_two_columns(doc)
       names[pandoc.utils.stringify(v)] = true
     end
   end
+  local per_col = 2
+  if doc.meta.voci_per_colonna then
+    per_col = tonumber(pandoc.utils.stringify(doc.meta.voci_per_colonna)) or 2
+  end
   local out, buf, inside = {}, nil, false
   local function flush()
     if buf then
-      for _, b in ipairs(two_columns(buf)) do table.insert(out, b) end
+      for _, b in ipairs(two_columns(buf, per_col)) do table.insert(out, b) end
       buf = nil
     end
   end
@@ -235,10 +258,47 @@ local function Figure(el)
   if b.t == 'Plain' or b.t == 'Para' then return illustration(lone_image(b)) end
 end
 
+-- 4. Paragrafi interi
+--    I paragrafi elencati in impaginazione/libri/<id>.interi (una chiave per
+--    riga, scritta da strumenti/rifinisci.py) non si spezzano tra due pagine.
+--    La chiave sono le prime 40 lettere e cifre ASCII del paragrafo, in
+--    minuscolo.
+
+local function key_of(text)
+  return text:lower():gsub('[^0-9a-z]', ''):sub(1, 40)
+end
+
+local function keep_whole(doc)
+  local src = PANDOC_STATE.input_files[1]
+  if not src then return nil end
+  local dir = pandoc.path.directory(src)
+  local stem = pandoc.path.split_extension(pandoc.path.filename(src))
+  local f = io.open(pandoc.path.join { dir, '..', '..', 'impaginazione', 'libri', stem .. '.interi' })
+  if not f then return nil end
+  local keys = {}
+  for line in f:lines() do
+    if line ~= '' then keys[line] = true end
+  end
+  f:close()
+  local out = {}
+  for _, b in ipairs(doc.blocks) do
+    if b.t == 'Para' and keys[key_of(pandoc.utils.stringify(b))] then
+      table.insert(out, pandoc.RawBlock('typst', '#par-intero['))
+      table.insert(out, b)
+      table.insert(out, pandoc.RawBlock('typst', ']'))
+    else
+      table.insert(out, b)
+    end
+  end
+  doc.blocks = out
+  return doc
+end
+
 -- Ordine: prima le illustrazioni, le tabelle e i blocchi ::: {.due-colonne}, poi i capitoli
 -- su due colonne.
 return {
   { Para = Para, Plain = Para, Figure = Figure },
   { Table = Table, Div = function(el) if is_typst() then return div_two_columns(el) end end },
+  { Pandoc = function(doc) if is_typst() then return keep_whole(doc) end end },
   { Pandoc = function(doc) if is_typst() then return chapters_two_columns(doc) end end },
 }

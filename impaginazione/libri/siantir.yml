@@ -21,5 +21,4 @@ license: |
 options:
   version: "1.0"
   title_line: true
-  contents_spacing: 1.6pt     # 21 capitoli: voci più strette per tenere i crediti sulla pagina
   title_lines: ["Síantír", "le Isole di Nebbia"]

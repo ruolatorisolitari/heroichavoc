@@ -110,6 +110,18 @@ md-typst-book build --print impaginazione/libri/arcanastrum.yml
 md-typst-book build impaginazione/libri/arcanastrum.yml -o /tmp/arcanastrum.pdf
 ```
 
+Prima di consegnare un provino, compila con:
+
+```sh
+python3 strumenti/rifinisci.py impaginazione/libri/siantir.yml
+```
+
+Compila come `md-typst-book build` e in più cerca nel PDF i paragrafi
+spezzati tra due pagine con meno di 3 righe da una delle due parti; li
+segna in `impaginazione/libri/<id>.interi` (va nel commit) e ricompila
+finché non ne resta nessuno. Dopo una modifica al testo, `--da-capo`
+riparte da un elenco vuoto.
+
 Riferimento completo delle chiavi del file libro:
 [docs/book-file.md](https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md).
 Le più usate qui: `credits` (obbligatori nella pratica: ogni volume
@@ -172,6 +184,21 @@ Convenzioni del Markdown che il tema riconosce (`temi/havoc/filter.lua`):
 - L'allineamento delle colonne delle tabelle viene dal sorgente (`:---:`
   centrato, il resto a sinistra).
 
+### Regole di impaginazione
+
+Valgono per tutti i titoli, senza interventi a mano:
+
+- Il sommario sta su una pagina sola con crediti e licenza: se le voci sono
+  troppe si stringono, prima l'interlinea e poi il corpo.
+- Niente righe isolate né pezzi di paragrafo di meno di 3 righe in fondo o
+  in cima alla pagina (righe isolate: Typst; pezzi di due righe:
+  `strumenti/rifinisci.py`).
+- Una voce di elenco non si spezza mai; un elenco fino a 6 voci
+  (`list_keep_items`), come la scheda di una creatura, sta tutto sulla
+  stessa pagina.
+- Bestiario su due colonne: 2 voci per colonna, 4 per pagina
+  (`voci_per_colonna` nel blocco YAML del sorgente per cambiarlo).
+
 ### Illustrazioni
 
 Le misure vengono da Bjornfell 1.0. Ogni formato è una classe
@@ -206,7 +233,7 @@ copertine (`cover`).
   dell'edizione digitale, senza illustrazioni, e tra parentesi quelle del
   PDF pubblicato con le illustrazioni: Heroic Havoc 83 (88), Sovereign
   Havoc 99, Marches Havoc 36, Arcanastrum 46 (77), Bjornfell 83 (89),
-  Síantír 75, Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
+  Síantír 76, Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
   Nalshaghrik 40 (41). Il testo di Bjornfell cade sulle stesse linee di
   base dell'originale.
 - La Foresta Incantata viene dall'edizione 1.0 (cartella `markdown/` del
