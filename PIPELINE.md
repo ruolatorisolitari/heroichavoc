@@ -71,10 +71,14 @@ Markdown di pandoc. Convenzioni:
   tabelle normali.
 - `{{< pagebreak >}}` su una riga sola: salto pagina. `::: {.keep}` ... `:::`:
   contenuto tenuto sulla stessa pagina.
-- Immagini: `![didascalia](../../impaginazione/arte/<id>/file.png)`, oppure
-  meglio come tavole nel file libro (`plates`), così il Markdown resta pulito.
+- Illustrazioni: `![](../../impaginazione/arte/<id>/file.png){.formato}`, da
+  sole in un paragrafo. Il formato decide la composizione (sezione 6,
+  "Illustrazioni"). Un'immagine senza formato resta com'è, adattata alla
+  colonna.
 - Dove un'illustrazione dell'edizione originale manca, il segnaposto è
   `<!-- illustrazione: imageN -->`.
+- Una riga vuota prima di ogni titolo `#`: senza, pandoc lo legge come testo
+  del paragrafo sopra (in Síantír sei capitoli sparivano così).
 
 Un testo che arriva da Google Docs (File > Scarica > Markdown) si ripulisce
 con:
@@ -152,7 +156,8 @@ Font, tutti OFL, in `temi/havoc/fonts/`: Alegreya (istanze statiche
 ricavate dal font variabile di Google Fonts), Jolly Lodger, Almendra SC.
 
 Opzioni da usare nel file libro (`options:`): `version`, `date` (sul
-frontespizio), `title_line`, `title_fit` (titolo e sottotitolo larghi uguali,
+frontespizio), `title_line`, `title_lines` (titolo lungo su due righe, come
+Síantír), `title_fit` (titolo e sottotitolo larghi uguali,
 come Heroic Havoc 1.6), `chapter_break: false` quando i salti pagina sono
 nel sorgente (testi venuti da Google Docs), `credits: none`,
 `table_small_from` (da quante colonne le tabelle scendono a 8 pt). Le altre
@@ -167,11 +172,37 @@ Convenzioni del Markdown che il tema riconosce (`temi/havoc/filter.lua`):
 - L'allineamento delle colonne delle tabelle viene dal sorgente (`:---:`
   centrato, il resto a sinistra).
 
+### Illustrazioni
+
+Le misure vengono da Bjornfell 1.0. Ogni formato è una classe
+sull'immagine nel sorgente:
+
+| Formato | Composizione | Pixel del file |
+| --- | --- | --- |
+| `.banner` | scena a tutta colonna, 339 x 194 pt (7:4), tra i paragrafi | 1792 x 1024 |
+| `.vignetta` | tondo centrato da 185 pt (`vignetta_size`), sfondo bianco | 1024 x 1024 |
+| `.tavola` | quadrato a tutta colonna su una pagina sua, col numero di pagina | 1536 x 1536 o più |
+| `.mappa` | pagina intera al vivo, senza numero | 1875 x 2775 (6,25 x 9,25 in a 300 dpi) |
+
+Prima che l'arte esista, ogni titolo tiene in `impaginazione/arte/<id>/`
+un elenco `illustrazioni.yml` (file, formato, posizione, soggetto, prompt)
+e i segnaposto generati da quell'elenco:
+
+```sh
+python3 strumenti/segnaposto.py impaginazione/arte/siantir/illustrazioni.yml
+```
+
+Lo script crea solo i file che mancano. Per mettere un'illustrazione vera
+basta salvarla con lo stesso nome (PNG) al posto del segnaposto e
+ricompilare. Le mappe al vivo toccano il margine interno: nell'edizione di
+stampa il controllo dei margini KDP le segnala, ed è atteso (l'arte al vivo
+può arrivare alla piega, il testo no).
+
 Un supplemento nuovo: `theme: havoc` con `subtitle` e `title_line: true`
 (ambientazione), oppure `theme: havoc-gazetteer` con
 `subtitle: "Un gazetteer per"`.
 
-Non ancora riprodotti: illustrazioni e mappe (sono nel Drive), la pagina
+Non ancora riprodotti: le illustrazioni e le mappe dei titoli pubblicati (sono nel Drive), la pagina
 con la mappa dopo il frontespizio dei gazetteer (si fa con `plates`), le
 copertine (`cover`).
 
@@ -184,11 +215,14 @@ copertine (`cover`).
   dell'edizione digitale, senza illustrazioni, e tra parentesi quelle del
   PDF pubblicato con le illustrazioni: Heroic Havoc 83 (88), Sovereign
   Havoc 99, Marches Havoc 36, Arcanastrum 46 (77), Bjornfell 83 (89),
-  Síantír 71, Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
+  Síantír 90 (con i segnaposto), Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
   Nalshaghrik 40 (41). Il testo di Bjornfell cade sulle stesse linee di
   base dell'originale.
 - La Foresta Incantata viene dall'edizione 1.0 (cartella `markdown/` del
   Drive, dicembre 2024), più recente della bozza di marzo 2024.
+- Síantír ha il primo provino con la veste di Bjornfell: 90 pagine, con 21
+  segnaposto (3 mappe, 5 scene, 8 tondi, 5 tavole; elenco in
+  `impaginazione/arte/siantir/illustrazioni.yml`) da riempire con l'arte.
 - Le illustrazioni, le mappe e le copertine sono ancora nel Drive
   (`Arcanastrum/`), non nel repo.
 

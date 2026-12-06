@@ -61,9 +61,19 @@
     _at(203pt, _fit(meta.title, tf, fit, stroke: 1.2pt))
     if meta.subtitle != none { _at(236pt, _fit(meta.subtitle, sf, fit, base: 22pt, stroke: 0.5pt)) }
   } else {
-    _at(203pt, text(font: tf, size: opt(o, "title_size", 72pt), meta.title))
-    if meta.subtitle != none { _at(259pt, text(font: sf, size: 22pt, meta.subtitle)) }
-    if opt(o, "title_line", false) { _at(307pt, text(font: tf, size: 40pt, "Heroic Havoc")) }
+    // `title_lines` (Síantír): titolo su due righe, la seconda in Jolly
+    // Lodger più piccolo; sottotitolo e "Heroic Havoc" scendono di conseguenza.
+    let lines = opt(o, "title_lines", none)
+    let dy = 0pt
+    if lines != none {
+      _at(203pt, text(font: tf, size: opt(o, "title_size", 72pt), lines.at(0)))
+      dy = opt(o, "title_second_gap", 50pt)
+      _at(203pt + dy, text(font: tf, size: opt(o, "title_second_size", 44pt), lines.at(1)))
+    } else {
+      _at(203pt, text(font: tf, size: opt(o, "title_size", 72pt), meta.title))
+    }
+    if meta.subtitle != none { _at(259pt + dy, text(font: sf, size: 22pt, meta.subtitle)) }
+    if opt(o, "title_line", false) { _at(307pt + dy, text(font: tf, size: 40pt, "Heroic Havoc")) }
   }
   let v = opt(o, "version", none)
   set text(size: 10pt)
@@ -117,6 +127,28 @@
     v(opt(o, "credits_foot", 4pt))
   }
 })
+
+// Illustrazioni (classi sulle immagini del sorgente, vedi filter.lua),
+// con le misure di Bjornfell 1.0: scena a tutta colonna (339 x 194 pt),
+// tondo da 175-185 pt, tavola quadrata a tutta colonna su una pagina sua,
+// mappa a pagina intera al vivo.
+#let ill-banner(path) = block(above: 14pt, below: 14pt, breakable: false, width: 100%,
+  image(path, width: 100%))
+
+#let ill-vignetta(path) = context block(above: 14pt, below: 14pt, breakable: false, width: 100%,
+  align(center, image(path, width: _opt.get().at("vignetta_size", default: 185pt))))
+
+#let ill-tavola(path) = {
+  pagebreak(weak: true)
+  block(width: 100%, height: 100%, breakable: false, align(center + horizon, image(path, width: 100%)))
+  pagebreak(weak: true)
+}
+
+#let ill-mappa(path) = {
+  pagebreak(weak: true)
+  page(header: none, footer: none, margin: 0pt,
+    image(path, width: 100%, height: 100%, fit: "cover"))
+}
 
 #let book(meta, body) = {
   setup(meta)

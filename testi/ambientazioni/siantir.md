@@ -1,5 +1,6 @@
 ---
 title: "Síantír, le Isole di Nebbia"
+due_colonne: [Creature di Síantír]
 frontespizio: |
   ## Un'ambientazione per
 
@@ -23,6 +24,8 @@ frontespizio: |
 *Síantír non ha subito la Grande Frattura di Arcanastrum. Ha il proprio confine instabile, più antico, che i suoi abitanti chiamano semplicemente l'Altrove: un mondo parallelo di cui i tumuli, i cerchi di pietra e certi laghi immobili sono soglie. Da lì vengono i canti che si sentono la notte, i cani neri dagli occhi rossi che attraversano le brughiere senza lasciare impronte, e le luci che danzano sopra le paludi per condurre i viandanti fuori strada.*
 
 *Per chi arriva da Arcanastrum, Síantír è una terra di meraviglie e di lutti: promette antiche magie, oro delle colline e patti con esseri più vecchi degli dei, ma pretende sempre un prezzo. E a Síantír, il prezzo non si negozia mai per intero in anticipo.*
+
+![](../../impaginazione/arte/siantir/banner-mare-nebbioso.png){.banner}
 
 A ovest dell'Arcipelago delle Ombre d'Argento, oltre le Isole Minori e il tratto d'acqua noto come Mare delle Ombre, si apre un'ulteriore distesa d'acqua che le mappe di Arcanastrum segnano ancora come vuota: il **Mare Nebbioso**. Chi lo attraversa, seguendo le rare rotte conosciute dai marinai di Dúnbrigh, raggiunge **Síantír**, un continente costiero frastagliato e un arcipelago di isole minori avvolte quasi perennemente dalla foschia.
 
@@ -101,6 +104,8 @@ Síantír è abitata da genti umane e da un ricco tessuto di popoli e creature l
 
 ***I Tumuli Silenti***: Sparsi per tutte le brughiere, questi tumuli erbosi nascondono soglie verso l'Altrove. Alcuni sono noti e rispettati dagli abitanti locali, altri restano nascosti finché qualcuno, per ignoranza o per avidità, non li disturba.
 
+![](../../impaginazione/arte/siantir/vignetta-tumuli.png){.vignetta}
+
 ## Le Colline Nebbiose
 
 ***Ard Ciar, il Villaggio delle Nebbie***: Arroccato sulle colline più a nord, dove la foschia non si dirada quasi mai, Ard Ciar vive nell'ombra di uno dei più grandi tumuli-soglia di Síantír, chiamato dagli abitanti semplicemente il Grande Sí.
@@ -121,9 +126,13 @@ Al largo della costa occidentale di Síantír, oltre acque agitate e notoriament
 
 ***Le Secche Cantanti***: Un tratto di mare basso e frastagliato dove il vento, filtrando tra le rocce sommerse, produce un canto che i marinai giurano essere opera dei Fomori superstiti, intenti a richiamare le navi verso gli scogli.
 
+![](../../impaginazione/arte/siantir/mappa-siantir.png){.mappa}
+
 # Dúnbrigh, la Città delle Maree
 
 Dúnbrigh sorge su una lingua di terra bassa che l'alta marea trasforma quasi in un'isola, collegata alla terraferma da una strada rialzata percorribile solo con la bassa marea. Questa particolarità, lungi dall'essere uno svantaggio, ha reso la città facilmente difendibile e ha dato origine al suo nome, che significa letteralmente "fortezza sulle acque".
+
+![](../../impaginazione/arte/siantir/banner-dunbrigh.png){.banner}
 
 ## Punti Notevoli
 
@@ -132,6 +141,8 @@ Dúnbrigh sorge su una lingua di terra bassa che l'alta marea trasforma quasi in
 * **Il Tempio delle Tre Fiamme**: Un santuario dedicato a Brigid, dove un fuoco sacro non si spegne da generazioni, mantenuto a turno da una confraternita di guardiane.
 * **Il Mercato delle Maree**: La piazza principale, allagata parzialmente durante l'alta marea, dove mercanti locali e forestieri trattano merci, incantesimi e favori con eguale disinvoltura.
 * **La Torre del Faro**: Costruita sulla punta più esposta della città, la torre guida le navi attraverso le secche e, secondo alcune leggende, funge anche da avamposto contro incursioni dall'Altrove durante le notti in cui il velo si assottiglia.
+
+![](../../impaginazione/arte/siantir/vignetta-tre-fiamme.png){.vignetta}
 
 ## Fazioni di Dúnbrigh
 
@@ -180,9 +191,13 @@ Il Concilio dei Tuath si riunisce nella Sala dei Clan e delibera per consenso, n
 | 11 | **Marinai in Cerca di Guida** - Un capitano cerca qualcuno disposto ad attraversare il Mare Nebbioso |
 | 12 | **Udienza al Concilio** - Gli eroi vengono convocati per rispondere di qualcosa, o per essere ricompensati |
 
+![](../../impaginazione/arte/siantir/mappa-dunbrigh.png){.mappa}
+
 # Cráglinn, il Cerchio di Pietra
 
 Cráglinn è poco più di un villaggio, ma la sua importanza per Síantír supera di gran lunga le sue dimensioni. Costruito attorno a un cerchio di undici pietre erette, alte quanto un uomo e coperte di incisioni che nessuno studioso è mai riuscito a leggere per intero, Cráglinn è il principale luogo di incontro sicuro tra i Tuath e il Buon Vicinato.
+
+![](../../impaginazione/arte/siantir/banner-craglinn.png){.banner}
 
 ## Punti Notevoli
 
@@ -225,6 +240,8 @@ Rappresentanti degli Aos Sí che si presentano regolarmente al Cerchio di Pietra
 
 Arroccato sulle colline più settentrionali di Síantír, Ard Ciar vive all'ombra del Grande Sí, uno dei tumuli-soglia più imponenti di tutto il continente. La nebbia, qui, non si dirada quasi mai, e gli abitanti hanno imparato a convivere con una visibilità ridotta e con la costante consapevolezza di vivere accanto a una porta verso l'Altrove.
 
+![](../../impaginazione/arte/siantir/banner-ard-ciar.png){.banner}
+
 ## Punti Notevoli
 
 * **Il Grande Sí**: Un'enorme collina artificiale coperta d'erba, con un unico ingresso di pietra sigillato da simboli druidici. Nessuno a memoria vivente vi è entrato volontariamente e ne è uscito con la mente intatta.
@@ -257,6 +274,8 @@ Un piccolo consiglio informale che governa Ard Ciar secondo tradizioni tramandat
 | 10 | **Voci dal Sentiero della Caccia** - Qualcuno giura di aver visto un cavaliere senza testa |
 | 11 | **Un Patto Sospetto** - Un abitante del villaggio sembra prosperare in modo innaturale |
 | 12 | **Il Velo si Assottiglia** - Segni inequivocabili indicano che la soglia è più instabile del solito |
+
+![](../../impaginazione/arte/siantir/mappa-grande-si.png){.mappa}
 
 # Il Grande Sí
 
@@ -324,9 +343,12 @@ Un'antica sentinella degli Aos Sí, legata al Grande Sí da un patto stipulato p
 * **Competenze Specializzate** Custodia Inflessibile (5), Magia dell'Altrove (4)
 * **Abilità Speciale**: finché si trova entro i confini del Giardino Sospeso, il Custode del Cuore non può essere realmente ucciso: ridotto a zero, si dissolve in nebbia e si riforma presso il calderone al termine della scena. Solo portando il calderone fuori dal Varco, oppure sciogliendo il patto che lo lega (una ricerca che puoi sviluppare come propria linea di avventura), è possibile liberarsene in modo permanente.
 
+![](../../impaginazione/arte/siantir/tavola-custode.png){.tavola}
+
 ## Nota per l'Uso
 
 Il Grande Sí funziona meglio come destinazione di una singola sessione intensa, non come dungeon da svuotare stanza per stanza. Il vero premio non è il bottino, ma la scelta finale: prendere il calderone significa violare un patto antico quanto Síantír stesso, con conseguenze che possono alimentare intere campagne successive (il velo che si assottiglia ulteriormente, il Buon Vicinato che ritira la propria tolleranza verso i Tuath, la Caccia Selvaggia che si fa più frequente).
+
 # Tecnologia e Usi
 
 Síantír non conosce macchine né civiltà perdute da riscoprire: la sua "tecnologia" è fatta di saperi tramandati oralmente, incisioni rituali e un solo materiale che il Buon Vicinato non può ignorare. Non è progresso nel senso in cui lo intenderebbe Arcanastrum: è un equilibrio negoziato ogni giorno tra i Tuath e ciò che vive oltre il Velo.
@@ -340,6 +362,8 @@ Il ferro, lavorato secondo un procedimento particolare che i fabbri di Síantír
 * **Anelli e Monili**: Indossare ferro freddo come gioiello è un'usanza diffusa tra chi lavora vicino ai tumuli o alle rovine di Carraig Dubh: protegge da un contatto accidentale con l'Altrove, ma rende anche chi lo indossa meno gradito agli occhi del Buon Vicinato in situazioni pacifiche, dove il ferro viene percepito come un'offesa implicita.
 
 Il paradosso del ferro freddo è che protegge tanto quanto isola: chi lo porta sempre addosso, per prudenza, spesso scopre che gli Aos Sí smettono semplicemente di avvicinarsi, in pace o in guerra che sia.
+
+![](../../impaginazione/arte/siantir/vignetta-ferro-freddo.png){.vignetta}
 
 ### Regola Opzionale: Colpo Definitivo
 
@@ -355,6 +379,8 @@ L'Ordine dei Druidi non produce oggetti quanto incisioni: simboli tracciati su p
 * **Pietre Incise**: Frammenti di pietra, come la Pietra del Patto (vedi *Artefatti*), incisi con simboli capaci di estendere temporaneamente una protezione o una garanzia di ospitalità anche lontano dal luogo che li ha generati.
 * **Marchi sulla Pelle**: Pratica più rara e più impegnativa, riservata a chi ha bisogno di una protezione costante e personale: incisioni rituali fatte direttamente sulla pelle, che invecchiano e sbiadiscono con chi le porta, richiedendo di essere periodicamente ritracciate da un druido.
 
+![](../../impaginazione/arte/siantir/vignetta-sigilli.png){.vignetta}
+
 ## Le Usanze Protettive
 
 Non tutta la "tecnologia" di Síantír richiede un fabbro o un druido. La maggior parte degli abitanti si affida a pratiche quotidiane, tramandate più per abitudine che per convinzione dichiarata, ma raramente abbandonate del tutto:
@@ -366,6 +392,7 @@ Non tutta la "tecnologia" di Síantír richiede un fabbro o un druido. La maggio
 ## Nota per l'Uso
 
 Nessuna di queste pratiche è garantita: funzionano quasi sempre, il che a Síantír vuol dire che funzionano abbastanza da essere prese sul serio, e abbastanza raramente da lasciare sempre un margine di dubbio. È in quel margine che nascono le avventure.
+
 # Fazioni e Politica
 
 Oltre alle fazioni locali già descritte per ciascun insediamento, due forze attraversano tutto il continente e ne influenzano gli equilibri.
@@ -377,6 +404,10 @@ Non una fazione nel senso tradizionale, quanto una presenza costante e mutevole:
 ## La Caccia Selvaggia
 
 Più un fenomeno che una fazione organizzata, la Caccia Selvaggia attraversa Síantír nelle notti in cui il velo si assottiglia, guidata da un cacciatore la cui identità cambia a seconda di chi racconta la leggenda. Chi la incontra sulla propria strada ha di rado scampo per la negoziazione: l'unica vera protezione è non trovarsi sul suo cammino.
+
+![](../../impaginazione/arte/siantir/banner-caccia-selvaggia.png){.banner}
+
+![](../../impaginazione/arte/siantir/tavola-pantheon.png){.tavola}
 
 # Religione e Mitologia
 
@@ -445,6 +476,7 @@ L'economia di Síantír è piccola e concentrata, ben diversa dalla rete di citt
 ***Scorta di Carovane***: Il trasporto di lana, ferro freddo e pellicce tra Dúnbrigh, Cráglinn e Ard Ciar attraversa brughiere non sempre sicure, offrendo lavoro costante a chi sa maneggiare un'arma.
 
 ***Commercianti di Doni dell'Altrove***: Un mestiere ambiguo, potenzialmente lucroso, che espone chi lo pratica sia alla legge incerta del Concilio sia all'attenzione, ben più concreta, del Buon Vicinato.
+
 # Artefatti
 
 Síantír non produce artefatti come li intende Arcanastrum: non ci sono forge Thranir né tecnologie perdute da riscoprire. Ciò che qui viene chiamato "manufatto" nasce quasi sempre da un contatto diretto con l'Altrove, un patto, un furto, o un dono mai del tutto disinteressato del Buon Vicinato. Possederne uno significa quasi sempre restare in debito con qualcosa che non dimentica.
@@ -455,11 +487,15 @@ Síantír non produce artefatti come li intende Arcanastrum: non ci sono forge T
 
 ***Descrizione***: Il calderone di pietra nera custodito nel Cuore del Grande Sí (vedi il capitolo *Il Grande Sí*), sempre freddo al tatto, mai vuoto quando qualcuno vi guarda dentro con una domanda sincera in mente. Chi beve dal calderone riceve un'intuizione immediata e vera su un problema che lo affligge, per quanto complesso. Il prezzo non è mai richiesto nell'istante del dono: si presenta più tardi, come un compito da assolvere per conto di qualcosa che il bevitore non ha mai visto in volto, e che non accetta rifiuti.
 
+![](../../impaginazione/arte/siantir/vignetta-calderone.png){.vignetta}
+
 ## La Pelle di Selkie
 
 ***Tipo***: Manufatto naturale.
 
 ***Descrizione***: Non un oggetto forgiato, ma la pelle stessa di un Selkie, abbandonata sulla riva per assumere forma umana. Chi la possiede può costringere il Selkie a cui appartiene a restare in forma umana, e in una certa misura a obbedirgli, finché la pelle non gli viene restituita o non la recupera con la forza. È un possesso comune tra i pescatori delle coste di Síantír, quasi sempre ottenuto senza il consenso di chi la pelle l'ha persa: il capitolo *Semi d'Avventura* affronta direttamente questo tema.
+
+![](../../impaginazione/arte/siantir/vignetta-selkie.png){.vignetta}
 
 ## Il Corno di Fomor
 
@@ -527,6 +563,8 @@ Oltre ai tre insediamenti e al Grande Sí, Síantír nasconde luoghi che nessuna
 
 ***Minacce Potenziali***: Fomori superstiti, crolli nei corridoi sommersi, correnti che si invertono senza preavviso intrappolando chi è entrato dal mare.
 
+![](../../impaginazione/arte/siantir/vignetta-carraig-dubh.png){.vignetta}
+
 ## Le Secche Cantanti
 
 ***Descrizione***: Un tratto di mare basso e frastagliato al largo di Carraig Dubh, dove il vento che filtra tra le rocce sommerse produce un canto che i marinai giurano essere opera dei Fomori superstiti, intenti a richiamare le navi verso gli scogli. Il Corno di Fomor (vedi *Artefatti*) proviene da un relitto recuperato proprio in queste acque. Nessuna nave di Dúnbrigh attraversa le Secche di notte, e persino di giorno i capitani più esperti preferiscono un'ora di rotta in più piuttosto che tagliare per il passaggio più breve.
@@ -548,6 +586,9 @@ Oltre ai tre insediamenti e al Grande Sí, Síantír nasconde luoghi che nessuna
 ## Nota per l'Uso
 
 Nessuna di queste aree ha bisogno di essere risolta o "ripulita": sono pensate per restare pericolose anche dopo una visita, pronte per essere riutilizzate in avventure successive.
+
+![](../../impaginazione/arte/siantir/tavola-avventurieri.png){.tavola}
+
 # Generatore di Personaggi
 
 Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, adattati all'ambientazione gaelica di Síantír. Le tabelle sottostanti includono razze, nomi, tratti e comportamenti coerenti con il mondo descritto nei capitoli precedenti.
@@ -740,6 +781,8 @@ Per determinare la lunghezza del percorso tra due luoghi, somma il valore dei du
 
 Il Grande Sí (vedi il capitolo omonimo) è un sito fisso, pensato per essere esplorato così com'è descritto. Ma le brughiere di Síantír nascondono molti altri tumuli minori, mai nominati, che questo generatore ti permette di creare al momento, quando la tua esplorazione ne fa incontrare uno.
 
+![](../../impaginazione/arte/siantir/vignetta-tumulo-soglia.png){.vignetta}
+
 Tira una manciata di d6. Il valore sulla faccia visibile corrisponde alla *Tipologia* dell'ambiente. Tira ulteriori d6 per determinare altre caratteristiche, se necessarie.
 
 | d6 | Tipologia Ambiente | Peculiarità | Num. Ingressi | Atmosfera | Evento |
@@ -824,6 +867,8 @@ Tira una manciata di d6 su un foglio per segnare i punti di interesse. Il valore
 | **Scoperta** | Un Oggetto Dimenticato | Una Voce su Síantír | Un Nome Utile | Una Mappa Imprecisa | Un Favore da Ricambiare | Un Segreto Locale |
 | **Esplorazione Libera** | Vicolo Secondario | Retrobottega | Cantina Nascosta | Sentiero verso i Campi | Ingresso Sul Retro | Angolo mai Notato Prima |
 
+![](../../impaginazione/arte/siantir/tavola-fintan.png){.tavola}
+
 # Creature Rare e Leggendarie
 
 A differenza delle creature che popolano brughiere, foreste e coste di Síantír, le tre presenze che seguono non sono specie, ma individui: unici, nominati, e capaci da soli di reggere un'intera sessione o un'intera campagna. Il **Custode del Cuore**, già descritto nel capitolo *Il Grande Sí*, appartiene a questa stessa categoria. Le due voci seguenti la completano.
@@ -860,6 +905,7 @@ Il Cacciatore appare a cavallo, avvolto in un mantello che sembra fatto della st
 ## Nota per l'Uso
 
 Queste tre creature (il Custode del Cuore, Fintan, il Cacciatore) non vanno pensate come nemici da bilanciare in un combattimento equo: sono presenze che superano la scala delle creature ordinarie di Síantír, pensate per essere incontrate poche volte in una campagna, e per lasciare un segno quando accade. Sei incoraggiato ad adattarne stile e conseguenze alle tue esigenze narrative più che a trattarle come semplici blocchi di statistiche da sconfiggere.
+
 # Incontri
 
 Le tabelle di Dúnbrigh, Cráglinn e Ard Ciar, nei rispettivi capitoli, coprono gli incontri urbani. Quella che segue copre le terre selvagge di Síantír, segmentata per zona geografica.
@@ -883,6 +929,9 @@ Tira 2d6 e consulta la colonna corrispondente alla zona in cui si trova il tuo g
 ## Nota per l'Uso
 
 Le voci di questa tabella danno per scontato che tu conosca i capitoli *Creature Rare e Leggendarie*, *Il Grande Sí* e *Aree Inesplorate*: molte di esse funzionano meglio come indizio o presagio che come scontro immediato, specialmente ai due estremi della tabella.
+
+![](../../impaginazione/arte/siantir/tavola-aos-si.png){.tavola}
+
 # Creature di Síantír
 
 *Le creature uniche e leggendarie (il Custode del Cuore, Fintan, il Cacciatore) hanno le proprie schede nel capitolo* Creature Rare e Leggendarie*, e non sono ripetute qui.*

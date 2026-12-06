@@ -16,6 +16,16 @@
 --    Una tabella fino a table_keep_rows righe non si spezza tra due pagine
 --    (gli originali le tengono intere). Lo stile (corpo, righe alterne,
 --    spaziatura) sta in theme.typ e nelle opzioni table_*.
+--
+-- 3. Illustrazioni
+--    Un'immagine da sola in un paragrafo, con una classe di formato, è
+--    composta come negli originali (Bjornfell 1.0) dalle funzioni ill-*
+--    di theme.typ:
+--      ![](../../impaginazione/arte/<id>/x.png){.banner}    scena a tutta colonna, 7:4
+--      ![](../../impaginazione/arte/<id>/x.png){.vignetta}  tondo centrato tra i paragrafi
+--      ![](../../impaginazione/arte/<id>/x.png){.tavola}    quadrato su una pagina sua, col numero
+--      ![](../../impaginazione/arte/<id>/x.png){.mappa}     pagina intera al vivo, senza numero
+--    Senza classe l'immagine resta com'è (adattata alla colonna).
 
 local GUTTER = '18pt'
 
@@ -190,9 +200,45 @@ function Table(tbl)
   return pandoc.RawBlock('typst', table.concat(out, '\n'))
 end
 
--- Ordine: prima le tabelle e i blocchi ::: {.due-colonne}, poi i capitoli
+local FORMATS = { banner = true, vignetta = true, tavola = true, mappa = true }
+
+local function lone_image(el)
+  local img
+  for _, x in ipairs(el.content) do
+    if x.t == 'Image' and not img then
+      img = x
+    elseif x.t ~= 'Space' and x.t ~= 'SoftBreak' then
+      return nil
+    end
+  end
+  return img
+end
+
+local function illustration(img)
+  if not img then return nil end
+  for _, c in ipairs(img.classes) do
+    if FORMATS[c] then
+      local src = img.src:gsub('\\', '\\\\'):gsub('"', '\\"')
+      return pandoc.RawBlock('typst', '#ill-' .. c .. '("' .. src .. '")')
+    end
+  end
+  return nil
+end
+
+local function Para(el)
+  if is_typst() then return illustration(lone_image(el)) end
+end
+
+local function Figure(el)
+  if not is_typst() or #el.content ~= 1 then return nil end
+  local b = el.content[1]
+  if b.t == 'Plain' or b.t == 'Para' then return illustration(lone_image(b)) end
+end
+
+-- Ordine: prima le illustrazioni, le tabelle e i blocchi ::: {.due-colonne}, poi i capitoli
 -- su due colonne.
 return {
+  { Para = Para, Plain = Para, Figure = Figure },
   { Table = Table, Div = function(el) if is_typst() then return div_two_columns(el) end end },
   { Pandoc = function(doc) if is_typst() then return chapters_two_columns(doc) end end },
 }

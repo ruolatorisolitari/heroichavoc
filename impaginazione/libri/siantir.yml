@@ -11,8 +11,7 @@ theme: havoc
 trim: [6in, 9in]
 bleed: 0.125in
 credits: |
-  Testi: Roberto Bisceglie.
-  Mappa: da realizzare.
+  Testi: Roberto Bisceglie. Mappe e illustrazioni: da realizzare.
 license: |
   Quest'opera è rilasciata con licenza Creative Commons Attribuzione -
   Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).
@@ -21,3 +20,5 @@ license: |
 options:
   version: "1.0"
   title_line: true
+  contents_spacing: 1.6pt     # 21 capitoli: voci più strette per tenere i crediti sulla pagina
+  title_lines: ["Síantír", "le Isole di Nebbia"]
