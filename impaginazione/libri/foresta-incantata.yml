@@ -1,21 +1,23 @@
 # File libro di md-typst-book: uno per titolo. Riferimento delle chiavi:
 # https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md
 title: La Foresta Incantata
-subtitle: Un gazetteer per Heroic Havoc
+subtitle: "Un gazetteer per"
 author: Roberto Bisceglie
 year: 2024
 lang: it
 source: ../../testi/gazetteer/foresta-incantata.md
 themes: [../temi]
-theme: havoc
+theme: havoc-gazetteer
 trim: [6in, 9in]
 bleed: 0.125in
 credits: |
   Testi: Roberto Bisceglie.
   Mappa: BICrumw.
-  Illustrazioni: da indicare.
 license: |
   Quest'opera è rilasciata con licenza Creative Commons Attribuzione -
   Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).
   Per leggere una copia della licenza visita
   creativecommons.org/licenses/by-sa/4.0/.
+options:
+  version: "1.0"
+  date: "2024-09-17"

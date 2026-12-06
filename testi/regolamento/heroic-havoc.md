@@ -780,8 +780,6 @@ Quando richiesto dalla tabella dei tesori tira 2d6 sulla tabella sottostante per
 
 {{< pagebreak >}}
 
-::: {.due-colonne}
-
 # Creature
 
 ### Aeronix
@@ -1732,7 +1730,6 @@ Creatura simile a un uomo delle nevi, con forza sovrumana.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Brina Artica (3), Urla Gelide (2)
 
-:::
 
 {{< pagebreak >}}
 
