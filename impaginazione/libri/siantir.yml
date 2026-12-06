@@ -21,3 +21,4 @@ license: |
 options:
   version: "1.0"
   title_line: true
+  title_lines: ["Síantír", "le Isole di Nebbia"]
