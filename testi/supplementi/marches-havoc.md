@@ -1,8 +1,10 @@
-# Marches Havoc
+---
+title: "Marches Havoc"
+frontespizio: |
+  ## Giocare campagne in Heroic Havoc
 
-## Giocare campagne in Heroic Havoc
-
-versione 0.3 (bozza)
+  versione 0.3 (bozza)
+---
 
 # Introduzione
 

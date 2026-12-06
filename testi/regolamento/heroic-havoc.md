@@ -1,60 +1,14 @@
-# 
+---
+title: "Heroic Havoc"
+frontespizio: |
+  ## Gioco d’avventura fantasy
 
-# Heroic Havoc
+  versione 1.6
 
-## **Gioco d’avventura fantasy**
+  2024-10-03
 
-versione 1.6
-
-2024-10-03
-
-![][image1]
-
-# Sommario
-
-[**Introduzione	5**](#introduzione)
-
-[**Crea un Eroe	6**](#crea-un-eroe)
-
-[**Sei un…	7**](#sei-un…)
-
-[**Attributi	10**](#attributi)
-
-[**Competenze Specializzate	11**](#competenze-specializzate)
-
-[**Magia	15**](#magia)
-
-[**Azioni	20**](#azioni)
-
-[**Combattimento	21**](#combattimento)
-
-[**Fuga	21**](#fuga)
-
-[**Combattimento Multiplo	22**](#combattimento-multiplo)
-
-[**Utilizzare la FORTUNA nel Combattimento	22**](#utilizzare-la-fortuna-nel-combattimento)
-
-[**Guarigione	23**](#guarigione)
-
-[**Esperienza e Avanzamento	24**](#esperienza-e-avanzamento)
-
-[**Emporio	25**](#emporio)
-
-[**Avventurarsi	29**](#avventurarsi)
-
-[**Tesori	49**](#tesori)
-
-[**Creature	51**](#creature)
-
-[**Licenza	76**](#licenza)
-
-[**Appendice A: Giocare in gruppo	77**](#appendice-a:-giocare-in-gruppo)
-
-[**Appendice B: Domande Frequenti	78**](#appendice-b:-domande-frequenti)
-
-[**Appendice C:  L’ecosistema aperto di Heroic Havoc	85**](#appendice-c:-l’ecosistema-aperto-di-heroic-havoc)
-
-[**Appendice D: Registro delle Modifiche	87**](#appendice-d:-registro-delle-modifiche)
+  <!-- illustrazione: image1 -->
+---
 
 # Introduzione {#introduzione}
 
@@ -133,8 +87,6 @@ Tira un d66 (un d6 rappresenta le decine, l’altro le unità) per scoprire il t
 | 65 | **Fabbro Ambulante:** Ripara attrezzi ovunque lo chiamino. |
 | 66 | **Mercante di Antichità:** Trova e vende reliquie antiche. |
 
-# 
-
 # Attributi {#attributi}
 
 Determina i valori di ABILITÀ, TENACIA e FORTUNA nel seguente modo:
@@ -148,8 +100,6 @@ Questi punteggi iniziali sono cruciali. Sebbene possano fluttuare, di solito aum
 * **ABILITÀ** rappresenta il valore in combattimento, la destrezza e l'agilità.  
 * **TENACIA** riflette la tua salute e la forma fisica; se raggiunge lo zero, il tuo Eroe muore.  
 * **FORTUNA** indica la buona sorte dell’Eroe.
-
-# 
 
 # Competenze Specializzate {#competenze-specializzate}
 
@@ -184,8 +134,6 @@ Le *Competenze Specializzate* rappresentano campi di competenza specifici degli 
 |  | **5** | **Sopravvivenza** | Sapersi orientare, adattarsi ad ambienti selvaggi o pericolosi, foraggiare cibo, trovare rifugi sicuri, evitare pericoli naturali e rintracciare creature o individui in natura |
 |  | **6** | **Sotterfugio** | Ingannare il prossimo, imbastire truffe, saper vivere nei bassifondi |
 
-# 
-
 # Magia {#magia}
 
 Un eroe che possiede almeno un punto nella Competenza Specializzata **Magia** può lanciare incantesimi e magie.
@@ -195,8 +143,6 @@ Per ogni punto speso in *Magia*, altrettanti sono permanentemente sottratti al t
 Inoltre, lanciare incantesimi richiede fatica mentale e fisica. Ogni incantesimo lanciato, indipendentemente dal risultato, costerà un totale di punti di **TENACIA** pari a quanto indicato accanto all'incantesimo (da 1 a 4).
 
 L’Eroe ha un totale di Punti Magia pari al punteggio della competenza *Magia* x 3\. Questi punti possono essere spesi per selezionare incantesimi dalla lista di seguito. **La somma dei costi degli incantesimi scelti non può eccedere il totale di Punti Magia in possesso all’Eroe**.
-
-## 
 
 ## Lista degli Incantesimi
 
@@ -239,8 +185,6 @@ L’Eroe ha un totale di Punti Magia pari al punteggio della competenza *Magia* 
 | **65** | **Vincolo d'Anima (4):** Vincola temporaneamente l'anima di un individuo a un oggetto o a un luogo specifico. |
 | **66** | **Visione del Futuro (3):** Permette al lanciatore di vedere eventi futuri per una breve durata. |
 
-# 
-
 # Azioni {#azioni}
 
 In Heroic Havoc ci sono due modi possibili per determinare il successo di un'azione:
@@ -265,8 +209,6 @@ Il combattimento è un aspetto centrale del gioco. Ecco come funziona:
 
 Potresti avere l'opzione di fuggire da una battaglia se le cose si mettono male o sceglierla volontariamente. Tuttavia, la fuga comporta sempre una ferita automatica inflitta dal tuo avversario mentre scappi. Sottrai 2 punti di TENACIA dal tuo totale.
 
-# 
-
 # Combattimento Multiplo {#combattimento-multiplo}
 
 In alcune situazioni, potresti doverti confrontare con più nemici contemporaneamente. Puoi scegliere quale nemico attaccare all'inizio di ciascun Round d'Attacco. Il combattimento procede come descritto in precedenza, ma puoi infliggere danni solo al bersaglio che hai scelto.
@@ -282,15 +224,11 @@ Puoi **Testare la tua FORTUNA** per influenzare il numero di punti di TENACIA so
 
 Tutte le modifiche ai danni sono da considerarsi arrotondate per **difetto**.
 
-# 
-
 # Guarigione {#guarigione}
 
 * **ABILITÀ:** di solito non verrà influenzata negativamente; nel caso accadesse, puoi utilizzare una pozione di ABILITÀ o il Tocco Curativo per ripristinarne una parte. Si recupera completamente dopo una notte intera di riposo.  
 * **TENACIA**: si recupera parzialmente (4 punti) con il Tocco Curativo, con una notte di sonno indisturbato o mangiando una razione. Si recupera completamente con una settimana intera di riposo.  
 * **FORTUNA:** si recupera completamente con una pozione di FORTUNA (che aumenta anche il suo totale di 1 punto).
-
-# 
 
 # Esperienza e Avanzamento {#esperienza-e-avanzamento}
 
@@ -424,8 +362,6 @@ Se utilizzi Heroic Havoc per giocare in solitario, puoi seguire la seguente proc
 6. Se incontri un Dungeon, potresti decidere di entrarvi ed esplorarlo. Segui la procedura di generazione del Dungeon per stabilire cosa contiene.  
 7. Quando sei in dubbio, usa gli strumenti dell’Oracolo per determinare le risposte che normalmente porresti a un Game Master.  
 
-## 
-
 ## Esplorare le Lande
 
 Per creare una regione di lande inesplorate, tira una manciata di d6 su un foglio. Segna dove cade il dado.  Il valore sulla faccia visibile corrisponde alla *Tipologia* di Luogo appena tirato. Tira ulteriori d6 per determinare altre caratteristiche, se necessarie.
@@ -474,8 +410,6 @@ Inoltre, per determinare la caratteristica del percorso, consulta la seguente ta
 | 2-3 | 4-5 | 6-8 | 9-10 | 11-12 |
 | :---: | :---: | :---: | :---: | :---: |
 | Niente | Mulattiera | Tratturo | Strada battuta | Strada Lastricata |
-
-## 
 
 ## Esplorare i Dungeon
 
@@ -617,7 +551,7 @@ Hai a disposizione inoltre  diverse categorie aggiuntive  di Oracoli, uno per ci
 | **Parte del giorno** | Mattino |  | Pomeriggio |  | Sera | Notte |
 | **Stagione** | Primavera | Estate |  | Autunno |  | Inverno |
 
-### **Ispirazioni**
+### Ispirazioni
 
 Le ispirazioni possono essere invocate in questi casi:
 
@@ -626,7 +560,7 @@ Le ispirazioni possono essere invocate in questi casi:
 
 Le ispirazioni sono usate per suggerire una scoperta, un evento, un obiettivo del personaggio o una situazione. Combina i tiri su entrambe le seguenti tabelle per fornire un'azione e un soggetto. Quindi, interpreta il risultato in base al contesto della domanda e alla tua situazione attuale.
 
-### **Azione**
+### Azione
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -637,7 +571,7 @@ Le ispirazioni sono usate per suggerire una scoperta, un evento, un obiettivo de
 | **5** | Combattere | Negoziare | Camuffarsi | Proteggere | Creare illusioni | Comunicare |
 | **6** | Fuggire | Viaggiare | Aprire | Inseguire | Evocare  | Cambiare forma |
 
-### **Tema**
+### Tema
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -679,7 +613,7 @@ Le seguenti tabelle contengono parole casuali legate al tema del gioco e conteng
 
 La scintilla così tirata va interpretata a livello intuitivo rispetto al contesto del gioco. Ti aiuterà a rendere più viva e sorprendente la tua avventura\!
 
-### **Tabella 1**
+### Tabella 1
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -690,7 +624,7 @@ La scintilla così tirata va interpretata a livello intuitivo rispetto al contes
 | **5** | Bacchetta | Gemma | Amuleto | Calice | Lira | Cristallo |
 | **6** | Chiave | Statuetta | Catena | Tappeto | Piuma | Specchio |
 
-### **Tabella 2**
+### Tabella 2
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -701,9 +635,7 @@ La scintilla così tirata va interpretata a livello intuitivo rispetto al contes
 | **5** | Diadema | Tenda | Sigillo | Coltello | Runa | Cappa |
 | **6** | Bracciale | Vestito | Aquila | Roccia | Clessidra | Fuso |
 
-### 
-
-### **Tabella 3**
+### Tabella 3
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -714,7 +646,7 @@ La scintilla così tirata va interpretata a livello intuitivo rispetto al contes
 | **5** | Sacco | Torre | Buio | Pantalone | Polvere | Stendardo |
 | **6** | Coperta | Cono | Noce | Ossa | Tunica | Inchiostro |
 
-### **Tabella 4**
+### Tabella 4
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -725,9 +657,7 @@ La scintilla così tirata va interpretata a livello intuitivo rispetto al contes
 | **5** | Libro | Collana | Serratura | Onda | Trappola | Bandito |
 | **6** | Ruota | Taverna | Sfera | Orso | Pugnale da lancio | Cane |
 
-### 
-
-### **Tabella 5**
+### Tabella 5
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -738,7 +668,7 @@ La scintilla così tirata va interpretata a livello intuitivo rispetto al contes
 | **5** | Fulmine | Tappeto | Serpente | Palo | Fiamma | Uva |
 | **6** | Corno | Porta | Sacco | Pesce | Cervo | Torcia |
 
-### **Tabella 6**
+### Tabella 6
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -779,7 +709,7 @@ Nel turno del nemico, si tira prima sulla colonna Strategia e poi sulla colonna 
 
 Nemici intelligenti (come i PNG) tirano due volte e prendono il risultato più alto.
 
-### **Prova di Morale**
+### Prova di Morale
 
 I nemici controllano il morale quando si dimezza la TENACIA o il loro numero.
 
@@ -788,8 +718,6 @@ I nemici controllano il morale quando si dimezza la TENACIA o il loro numero.
 | 1-3 | Fugge |
 | 4-5 | Ritirata Cauta |
 | 6 | Rinnovato vigore, riacquista 1d6 TENACIA. |
-
-# 
 
 # Tesori {#tesori}
 
@@ -803,8 +731,6 @@ Per determinare la consistenza di un tesoro, tira 1d6 sulla tabella seguente e c
 | **4** | 3d6 MO | 4d6 MO | Oggetto speciale |
 | **5** | Oggetto speciale | Oggetto speciale | Oggetto speciale |
 | **6** | 1d6 MO \+ Oggetto speciale | 2d6 MO \+ Oggetto speciale | 3d6 MO \+ Oggetto speciale |
-
-### 
 
 ## Oggetti speciali
 
@@ -824,11 +750,9 @@ Quando richiesto dalla tabella dei tesori tira 2d6 sulla tabella sottostante per
 | **11** | **Occhio di Drago** (ottieni scurovisione fino a 30 m) |
 | **12** | **Arma incantata** ( \+2 ABILITÀ) |
 
-# 
-
 # Creature {#creature}
 
-### **Aeronix**
+### Aeronix
 
 Predatore alato con artigli affilati.
 
@@ -837,7 +761,7 @@ Predatore alato con artigli affilati.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Artigli Affilati (2), Raffiche di Vento (3)
 
-### **Androide**
+### Androide
 
 Creatura biomeccanica in forma umana.
 
@@ -846,7 +770,7 @@ Creatura biomeccanica in forma umana.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Camuffamento (3), Colpo Silenzioso (2)
 
-### **Ankylosaurus**
+### Ankylosaurus
 
 Un dinosauro corazzato con mazza caudale.
 
@@ -855,7 +779,7 @@ Un dinosauro corazzato con mazza caudale.
 * **ATTACCA** 1   
 * **Competenze Specializzate:** Corazza Spessa (3), Colpo di Mazza (2)
 
-### **Automa**
+### Automa
 
 Creatura meccanica.
 
@@ -864,7 +788,7 @@ Creatura meccanica.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Fendente (3), Scudo Integrato (2)
 
-### **Basilisco**
+### Basilisco
 
 Serpe con sguardo pietrificante.
 
@@ -873,7 +797,7 @@ Serpe con sguardo pietrificante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Sguardo Petrificante (3), Artigli Velenosi (2)
 
-### **Basilisco di Cristallo**
+### Basilisco di Cristallo
 
 Creatura con sguardo letale e corpo di cristallo.
 
@@ -882,11 +806,7 @@ Creatura con sguardo letale e corpo di cristallo.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Sguardo Petrificante (4)
 
-### 
-
-### 
-
-### **Brachiosaurus**
+### Brachiosaurus
 
 Un gigante pacifico dal collo lungo.
 
@@ -895,7 +815,7 @@ Un gigante pacifico dal collo lungo.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Altezza Impressionante (3), Erbivoro Pacifico (2)
 
-### **Ciclope Gigante**
+### Ciclope Gigante
 
 Enorme e solitario con un singolo occhio.
 
@@ -904,9 +824,7 @@ Enorme e solitario con un singolo occhio.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Lancio Massi (4), Resistente (3)
 
-### 
-
-### **Chimera**
+### Chimera
 
 Creatura con corpo di leone, testa di capra e serpente.
 
@@ -915,7 +833,7 @@ Creatura con corpo di leone, testa di capra e serpente.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Tre Teste (4), Respiro di Fuoco (3)
 
-### **Chimera delle Nebbie**
+### Chimera delle Nebbie
 
 Corpo ibrido di leone, capra e serpente, abilità uniche.
 
@@ -924,11 +842,7 @@ Corpo ibrido di leone, capra e serpente, abilità uniche.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Corpo Ibrido (2), Abilità Uniche (4)
 
-### 
-
-### 
-
-### **Cnidaria Astrale**
+### Cnidaria Astrale
 
 Organismo marino extraterrestre con elettricità.
 
@@ -937,7 +851,7 @@ Organismo marino extraterrestre con elettricità.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Scariche Elettriche (3), Paralisi Energetica (2)
 
-### **Dracalith**
+### Dracalith
 
 Una razza aliena alta e slanciata con pelle blu scuro e occhi luminescenti.
 
@@ -946,7 +860,7 @@ Una razza aliena alta e slanciata con pelle blu scuro e occhi luminescenti.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Visione Notturna (2), Respiro Acido (3)
 
-### **Dracoveleno**
+### Dracoveleno
 
 Creatura con veleno letale e attacchi di fuoco.
 
@@ -955,7 +869,7 @@ Creatura con veleno letale e attacchi di fuoco.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Veleno Letale (3), Sputafuoco (2)
 
-### **Draghoul**
+### Draghoul
 
 Predatore con raffica di fuoco nero.
 
@@ -964,11 +878,7 @@ Predatore con raffica di fuoco nero.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Fuoco Nero (2)
 
-### 
-
-### 
-
-### **Drago di Cristallo**
+### Drago di Cristallo
 
 Creatura con scaglie di cristallo e respiro congelante.
 
@@ -977,7 +887,7 @@ Creatura con scaglie di cristallo e respiro congelante.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Respiro Gelido (4), Riflessi di Luce (3)
 
-### **Drago d'Oro**
+### Drago d'Oro
 
 Antico drago con respiro di energia positiva.
 
@@ -986,9 +896,7 @@ Antico drago con respiro di energia positiva.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Respiro di Energia Positiva (4), Volare (3)
 
-### 
-
-### **Drago Meccanico**
+### Drago Meccanico
 
 Creatura composta da parti meccaniche con raggi laser.
 
@@ -997,7 +905,7 @@ Creatura composta da parti meccaniche con raggi laser.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Raggi Laser (3), Scudo Energetico (1)
 
-### **Drago Nero**
+### Drago Nero
 
 Antico drago con respiro acido corrosivo.
 
@@ -1006,11 +914,7 @@ Antico drago con respiro acido corrosivo.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Respiro Acido (4), Volare (3)
 
-### 
-
-### 
-
-### **Drago Ombra**
+### Drago Ombra
 
 Un gigantesco drago avvolto in una nebbia oscura.
 
@@ -1019,7 +923,7 @@ Un gigantesco drago avvolto in una nebbia oscura.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Oscurità (3), Magia Corrotta (4)
 
-### **Drago Rosso**
+### Drago Rosso
 
 Antico drago con respiro infuocato.
 
@@ -1028,11 +932,7 @@ Antico drago con respiro infuocato.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Respiro di Fuoco (4), Volare (3)
 
-### 
-
-### 
-
-### **Elementale d'Acqua**
+### Elementale d'Acqua
 
 Entità dell'acqua con attacchi fluidi.
 
@@ -1041,7 +941,7 @@ Entità dell'acqua con attacchi fluidi.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Controllo dell'Acqua (3), Idrovortice (2)
 
-### **Elementale di Fuoco**
+### Elementale di Fuoco
 
 Entità di fuoco incandescente con attacchi ardenti.
 
@@ -1050,11 +950,7 @@ Entità di fuoco incandescente con attacchi ardenti.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Aura Infuocata (4), Sfera di Fuoco (3)
 
-### 
-
-### 
-
-### **Faucerasoio**
+### Faucerasoio
 
 Predatore con artigli affilati e attacchi multipli.
 
@@ -1063,7 +959,7 @@ Predatore con artigli affilati e attacchi multipli.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Artigli Affilati (2), ATTACCA Multipli (3)
 
-### **Fauno Verde**
+### Fauno Verde
 
 Essere con legame speciale con la natura.
 
@@ -1072,9 +968,7 @@ Essere con legame speciale con la natura.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Guarigione delle Piante (3), Legame con la Natura (2)
 
-### 
-
-### **Fenice d'Ombra**
+### Fenice d'Ombra
 
 Creatura con rinascita e trasformazione d'ombra.
 
@@ -1083,7 +977,7 @@ Creatura con rinascita e trasformazione d'ombra.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Rinascita (2), Trasformazione d'Ombra (3)
 
-### **Fenice Sorgente**
+### Fenice Sorgente
 
 Fenice con rinascita ed esplosione fiammeggiante.
 
@@ -1092,11 +986,7 @@ Fenice con rinascita ed esplosione fiammeggiante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Rinascita (4), Esplosione Solare (3)
 
-### 
-
-### 
-
-### **Fungo Incantato**
+### Fungo Incantato
 
 Fungo con spore magiche e controllo mentale.
 
@@ -1105,7 +995,7 @@ Fungo con spore magiche e controllo mentale.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Spore Magiche (2), Controllo Mentale (4)
 
-### **Ghoul**
+### Ghoul
 
 Non morti cannibali e spaventosi.
 
@@ -1114,9 +1004,7 @@ Non morti cannibali e spaventosi.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Morso Paralizzante (3), Occhi Spettrali (2)
 
-### 
-
-### **Ghoul Sottosabbia**
+### Ghoul Sottosabbia
 
 Non-morto che emerge dalle sabbie del deserto.
 
@@ -1125,7 +1013,7 @@ Non-morto che emerge dalle sabbie del deserto.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Emergenza Mortale (4)
 
-### **Gigante delle Nebbie**
+### Gigante delle Nebbie
 
 Creatura con abbraccio nebbioso e controllo atmosferico.
 
@@ -1134,11 +1022,7 @@ Creatura con abbraccio nebbioso e controllo atmosferico.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Abbraccio Nebbioso (2), Controllo Atmosferico (4)
 
-### 
-
-### 
-
-### **Gigante di Pietra**
+### Gigante di Pietra
 
 Gigante massiccio con forza sovrumana.
 
@@ -1147,7 +1031,7 @@ Gigante massiccio con forza sovrumana.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Massima Forza (4), Lancio di Massi (3)
 
-### **Gigaspede**
+### Gigaspede
 
 Enorme verme con scosse di terra e scavatrice sotterranea.
 
@@ -1156,9 +1040,7 @@ Enorme verme con scosse di terra e scavatrice sotterranea.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Scosse di Terra (4), Scavatrice Sotterranea (1)
 
-### 
-
-### **Goblin Boss**
+### Goblin Boss
 
 Goblin con comandante astuto e arma tagliente.
 
@@ -1167,7 +1049,7 @@ Goblin con comandante astuto e arma tagliente.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Comandante (3), Lame Affilate (2)
 
-### **Goblin Ladro**
+### Goblin Ladro
 
 Goblin agile con pugnale avvelenato.
 
@@ -1176,11 +1058,7 @@ Goblin agile con pugnale avvelenato.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Furtività (4), Veleno Letale (3)
 
-### 
-
-### 
-
-### **Goblin Sciamano**
+### Goblin Sciamano
 
 Goblin con poteri magici e incantesimi.
 
@@ -1189,7 +1067,7 @@ Goblin con poteri magici e incantesimi.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Lancio Incantesimi (4), Evocazione (3)
 
-### **Golem di Ferro**
+### Golem di Ferro
 
 Costrutto massiccio con resistenza metallica.
 
@@ -1198,9 +1076,7 @@ Costrutto massiccio con resistenza metallica.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Corpo di Ferro (3), Colpo Demolitore (2)
 
-### 
-
-### **Golem di Lava**
+### Golem di Lava
 
 Creatura di roccia fusa con proiettili di lava.
 
@@ -1209,7 +1085,7 @@ Creatura di roccia fusa con proiettili di lava.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Proiettili di Lava (2), Resistenza al Calore (3)
 
-### **Gorgo Incantatore**
+### Gorgo Incantatore
 
 Creatura con illusioni e paralisi oculare.
 
@@ -1218,11 +1094,7 @@ Creatura con illusioni e paralisi oculare.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Illusioni (3), Paralisi Oculare (2)
 
-### 
-
-### 
-
-### **Grifone**
+### Grifone
 
 Creatura con corpo di leone e testa d'aquila.
 
@@ -1231,7 +1103,7 @@ Creatura con corpo di leone e testa d'aquila.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Artigli Affilati (3), Volo (2)
 
-### **Grifone delle Nebbie**
+### Grifone delle Nebbie
 
 Creatura con ali grandi e l'abilità di volare.
 
@@ -1240,11 +1112,7 @@ Creatura con ali grandi e l'abilità di volare.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Volo (3)
 
-### 
-
-### 
-
-### **Gruul del Crepuscolo**
+### Gruul del Crepuscolo
 
 Predatore alato notturno con attacchi fulminei.
 
@@ -1253,7 +1121,7 @@ Predatore alato notturno con attacchi fulminei.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Predatore Notturno (2), Velocità Fulminea (3)
 
-### **Kraken Dimensionale**
+### Kraken Dimensionale
 
 Mostro marino con portali dimensionali.
 
@@ -1262,11 +1130,7 @@ Mostro marino con portali dimensionali.
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Portali Dimensionali (3), Trascinamento Interdimensionale (4)
 
-### 
-
-### 
-
-### **Licantronebbia**
+### Licantronebbia
 
 Creatura mannara con controllo della nebbia.
 
@@ -1275,7 +1139,7 @@ Creatura mannara con controllo della nebbia.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Controllo della Nebbia (4), Invisibilità (2)
 
-### **Licantropo**
+### Licantropo
 
 Uomo-lupo con artigli e morsi letali.
 
@@ -1284,9 +1148,7 @@ Uomo-lupo con artigli e morsi letali.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Trasformazione (3), Frenesia (2)
 
-### 
-
-### **Lich**
+### Lich
 
 Stregone morto vivente con poteri magici oscuri.
 
@@ -1295,7 +1157,7 @@ Stregone morto vivente con poteri magici oscuri.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Incantesimi Necromantici (4), Filatterio Immortale (3)
 
-### **Lumispide**
+### Lumispide
 
 Insetto bioluminescente con luce accecante.
 
@@ -1304,11 +1166,7 @@ Insetto bioluminescente con luce accecante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Bioluminescenza (3), Luce Accecante (2)
 
-### 
-
-### 
-
-### **Lupo da Guerra**
+### Lupo da Guerra
 
 Lupi addestrati per la guerra che lavorano in branco.
 
@@ -1317,7 +1175,7 @@ Lupi addestrati per la guerra che lavorano in branco.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Addestramento Bellico (3), Attacco di Branco (2)
 
-### **Lupo delle Nebbie**
+### Lupo delle Nebbie
 
 Lupo misterioso capace di diventare invisibile.
 
@@ -1326,9 +1184,7 @@ Lupo misterioso capace di diventare invisibile.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Invisibilità (2), Attacco a Sorpresa (3)
 
-### 
-
-### **Lupo Mannaro**
+### Lupo Mannaro
 
 Uomo-lupo con artigli affilati e ferocia.
 
@@ -1337,7 +1193,7 @@ Uomo-lupo con artigli affilati e ferocia.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Trasformazione Lunare (3), Artigli Letali (2)
 
-### **Manticora**
+### Manticora
 
 Creatura che spara spine velenose dalla coda.
 
@@ -1346,11 +1202,7 @@ Creatura che spara spine velenose dalla coda.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Spine Velenose (2)
 
-### 
-
-### 
-
-### **Manticora di Vetro**
+### Manticora di Vetro
 
 Manticora con artigli taglienti e respiro vetroso.
 
@@ -1359,7 +1211,7 @@ Manticora con artigli taglienti e respiro vetroso.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Artigli Taglienti (2), Respiro Vetroso (3)
 
-### **Medusa**
+### Medusa
 
 Essere umanoide con serpenti al posto dei capelli e sguardo pietrificante.
 
@@ -1368,9 +1220,7 @@ Essere umanoide con serpenti al posto dei capelli e sguardo pietrificante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Sguardo Pietrificante (3), Serpenti Mortali (2)
 
-### 
-
-### **Minotauro**
+### Minotauro
 
 Metà uomo, metà toro, con ascia bipenne.
 
@@ -1379,7 +1229,7 @@ Metà uomo, metà toro, con ascia bipenne.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Carica Potente (3), Labirinto Mentale (2)
 
-### **Naga**
+### Naga
 
 Creatura umanoide con corpo di serpente e magia arcana.
 
@@ -1388,11 +1238,7 @@ Creatura umanoide con corpo di serpente e magia arcana.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Magia Arcana (3), Sguardo Ipnotizzante(2)
 
-### 
-
-### 
-
-### **Ogre**
+### Ogre
 
 Gigante brutale con clava massiccia.
 
@@ -1401,7 +1247,7 @@ Gigante brutale con clava massiccia.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Colpo Schiacciante (3), Resistente (2)
 
-### **Olognir**
+### Olognir
 
 Creatura gigante con impulsi energetici distruttivi.
 
@@ -1410,9 +1256,7 @@ Creatura gigante con impulsi energetici distruttivi.
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Impulsi Energetici (3), Devastazione Totale (4)
 
-### 
-
-### **Orco Guerriero**
+### Orco Guerriero
 
 Orco feroce con spada e scudo.
 
@@ -1421,7 +1265,7 @@ Orco feroce con spada e scudo.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Attacco Selvaggio (3), Urla da Guerra (2)
 
-### **Orco Sciamano**
+### Orco Sciamano
 
 Orco con poteri tribali e malefici.
 
@@ -1430,11 +1274,7 @@ Orco con poteri tribali e malefici.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Lancio Malefici (3), Invocazione Spiriti (2)
 
-### 
-
-### 
-
-### **Orrore Cibernetico**
+### Orrore Cibernetico
 
 Creatura meccanica con armi energetiche.
 
@@ -1443,7 +1283,7 @@ Creatura meccanica con armi energetiche.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Armi Energetiche (3), Corpo Meccanico (1)
 
-### **Orso Gigante**
+### Orso Gigante
 
 Predatore massiccio con forza e artigli letali.
 
@@ -1452,9 +1292,7 @@ Predatore massiccio con forza e artigli letali.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Artigli Letali (3), Carica Potente (2)
 
-### 
-
-### **Osservatore**
+### Osservatore
 
 Orrore occhiuto con bulbi oculari lancia magie.
 
@@ -1463,7 +1301,7 @@ Orrore occhiuto con bulbi oculari lancia magie.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Onde Mentali (4), Antimagia (3)
 
-### **Pegaso**
+### Pegaso
 
 Creatura con abilità di volo e calcio potente.
 
@@ -1472,11 +1310,7 @@ Creatura con abilità di volo e calcio potente.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Volo (2), Calcio Potente (3)
 
-### 
-
-### 
-
-### **Pteranodonte**
+### Pteranodonte
 
 Un rettile volante del Mesozoico.
 
@@ -1485,7 +1319,7 @@ Un rettile volante del Mesozoico.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Volo Elegante (3), Cacciatore d'Aria (2)
 
-### **Piovra Gigante**
+### Piovra Gigante
 
 Enorme cefalopode marino con tentacoli e ventosa.
 
@@ -1494,9 +1328,7 @@ Enorme cefalopode marino con tentacoli e ventosa.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Tentacoli Stritolanti (3), Inchiostro Oscurante (2)
 
-### 
-
-### **Quorilani**
+### Quorilani
 
 Creature aliene con quattro occhi e capacità telepatiche.
 
@@ -1505,7 +1337,7 @@ Creature aliene con quattro occhi e capacità telepatiche.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Telepatia (3), Velocità Aggiuntiva (2)
 
-### **Ragno Gigante**
+### Ragno Gigante
 
 Aracnide predatore con ragnatele e veleno paralizzante.
 
@@ -1514,11 +1346,7 @@ Aracnide predatore con ragnatele e veleno paralizzante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Tessitura di Ragnatele (3), Morso Velenoso (2)
 
-### 
-
-### 
-
-### **Raptor dei Venti**
+### Raptor dei Venti
 
 Predatori alati che creano tempeste durante il volo.
 
@@ -1527,7 +1355,7 @@ Predatori alati che creano tempeste durante il volo.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Tempesta Volante (3)
 
-### **Roc**
+### Roc
 
 Imponente uccello rapace con abilità di volo straordinarie.
 
@@ -1536,9 +1364,7 @@ Imponente uccello rapace con abilità di volo straordinarie.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Sgancio Roccia (3), Visione Acuta (2)
 
-### 
-
-### **Satiro**
+### Satiro
 
 Essere mezzo uomo, mezzo capra con abilità musicali.
 
@@ -1547,7 +1373,7 @@ Essere mezzo uomo, mezzo capra con abilità musicali.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Musica Incantevole (3), Salti Agili (2)
 
-### **Scheletro**
+### Scheletro
 
 Esseri non morti con ossa spettrali.
 
@@ -1556,9 +1382,7 @@ Esseri non morti con ossa spettrali.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Resistenza Negromantica (3), Colpo Osseo (2)
 
-### 
-
-### **Scheletro Arciere**
+### Scheletro Arciere
 
 Scheletro con arco e frecce.
 
@@ -1567,7 +1391,7 @@ Scheletro con arco e frecce.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Tiro Preciso (3), Resistenza Negromantica (2)
 
-### **Scolosaurus**
+### Scolosaurus
 
 Dinosauro antico con pungiglioni velenosi.
 
@@ -1576,9 +1400,7 @@ Dinosauro antico con pungiglioni velenosi.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Pungiglioni Velenosi (4), Agilità Sottomarina (3)
 
-### 
-
-### **Scoloserpente**
+### Scoloserpente
 
 Serpente marino con veleno paralizzante e agilità sottomarina.
 
@@ -1587,7 +1409,7 @@ Serpente marino con veleno paralizzante e agilità sottomarina.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Veleno Paralizzante (1), Agilità Sottomarina (4)
 
-### **Serpentia Siderale**
+### Serpentia Siderale
 
 Serpente cosmico con raggi energetici.
 
@@ -1596,11 +1418,7 @@ Serpente cosmico con raggi energetici.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Raggi Energetici (4), Scivolamento Spaziale (2)
 
-### 
-
-### 
-
-### **Sfinge delle Stelle**
+### Sfinge delle Stelle
 
 Creatura celeste che risponde a enigmi e concede desideri.
 
@@ -1609,7 +1427,7 @@ Creatura celeste che risponde a enigmi e concede desideri.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Risposta agli Enigmi (2), Concessione di Desideri (3)
 
-### **Sirena**
+### Sirena
 
 Essere metà donna, metà pesce, con canto affascinante.
 
@@ -1618,9 +1436,7 @@ Essere metà donna, metà pesce, con canto affascinante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Canto Affascinante (3), Nuotare Agilmente (2)
 
-### 
-
-### **Sirena delle Profondità**
+### Sirena delle Profondità
 
 Sirena con canto ipnotico e manipolazione dell'acqua.
 
@@ -1629,7 +1445,7 @@ Sirena con canto ipnotico e manipolazione dell'acqua.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Canto Ipnotico (3), Manipolazione dell'Acqua (2)
 
-### **Skarnox**
+### Skarnox
 
 Creatura con carica feroce e soffio fiammeggiante.
 
@@ -1638,9 +1454,7 @@ Creatura con carica feroce e soffio fiammeggiante.
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Carica Feroce (3), Soffio Fiammeggiante (2)
 
-### 
-
-### **Spettro**
+### Spettro
 
 Essere spettrale con tocco spaventoso.
 
@@ -1649,7 +1463,7 @@ Essere spettrale con tocco spaventoso.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Tocco Spettrale (3), Passaggio attraverso le Pareti (2)
 
-### **Spettro dell'Abisso**
+### Spettro dell'Abisso
 
 Entità dimensionale con traversata e terrore invisibile.
 
@@ -1658,9 +1472,7 @@ Entità dimensionale con traversata e terrore invisibile.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Traversata Dimensionale (4), Terrore Invisibile (3)
 
-### 
-
-### **Spettro Malvagio**
+### Spettro Malvagio
 
 Essere spettrale oscuro con corruzione mortale.
 
@@ -1669,7 +1481,7 @@ Essere spettrale oscuro con corruzione mortale.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Corruzione Spettrale (3), Passaggio attraverso le Pareti (2)
 
-### **Spinosaurus**
+### Spinosaurus
 
 Un predatore acquatico gigante del Cretaceo.
 
@@ -1678,7 +1490,7 @@ Un predatore acquatico gigante del Cretaceo.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Artigli Acuti (3), Nuotatore Veloce (2)
 
-### **Stegosauro**
+### Stegosauro
 
 Dinosauri con piastre ossee sulla schiena.
 
@@ -1687,7 +1499,7 @@ Dinosauri con piastre ossee sulla schiena.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Codino con Punte (3), Difesa a Piastre (2)
 
-### **Strige**
+### Strige
 
 Parassita alato che succhia il sangue delle prede.
 
@@ -1696,9 +1508,7 @@ Parassita alato che succhia il sangue delle prede.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Succhia Sangue (3), Volo Aggressivo (2)
 
-### 
-
-### **Sylthari**
+### Sylthari
 
 Alieni dall'aspetto felino con artigli affilati.
 
@@ -1707,7 +1517,7 @@ Alieni dall'aspetto felino con artigli affilati.
 * **ATTACCA** 3  
 * Competenze Specializzate: Artigli Affilati (2), Agilità (3)
 
-### **Tirannosauro Rex**
+### Tirannosauro Rex
 
 Il leggendario predatore del Cretaceo.
 
@@ -1716,11 +1526,7 @@ Il leggendario predatore del Cretaceo.
 * **ATTACCA** 1  
 * Competenze Specializzate: Morso Potente (3), Predatore Solitario (2)
 
-### 
-
-### 
-
-### **Triceratopo**
+### Triceratopo
 
 Dinosauro con corna da difesa.
 
@@ -1729,7 +1535,7 @@ Dinosauro con corna da difesa.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Carica con Corno (3), Corazza Spessa (2)
 
-### **Tritone dei Venti**
+### Tritone dei Venti
 
 Tritone con idrovortice e canto degli abissi.
 
@@ -1738,9 +1544,7 @@ Tritone con idrovortice e canto degli abissi.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Idrovortice (4), Canto degli Abissi (1)
 
-### 
-
-### **Troll delle Caverne**
+### Troll delle Caverne
 
 Enorme troll rigenerante con clava.
 
@@ -1749,7 +1553,7 @@ Enorme troll rigenerante con clava.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Rigenerazione (4), Schiacciamento (3)
 
-### **Tyrannodrago**
+### Tyrannodrago
 
 Predatore alato con morso devastante e ruggito paralizzante.
 
@@ -1758,13 +1562,7 @@ Predatore alato con morso devastante e ruggito paralizzante.
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Morso Devastante (3), Ruggito Paralizzante (4)
 
-### 
-
-### 
-
-### 
-
-### **Uomo Lucertola**
+### Uomo Lucertola
 
 Razza umanoide rettiliana con abilità di adattamento.
 
@@ -1773,7 +1571,7 @@ Razza umanoide rettiliana con abilità di adattamento.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Coda Tagliente (3), Adattamento (2)
 
-### **Uomo Rana**
+### Uomo Rana
 
 Razza umanoide anfibia con abilità di nuoto.
 
@@ -1782,9 +1580,7 @@ Razza umanoide anfibia con abilità di nuoto.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Lingua Appiccicosa (3), Nuotare Agilmente (2)
 
-### 
-
-### **Vampira Mantide**
+### Vampira Mantide
 
 Insetto predatore con risucchio d'energia.
 
@@ -1793,7 +1589,7 @@ Insetto predatore con risucchio d'energia.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Succhio d'Energia (3), Agilità Mortale (1)
 
-### **Velociraptor**
+### Velociraptor
 
 Cacciatori agili e intelligenti.
 
@@ -1802,7 +1598,7 @@ Cacciatori agili e intelligenti.
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Artigli Affilati (3), Tattiche di Branco (2)
 
-### **Wendigo**
+### Wendigo
 
 Creatura misteriosa con capacità di indurre pazzia.
 
@@ -1811,7 +1607,7 @@ Creatura misteriosa con capacità di indurre pazzia.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Induzione Pazzia (2), Criptico (3)
 
-### **Yeti**
+### Yeti
 
 Creatura simile a un uomo delle nevi, con forza sovrumana.
 
@@ -1819,10 +1615,6 @@ Creatura simile a un uomo delle nevi, con forza sovrumana.
 * **TENACIA** 19  
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Brina Artica (3), Urla Gelide (2)
-
-## 
-
-## 
 
 ## Generare casualmente creature
 
@@ -2047,14 +1839,8 @@ Cerchi altri appassionati con cui confrontarti?
 
 Unisciti al gruppo **Ruolatori Solitari**\!
 
-![][image2]
+<!-- illustrazione: image2 -->
 
 [t.me/ruolatorisolitari](http://t.me/ruolatorisolitari)
 
 Visita anche il portale [ruolatorisolitari.it](http://ruolatorisolitari.it) dove potrai trovare articoli di approfondimento e una lista di risorse per iniziare le tue partite\!
-
-# 
-
-[image1]: <data:image/png;base64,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>
-
-[image2]: <data:image/png;base64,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>

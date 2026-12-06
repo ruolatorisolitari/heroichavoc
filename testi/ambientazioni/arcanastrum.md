@@ -1,51 +1,21 @@
-# 
+---
+title: "Arcanastrum"
+frontespizio: |
+  ## Un’ambientazione per
 
-# Arcanastrum
+  ## Heroic Havoc
 
-## **Un’ambientazione per** 
+  versione 1.0
 
-## Heroic Havoc
+  <!-- illustrazione: image1 -->
 
-versione 1.0
+  (CC) Ruolatori Solitari  
+  Testi: Roberto Bisceglie  
+  Mappa: BICrumw  
+  Revisione: Alessandro Ferrarese, Cristian Sisto
 
-![][image1]
-
-# Sommario
-
-[**Un Mondo di Antichi Misteri	3**](#un-mondo-di-antichi-misteri)
-
-[**Storia di Arcanastrum	7**](#storia-di-arcanastrum)
-
-[**Popoli e Civiltà	11**](#popoli-e-civiltà)
-
-[**Geografia di Arcanastrum	15**](#geografia-di-arcanastrum)
-
-[**Tecnologia e Usi	21**](#tecnologia-e-usi)
-
-[**Creature di Arcanastrum	25**](#creature-di-arcanastrum)
-
-[**Fazioni e Politica	29**](#fazioni-e-politica)
-
-[**Religione e Mitologia	33**](#religione-e-mitologia)
-
-[**Economia e Commercio	37**](#economia-e-commercio)
-
-[**Artefatti	43**](#artefatti)
-
-[**Segreti Nascosti	49**](#segreti-nascosti)
-
-[**Aree Inesplorate	53**](#aree-inesplorate)
-
-[**Generatore di personaggi	56**](#generatore-di-personaggi)
-
-[**Semi d’avventura	65**](#semi-d’avventura)
-
-(CC) Ruolatori Solitari  
-Testi: Roberto Bisceglie  
-Mappa: BICrumw  
-Revisione: Alessandro Ferrarese, Cristian Sisto
-
-Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+  Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+---
 
 # Un Mondo di Antichi Misteri {#un-mondo-di-antichi-misteri}
 
@@ -79,8 +49,6 @@ Ovviamente tutto questo è un pretesto. Quello che è davvero importante è stim
 
 Ricorda: *Heroic Havoc* è il ***tuo*** gioco\!
 
-# 
-
 # Storia di Arcanastrum {#storia-di-arcanastrum}
 
 Migliaia di anni fa, Arcanastrum fu sconvolta da un cataclisma così potente che le memorie dell'umanità furono oscurate da un velo di oblio. Questo evento, chiamato "La Grande Frattura", gettò il mondo nell'oscurità e fece sprofondare avanzate civiltà nell'oblio. Di seguito, una cronologia che documenta le principali fasi della storia di Arcanastrum:
@@ -105,10 +73,6 @@ Migliaia di anni fa, Arcanastrum fu sconvolta da un cataclisma così potente che
 * *Incursioni Aliene (Anni 1001 DF in poi)*: Le fessure interdimensionali cominciano a sprigionare creature aliene. Questi incontri portano a conflitti e alleanze insospettate tra le diverse culture di Arcanastrum.  
 * *Risveglio delle Antiche Minacce (Anni 1100 DF in poi)*: Antiche profezie parlano di un male primordiale che si risveglia, minacciando di gettare il mondo nell'oscurità ancora una volta. Avventurieri e studiosi si mettono alla ricerca di antichi segreti per fermare questa minaccia.
 
-# 
-
-# 
-
 # Popoli e Civiltà {#popoli-e-civiltà}
 
 In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, ambientali e magiche del mondo. Oltre agli umani, che costituiscono la popolazione più diffusa, ci sono alcuni popoli peculiari che vi prosperano.
@@ -127,13 +91,9 @@ In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, amb
 
 ***Orchi**:* Creature robuste che abitano le paludi maledette, gli Orchi difendono ferocemente il loro territorio. Sono noti per la loro forza e resilienza, nonché per la loro abilità nella magia oscura. Gli Orchi sono spesso alleati dei Goblin contro le minacce esterne.
 
-# 
-
-# 
-
 # Geografia di Arcanastrum {#geografia-di-arcanastrum}
 
-## **Regioni delle Città Antiche**
+## Regioni delle Città Antiche
 
 ***Città di Eterna Pietra*****:** Questa regione ospita alcune delle città antiche meglio conservate. Le strade sono costellate da colonne doriche e archi di trionfo. La città principale, Novarian, è un centro di commercio, magia e conoscenza. Tra le rovine da esplorare, spicca il Tempio dell'Antica Luce, noto per le profezie nascoste nei suoi mosaici.
 
@@ -141,13 +101,13 @@ In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, amb
 
 ***Deserto delle Ombre*****:** Una vasta distesa di sabbia, in cui rovine di antiche città affiorano dalla sabbia. Il Palazzo delle Sabbie Dorate è una delle rovine più note, custodendo conoscenze magiche e tecnologiche.
 
-## **Montagne delle Eremite**
+## Montagne delle Eremite
 
 ***Santuario dei Draghi*****:** Queste imponenti montagne sono popolate da draghi antichi che custodiscono antiche profezie e artefatti. Il picco più alto, il Monte Argentum, ospita il Santuario dei Draghi, dove gli eremiti studiano la saggezza di queste maestose creature.
 
 ***Valli del Pericolo Oscuro*****:** Queste valli montane sono attraversate da creature oscure e magie perdute. I cercatori di avventura vengono qui per esplorare le rovine nascoste tra le rocce, alla ricerca di potenti reliquie.
 
-## **Pianure Dorate**
+## Pianure Dorate
 
 ***Città delle Luminarie*****:** La città principale, Solantis, risplende al centro di queste pianure dorate. Genti delle Pianure coltivano campi fertili e celebrano cerimonie al culto del sole. Le rovine di un antico anfiteatro sono il luogo ideale per le competizioni e i tornei.
 
@@ -159,7 +119,7 @@ In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, amb
 
 ***Le Radure Splendenti*****:** Queste radure luminose ospitano insediamenti elfici più piccoli, dove i viaggiatori possono trovare guide per esplorare la foresta o cercare il raro "Fiore dell'Estasi".
 
-## **Paludi Maledette**
+## Paludi Maledette
 
 ***Insediamento delle Lanterne*****:** Un insediamento di frontiera in cui i coraggiosi cercano di sfruttare le risorse delle paludi. Qui, le lanterne magiche illuminano la notte, mentre stregoni studiano le proprietà curative delle piante velenose.
 
@@ -171,7 +131,7 @@ In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, amb
 
 ***Le Rive Animate*****:** Creature aliene provenienti dalle fessure interdimensionali emergono lungo le rive, creando una zona in cui la realtà è instabile. Gli studiosi e gli avventurieri cercano di comprendere questi eventi straordinari.
 
-## **Arcipelago delle Ombre d'Argento**
+## Arcipelago delle Ombre d'Argento
 
 Situato al largo della costa occidentale di Arcanastrum, l'**Arcipelago delle Ombre d'Argento** è un luogo misterioso e affascinante, costellato di isole arcane. Questo arcipelago è famoso per le rovine antiche che si trovano su tutte le isole, offrendo ai cercatori di tesori e agli esploratori un'opportunità unica di scoprire segreti del passato.
 
@@ -184,8 +144,6 @@ Situato al largo della costa occidentale di Arcanastrum, l'**Arcipelago delle Om
 ***Isole Minori**:* Le isole minori dell'arcipelago sono costellate da piccoli insediamenti, templi nascosti e rovine antiche. Ogni isola ha la sua storia unica e il suo fascino, offrendo a chi le visita una serie di avventure e scoperte.
 
 ***Mare delle Ombre**:* Il tratto d'acqua che circonda l'Arcipelago delle Ombre d'Argento è conosciuto come il **Mare delle Ombre**, una denominazione che fa eco al senso di mistero e meraviglia che avvolge questa regione. I venti costanti e le correnti imprevedibili rendono la navigazione in queste acque un'impresa avventurosa e perigliosa per i marinai coraggiosi.
-
-# 
 
 # Tecnologia e Usi {#tecnologia-e-usi}
 
@@ -210,8 +168,6 @@ Alcune città di Arcanastrum hanno adottato e adattato le tecnologie delle civil
 ## Diffusione Tecnologica e Magica
 
 Mentre le città delle civiltà perdute possono godere di una tecnologia avanzata, molte persone nelle aree rurali di Arcanastrum conducono una vita più tradizionale. Tuttavia, la conoscenza tecnologica e magica continua a diffondersi, spingendo gli abitanti a trovare nuovi modi di applicare queste scoperte nel loro quotidiano. Ad esempio, agricoltori possono usare macchine antiche per seminare campi più velocemente, mentre guaritori combinano magia e medicina per curare malattie.
-
-# 
 
 # Creature di Arcanastrum {#creature-di-arcanastrum}
 
@@ -247,8 +203,6 @@ Queste creature, alcune familiari e altre uniche di Arcanastrum, aggiungono prof
 
 ***Troll:*** Creature gigantesche e resistenti che abitano le profonde valli delle montagne. Sono noti per la loro forza bruta e spesso vivono in solitudine o in piccole tribù. Alcuni troll sono creature malvagie, mentre altri possono essere alleati inaspettati.
 
-# 
-
 # Fazioni e Politica {#fazioni-e-politica}
 
 Nel mondo complesso di Arcanastrum, le fazioni e le organizzazioni giocano un ruolo cruciale nel plasmare il destino del mondo. Queste fazioni, ognuna con obiettivi e motivazioni uniche, influenzano direttamente gli eventi e le dinamiche politiche. Gli eroi, scegliendo da quale parte schierarsi o decidendo se seguire un cammino indipendente, possono trovarsi immersi in intrighi politici, conflitti o alleanze improbabili. Di seguito, alcune delle principali fazioni e organizzazioni di Arcanastrum:
@@ -273,8 +227,6 @@ Questo misterioso culto crede che le rovine delle civiltà perdute siano la chia
 
 I draghi che popolano le montagne di Arcanastrum hanno formato una società segreta chiamata il Dominio dei Draghi. Questi antichi custodi del sapere e delle profezie vivono nascosti tra le vette delle montagne. Hanno un profondo interesse per il destino del mondo e sono disposti a stringere alleanze con gli abitanti di Arcanastrum per proteggerlo da minacce imminenti.
 
-# 
-
 # Religione e Mitologia {#religione-e-mitologia}
 
 Nel mondo complesso di Arcanastrum, la religione e la mitologia svolgono un ruolo cruciale nella vita delle persone. Le divinità, gli esseri mitici e le credenze religiose influenzano direttamente le azioni e le decisioni dei personaggi, offrendo loro opportunità di guadagnare benedizioni divine o di affrontare dilemmi morali. Ecco alcune delle divinità principali e dei miti antichi che plasmano l'ambientazione:
@@ -298,8 +250,6 @@ Nel mondo complesso di Arcanastrum, la religione e la mitologia svolgono un ruol
 ***L'Antica Profezia del Ritorno**:* Questo mito parla di un'antica profezia che predice il ritorno di una minaccia primordiale che potrebbe annientare Arcanastrum. Gli eroi, guidati dalle divinità stesse, dovranno rivelare gli antichi segreti per scongiurare la catastrofe.
 
 ***La Caccia Divina**:* Un racconto di caccia celestiale in cui le divinità cacciano creature leggendarie e, in alcuni casi, concedono ai mortali il dono della conoscenza o del potere per aiutarli nella lotta contro le forze oscure.
-
-# 
 
 # Economia e Commercio {#economia-e-commercio}
 
@@ -340,10 +290,6 @@ L'economia di Arcanastrum è un intricato intreccio di risorse preziose, antiche
 ***Cacciatori di Reliquie**:* I cercatori di avventura possono cercare manufatti tecnologici e magici tra le rovine delle civiltà perdute, vendendoli a collezionisti o studiosi.
 
 ***Guardiani delle Rotte Commerciali**:* L'eroe può essere assunto per proteggere le rotte commerciali, guadagnando ricompense e guadagnando reputazione tra i commercianti.
-
-# 
-
-# 
 
 # Artefatti {#artefatti}
 
@@ -409,10 +355,6 @@ Arcanastrum è un mondo ricco di creatività e artefatti unici. La fusione di te
 
 ***Descrizione*****:** Questa corona è adornata con gemme antiche che conferiscono al portatore una grande autorità e saggezza. Chi la indossa può ottenere l'obbedienza di molte fazioni e comunità.
 
-# 
-
-# 
-
 # Segreti Nascosti {#segreti-nascosti}
 
 Arcanastrum è un mondo intriso di misteri e segreti, e molti di essi giacciono nascosti in luoghi chiave o tra le diverse creature che popolano questa terra unica. Svelare questi segreti può rivelare informazioni vitali sull'ambientazione o avviare trame specifiche per i giocatori. Di seguito, troverai alcuni esempi di segreti nascosti in Arcanastrum:
@@ -459,8 +401,6 @@ Arcanastrum è un mondo intriso di misteri e segreti, e molti di essi giacciono 
 
 ***Localizzazione*****:** Le porte sono sparse lungo le rive dei laghi, ma solo coloro con la giusta conoscenza possono attivarle.
 
-# 
-
 # Aree Inesplorate {#aree-inesplorate}
 
 Data la natura stessa così vasta  di Arcanastrum, ci sono ancora aree inesplorate che attendono di essere scoperte dagli avventurieri coraggiosi. Queste regioni misteriose o pericolose offrono opportunità per nuove avventure e possono nascondere minacce impreviste o straordinarie scoperte. Ecco alcune delle aree inesplorate più intriganti:
@@ -489,13 +429,13 @@ Data la natura stessa così vasta  di Arcanastrum, ci sono ancora aree inesplora
 
 ***Minacce Potenziali*****:** Draghi, trappole magiche, la lava.
 
-## **Il Mare Interdimensionale**
+## Il Mare Interdimensionale
 
 ***Descrizione*****:** Questo vasto corpo d'acqua tra le Pianure Dorate e le Montagne delle Eremite è attraversato da fessure interdimensionali. Le acque sono instabili, e creature aliene emergono lungo le coste, creando un'atmosfera in cui la realtà è in costante mutamento.
 
 ***Minacce Potenziali*****:** Creature interdimensionali, fessure instabili, sconvolgimenti nel tessuto della realtà.
 
-## **La Città Sommersa**
+## La Città Sommersa
 
 ***Descrizione*****:** Un'antica città situata sul fondo di uno specchio d'acqua nelle Pianure Dorate. La città è ora sommersa, ma le rovine promettono di rivelare segreti sorprendenti. Tuttavia, le acque sono abitate da creature misteriose.
 
@@ -678,18 +618,12 @@ Per creare un PNG o cercare ispirazione per il proprio Eroe è possibile avvaler
 | **65** | **L'Incantesimo d'Amore:** Un incantesimo d'amore lanciato su un membro della società segreta ha scatenato il caos. L'eroe deve trovare un modo per spezzare l'incantesimo prima che la società si sgretoli. |
 | **66** | **La Mappa degli Elementi:** Una mappa magica mostra l'ubicazione dei punti di potere elementale nascosti in tutta Arcanastrum. L'eroe deve trovare questi punti e scoprire il loro significato. |
 
-# 
-
 Cerchi altri appassionati con cui confrontarti? 
 
 Unisciti al gruppo **Ruolatori Solitari**\!
 
-![][image2]
+<!-- illustrazione: image2 -->
 
 [t.me/ruolatorisolitari](http://t.me/ruolatorisolitari)
 
 Visita anche il portale [ruolatorisolitari.it](http://ruolatorisolitari.it) dove potrai trovare articoli di approfondimento e una lista di risorse per iniziare le tue partite\!
-
-[image1]: <data:image/png;base64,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>
-
-[image2]: <data:image/png;base64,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>

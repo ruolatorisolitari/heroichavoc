@@ -1,180 +1,14 @@
-# 
+---
+title: "Sovereign Havoc"
+frontespizio: |
+  Giocare domini in **Heroic Havoc**
 
-# **Sovereign Havoc**
+  versione 1.0
 
-Giocare domini in **Heroic Havoc**
+  2024-10-04
 
-versione 1.0
-
-2024-10-04
-
-![][image1]
-
-# Sommario
-
-[**Introduzione	7**](#introduzione)
-
-[**Precondizioni per accedere al domain play	8**](#precondizioni-per-accedere-al-domain-play)
-
-[**Come giocare in solitario	9**](#come-giocare-in-solitario)
-
-[**Adattamento al gioco di gruppo (opzionale)	10**](#adattamento-al-gioco-di-gruppo-\(opzionale\))
-
-[**Creazione del Dominio	13**](#creazione-del-dominio)
-
-[**Tipologie di Domini	13**](#tipologie-di-domini)
-
-[**Impostazione Iniziale	14**](#impostazione-iniziale)
-
-[Risorse Iniziali	14](#risorse-iniziali)
-
-[Strutture di Base	14](#strutture-di-base)
-
-[**Risorse del Dominio	15**](#risorse-del-dominio)
-
-[Tipi di Risorse	16](#tipi-di-risorse)
-
-[Meccaniche di Raccolta e Gestione	17](#meccaniche-di-raccolta-e-gestione)
-
-[**Strutture e Miglioramenti	18**](#strutture-e-miglioramenti)
-
-[Edifici di Base	19](#edifici-di-base)
-
-[Fattoria	19](#fattoria)
-
-[Officina	19](#officina)
-
-[Caserma	20](#caserma)
-
-[Miglioramenti	20](#miglioramenti)
-
-[**Espandere ed evolvere il Dominio	22**](#espandere-ed-evolvere-il-dominio)
-
-[Colonizzazione ed espansione	22](#colonizzazione-ed-espansione)
-
-[Evoluzione	24](#evoluzione)
-
-[**Gestione del Dominio in Solitario	27**](#gestione-del-dominio-in-solitario)
-
-[**Amministrazione e Pianificazione	27**](#amministrazione-e-pianificazione)
-
-[Pianificazione	27](#pianificazione)
-
-[Bilancio e Risorse	28](#bilancio-e-risorse)
-
-[**Eventi Casuali e Incontri	30**](#eventi-casuali-e-incontri)
-
-[Tabelle di Eventi	30](#tabelle-di-eventi)
-
-[Risoluzione degli Eventi	35](#risoluzione-degli-eventi)
-
-[**Diplomazia Solitaria	36**](#diplomazia-solitaria)
-
-[Interazioni con PNG	36](#interazioni-con-png)
-
-[Uso delle Competenze	38](#uso-delle-competenze)
-
-[**Problemi Interni e Conflitti	39**](#problemi-interni-e-conflitti)
-
-[Gestione dei Problemi Interni	40](#gestione-dei-problemi-interni)
-
-[Tabelle di Risoluzione	41](#tabelle-di-risoluzione)
-
-[**Eserciti e Battaglie in Solitario	47**](#eserciti-e-battaglie-in-solitario)
-
-[**Reclutamento e Mantenimento	47**](#reclutamento-e-mantenimento)
-
-[Reclutamento di Truppe	47](#reclutamento-di-truppe)
-
-[Tipologie di Truppe	49](#tipologie-di-truppe)
-
-[**Risoluzione delle Battaglie	51**](#risoluzione-delle-battaglie)
-
-[Sistema di Battaglia	51](#sistema-di-battaglia)
-
-[Tabelle di Risultato	53](#tabelle-di-risultato)
-
-[**Gestione delle Perdite e delle Vittorie	57**](#gestione-delle-perdite-e-delle-vittorie)
-
-[Conseguenze delle Battaglie	57](#conseguenze-delle-battaglie)
-
-[Recupero e Morale	59](#recupero-e-morale)
-
-[Esempio di Gestione Post-Battaglia	60](#esempio-di-gestione-post-battaglia)
-
-[**Avventure e Dominio	61**](#avventure-e-dominio)
-
-[**Interazione tra Avventura e Dominio	61**](#interazione-tra-avventura-e-dominio)
-
-[**Missioni Specifiche del Dominio	66**](#missioni-specifiche-del-dominio)
-
-[Esempi di Missioni	66](#esempi-di-missioni)
-
-[Risoluzione delle Missioni	69](#risoluzione-delle-missioni)
-
-[**Conseguenze a Lungo Termine	70**](#conseguenze-a-lungo-termine)
-
-[Evoluzione del Dominio	70](#evoluzione-del-dominio)
-
-[**Strumenti di Gioco Solitario	75**](#strumenti-di-gioco-solitario)
-
-[**Tabelle di Eventi e Incontri	75**](#tabelle-di-eventi-e-incontri)
-
-[Risoluzione Autonoma	80](#risoluzione-autonoma)
-
-[Tracciamento delle Risorse	81](#tracciamento-delle-risorse)
-
-[Schede di Battaglia	84](#schede-di-battaglia)
-
-[Generazione di Domini	85](#generazione-di-domini)
-
-[Generazione di PNG e Situazioni	90](#generazione-di-png-e-situazioni)
-
-[Adattamento Tematico	93](#adattamento-tematico)
-
-[**Esempi di Dominio per il Gioco Solitario	95**](#esempi-di-dominio-per-il-gioco-solitario)
-
-[**Dominio di Esempio: La Rocca di Highgate	95**](#dominio-di-esempio:-la-rocca-di-highgate)
-
-[Missioni e Obiettivi	97](#missioni-e-obiettivi)
-
-[**Altri Domini di Esempio	99**](#altri-domini-di-esempio)
-
-[Dominio 1: Il Villaggio di Ashwood	99](#dominio-1:-il-villaggio-di-ashwood)
-
-[Dominio 2: La Città di Ironclad	101](#dominio-2:-la-città-di-ironclad)
-
-[Dominio 3: Il Santuario di Seraphis	102](#dominio-3:-il-santuario-di-seraphis)
-
-[Dominio 4: Il Porto di Stormhaven	104](#dominio-4:-il-porto-di-stormhaven)
-
-[**Appendice	106**](#appendice)
-
-[**FAQ e Consigli per il Giocatore Solitario	106**](#faq-e-consigli-per-il-giocatore-solitario)
-
-[Come posso bilanciare la gestione del dominio e le avventure dell'Eroe?	106](#come-posso-bilanciare-la-gestione-del-dominio-e-le-avventure-dell'eroe?)
-
-[Cosa succede se il mio dominio viene distrutto o se l'Eroe muore?	106](#cosa-succede-se-il-mio-dominio-viene-distrutto-o-se-l'eroe-muore?)
-
-[Come posso gestire gli eventi casuali senza che interrompano il flusso del gioco?	106](#come-posso-gestire-gli-eventi-casuali-senza-che-interrompano-il-flusso-del-gioco?)
-
-[Posso creare alleanze con altri domini e come funzionano?	107](#posso-creare-alleanze-con-altri-domini-e-come-funzionano?)
-
-[Come posso tenere traccia di tutto durante una lunga campagna solitaria?	107](#come-posso-tenere-traccia-di-tutto-durante-una-lunga-campagna-solitaria?)
-
-[Suggerimenti:	107](#suggerimenti:)
-
-[**Regole Opzionali	109**](#regole-opzionali)
-
-[Varianti di Regole	109](#varianti-di-regole)
-
-[Regola Opzionale: Gestione Avanzata del Morale	109](#regola-opzionale:-gestione-avanzata-del-morale)
-
-[Integrazione Tematica	111](#integrazione-tematica)
-
-[**Licenza	112**](#licenza)
-
-# 
+  <!-- illustrazione: image1 -->
+---
 
 # Introduzione {#introduzione}
 
@@ -185,8 +19,6 @@ In pratica, *Sovereign Havoc* aggiunge un elemento gestionale al gioco, dove pot
 Pensato principalmente per il gioco solitario, *Sovereign Havoc* ti permette di espandere l'esperienza di gioco anche quando sei da solo, mantenendo il controllo su ogni aspetto del dominio senza bisogno di un GM. Tuttavia, se preferisci giocare in gruppo, potrai facilmente adattare queste regole per coinvolgere altri giocatori e condividere con loro la gestione del tuo regno.
 
 *Sovereign Havoc* non è solo una serie di numeri e risorse: è un'estensione della tua storia, una rappresentazione delle scelte e delle conquiste del tuo Eroe. Ogni decisione che prendi può influenzare il futuro del dominio, portandolo alla gloria o alla rovina. Sei pronto a diventare un signore di terre e a guidare il tuo popolo verso un nuovo destino?
-
-## 
 
 ## Precondizioni per accedere al domain play {#precondizioni-per-accedere-al-domain-play}
 
@@ -236,7 +68,7 @@ Ogni dominio offre un'esperienza unica, con vantaggi e difficoltà specifiche. E
 
 Una volta scelto il dominio, è il momento di definire le risorse e le strutture con cui inizi.
 
-### **Risorse Iniziali** {#risorse-iniziali}
+### Risorse Iniziali {#risorse-iniziali}
 
 Ogni dominio parte con un set di risorse di base. Per esempio:
 
@@ -244,7 +76,7 @@ Ogni dominio parte con un set di risorse di base. Per esempio:
 * **Cibo**: 20 unità per un Villaggio Prosperoso, 10 per una Rocca di Frontiera, 15 per un Tempio Abbandonato.  
 * **Manodopera**: 10 lavoratori per un Villaggio Prosperoso, 5 soldati per una Rocca di Frontiera, 8 accoliti per un Tempio Abbandonato.
 
-### **Strutture di Base** {#strutture-di-base}
+### Strutture di Base {#strutture-di-base}
 
 Ogni dominio ha alcune strutture iniziali già pronte, che forniscono i servizi essenziali e permettono di iniziare a sviluppare il territorio.
 
@@ -258,9 +90,7 @@ Questa impostazione iniziale è solo il punto di partenza. Man mano che il tuo d
 
 Per far prosperare il tuo dominio in *Sovereign Havoc*, dovrai gestire con attenzione una serie di risorse chiave. Queste risorse rappresentano la spina dorsale del tuo territorio e sono fondamentali per costruire strutture, mantenere la popolazione e difendere il dominio. Una gestione oculata delle risorse ti permetterà di far crescere il tuo dominio, mentre la carenza o lo spreco di risorse potrebbe portare a gravi problemi.
 
-### 
-
-### **Tipi di Risorse** {#tipi-di-risorse}
+### Tipi di Risorse {#tipi-di-risorse}
 
 Il tuo dominio richiede la gestione di diverse risorse principali. Ognuna di queste risorse ha un ruolo specifico e può essere utilizzata in modi diversi per migliorare e proteggere il tuo territorio.
 
@@ -269,7 +99,7 @@ Il tuo dominio richiede la gestione di diverse risorse principali. Ognuna di que
 * **Legname**: Il legname è una risorsa fondamentale per la costruzione e la riparazione di strutture. Viene raccolto dalle foreste o acquistato da mercanti. Il legname è particolarmente importante per espandere il dominio, costruendo nuove case, fortificazioni e strumenti.  
 * **Manodopera**: La manodopera rappresenta la forza lavoro del dominio, necessaria per costruire strutture, raccogliere risorse e difendere il territorio. La manodopera può consistere in lavoratori civili, soldati, o specialisti come artigiani e maghi. Puoi aumentare la tua manodopera attraverso l'arruolamento, l'immigrazione, o la conversione di prigionieri catturati.
 
-### **Meccaniche di Raccolta e Gestione** {#meccaniche-di-raccolta-e-gestione}
+### Meccaniche di Raccolta e Gestione {#meccaniche-di-raccolta-e-gestione}
 
 Gestire le risorse del dominio richiede pianificazione e attenzione, ma con le giuste meccaniche puoi tenere tutto sotto controllo. Ecco alcune regole semplici per raccogliere e gestire le risorse:
 
@@ -294,31 +124,29 @@ La gestione delle risorse è il cuore di *Sovereign Havoc*. Bilanciare produzion
 
 Le strutture costituiscono la base su cui si sviluppa il tuo dominio in *Sovereign Havoc*. Costruire e migliorare edifici non solo rafforza la tua posizione, ma apre anche nuove opportunità per espandere e proteggere il tuo territorio. La gestione delle strutture è fondamentale per garantire la crescita e la prosperità del dominio.
 
-### 
-
-### **Edifici di Base** {#edifici-di-base}
+### Edifici di Base {#edifici-di-base}
 
 Ogni dominio inizia con alcune strutture di base, che offrono i servizi essenziali per mantenere il territorio funzionale. Man mano che avanzi nel gioco, potrai costruire ulteriori edifici per soddisfare le esigenze crescenti del tuo dominio. Ecco alcune delle strutture chiave che puoi costruire:
 
-### **Fattoria** {#fattoria}
+### Fattoria {#fattoria}
 
 * **Descrizione**: La fattoria è la spina dorsale della produzione alimentare del tuo dominio. Qui, la manodopera coltiva campi e alleva bestiame, garantendo un flusso costante di cibo per la popolazione e le truppe.  
 * **Effetto**: Ogni turno di gestione, la fattoria produce una quantità fissa di unità di cibo, proporzionata alla manodopera impiegata.  
 * **Costo di Costruzione**: 10 unità di Legname, 5 unità di Manodopera, 200 monete d’oro.
 
-### **Officina** {#officina}
+### Officina {#officina}
 
 * **Descrizione**: L'officina è il centro produttivo del dominio, dove artigiani e fabbri lavorano per creare armi, armature, strumenti e altre merci. È fondamentale per sostenere le operazioni militari e per il commercio.  
 * **Effetto**: Ogni turno di gestione, l'officina produce equipaggiamento di base o ripara strumenti e armi danneggiate. Può anche generare entrate extra attraverso il commercio.  
 * **Costo di Costruzione**: 15 unità di Legname, 10 unità di Manodopera, 250 monete d’oro.
 
-### **Caserma** {#caserma}
+### Caserma {#caserma}
 
 * **Descrizione**: La caserma è il fulcro della difesa del dominio. Qui, i soldati vengono addestrati e alloggiati, pronti a difendere il territorio da minacce esterne o a partecipare a campagne militari.  
 * **Effetto**: Ogni turno di gestione, la caserma permette di arruolare e addestrare un certo numero di truppe, proporzionale alle risorse investite.  
 * **Costo di Costruzione**: 20 unità di Legname, 15 unità di Manodopera, 300 monete d’oro.
 
-### **Miglioramenti** {#miglioramenti}
+### Miglioramenti {#miglioramenti}
 
 Oltre a costruire nuovi edifici, puoi investire risorse per migliorare le strutture esistenti. I miglioramenti aumentano l'efficienza delle strutture, sbloccano nuove capacità o potenziano i benefici forniti al dominio. Ogni miglioramento richiede un investimento in risorse e potrebbe richiedere tempo per essere completato.
 
@@ -337,17 +165,15 @@ Oltre a costruire nuovi edifici, puoi investire risorse per migliorare le strutt
 
 Migliorare le strutture del dominio è un investimento strategico che può portare a una maggiore prosperità e a una difesa più solida. Pianifica attentamente quali edifici potenziare in base alle esigenze del tuo dominio e alle sfide che ti attendono.
 
-## 
-
 ## Espandere ed evolvere il Dominio {#espandere-ed-evolvere-il-dominio}
 
 La gestione di un dominio non si limita alla costruzione e al miglioramento delle strutture esistenti; con il tempo e le giuste risorse, il tuo dominio può espandersi e evolversi in modi che riflettono le scelte strategiche e le imprese eroiche del tuo personaggio. Questa sezione esplora come espandere i confini del tuo dominio e come le tue decisioni possono trasformare il territorio in un potere sempre crescente.
 
-### **Colonizzazione ed espansione** {#colonizzazione-ed-espansione}
+### Colonizzazione ed espansione {#colonizzazione-ed-espansione}
 
 Un dominio prospero non rimane mai statico. Esplorare nuovi territori, scoprire risorse nascoste e conquistare nuove terre sono passi fondamentali per far crescere la tua influenza e assicurarti che il tuo dominio sia in grado di affrontare qualsiasi sfida. Ecco come puoi espandere i confini del tuo regno:
 
-#### **Esplorazione di Territori Adiacenti**
+#### Esplorazione di Territori Adiacenti
 
 Le terre circostanti il tuo dominio possono nascondere risorse preziose, rovine dimenticate o persino piccole comunità che potrebbero essere integrate nel tuo regno. L'Eroe può inviare spedizioni di esplorazione per mappare questi territori e determinare il loro valore.
 
@@ -359,7 +185,7 @@ Per esplorare un territorio adiacente, l'Eroe deve spendere una certa quantità 
 * **Territorio Ostile**: Incontri pericoli come tribù di predoni o creature selvagge. Dovrai decidere se combattere o negoziare.  
 * **Nuove Terre**: Trovi territori fertili pronti per essere colonizzati. Potrai costruire nuovi insediamenti e espandere le tue capacità produttive.
 
-#### **Conquista di Nuovi Territori**
+#### Conquista di Nuovi Territori
 
 A volte, la migliore difesa è una buona espansione. L'Eroe può decidere di conquistare nuovi territori, sottomettendo piccole città-stato, fortezze o territori indifesi.
 
@@ -370,11 +196,11 @@ Per conquistare un territorio, l'Eroe deve condurre una campagna militare, inves
 * **Annessione Riuscita**: Il nuovo territorio viene integrato nel dominio, aumentando le risorse disponibili e la popolazione. Potrai subito iniziare a costruire strutture e sfruttare le risorse locali.  
 * **Resistenza e Rivolta**: Anche dopo la conquista, il territorio può opporre resistenza. Dovrai gestire possibili rivolte o convincere la popolazione della legittimità del tuo governo.
 
-### **Evoluzione** {#evoluzione}
+### Evoluzione {#evoluzione}
 
 Man mano che il tuo dominio cresce, esso non solo espande i suoi confini, ma evolve anche in risposta alle tue decisioni. Ogni scelta che fai può influenzare il futuro del dominio, trasformando il tuo territorio in una potenza regionale o, se mal gestito, in un dominio fragile e vulnerabile.
 
-#### **Alleanze e Diplomatiche**
+#### Alleanze e Diplomatiche
 
 Stringere alleanze con altri domini, città-stato o ordini militari può fornire supporto e sicurezza al tuo territorio. Queste alleanze possono portare benefici commerciali, militari o magici, a seconda dei partner scelti.
 
@@ -385,7 +211,7 @@ L'Eroe può usare Competenze come *Diplomazia* o *Carisma* per negoziare alleanz
 * **Alleanza Solida**: Ottieni supporto militare o economico dai tuoi alleati. Questo può ridurre i costi di mantenimento delle truppe o aumentare le entrate del dominio.  
 * **Alleanza Tesa**: La relazione è fragile, richiedendo sforzi continui per mantenerla stabile. Potrebbero esserci richieste frequenti di assistenza da parte del tuo alleato.
 
-#### **Difesa dalle Minacce Esterne**
+#### Difesa dalle Minacce Esterne
 
 Man mano che il tuo dominio si espande, attirerà inevitabilmente l'attenzione di nemici esterni, che potrebbero tentare di saccheggiare le tue terre o di conquistare il territorio. Difendere il dominio diventerà una delle tue priorità.
 
@@ -398,8 +224,6 @@ Quando una minaccia esterna si manifesta, come un esercito invasore o una banda 
 
 L'espansione e l'evoluzione del dominio in *Sovereign Havoc* sono un riflesso diretto delle tue scelte e azioni. Ogni nuovo territorio conquistato, ogni alleanza forgiata e ogni minaccia respinta contribuisce a scrivere la storia del tuo dominio, rendendolo un luogo di potere e di opportunità—o un campo di battaglia per sopravvivere.
 
-# 
-
 # Gestione del Dominio in Solitario {#gestione-del-dominio-in-solitario}
 
 Gestire un dominio richiede non solo la forza e la determinazione di un grande leader, ma anche un'attenta amministrazione e pianificazione strategica. In *Sovereign Havoc*, il successo del tuo dominio dipende dalla tua capacità di bilanciare risorse, prendere decisioni informate e pianificare lo sviluppo a lungo termine. La gestione del dominio in solitario ti offre la possibilità di mettere alla prova le tue abilità di leadership, con strumenti e meccaniche progettati per facilitare l'esperienza.
@@ -408,7 +232,7 @@ Gestire un dominio richiede non solo la forza e la determinazione di un grande l
 
 Una buona amministrazione è essenziale per garantire che il tuo dominio prosperi. Pianificare con attenzione lo sviluppo e l'uso delle risorse ti permetterà di far crescere il tuo territorio in modo sostenibile, affrontando le sfide che si presenteranno.
 
-### **Pianificazione** {#pianificazione}
+### Pianificazione {#pianificazione}
 
 La pianificazione è il cuore della gestione del dominio. Ti permette di determinare come allocare le risorse, quali strutture costruire o migliorare, e quali obiettivi perseguire a breve e lungo termine.
 
@@ -421,7 +245,7 @@ Usa schede di tracciamento per monitorare lo stato delle risorse, le strutture e
 * **Tabella della Produzione**: Usa questa tabella per calcolare la produzione di cibo, legname, e altri beni a ogni turno, in base alle strutture e alla manodopera disponibile.  
 * **Tabella degli Eventi**: Determina se si verificano eventi speciali che potrebbero influenzare la produzione o richiedere interventi immediati.
 
-### **Bilancio e Risorse** {#bilancio-e-risorse}
+### Bilancio e Risorse {#bilancio-e-risorse}
 
 Un bilancio equilibrato è cruciale per la sostenibilità del tuo dominio. Dovrai gestire attentamente le entrate e le uscite, evitando di sovraccaricare le tue risorse e assicurandoti di avere sempre ciò che serve per affrontare le emergenze o cogliere opportunità.
 
@@ -447,7 +271,7 @@ Un bilancio equilibrato è cruciale per la sostenibilità del tuo dominio. Dovra
 
 Gli eventi casuali e gli incontri imprevisti possono aggiungere una dose di sfida e imprevedibilità alla gestione del tuo dominio. Questi eventi possono portare opportunità, minacce o problemi da risolvere, richiedendo al tuo Eroe di prendere decisioni strategiche per proteggere e far prosperare il territorio. Per generare questi eventi, utilizza le seguenti tabelle d66, che coprono una vasta gamma di situazioni, dalle opportunità commerciali ai disastri naturali.
 
-### **Tabelle di Eventi** {#tabelle-di-eventi}
+### Tabelle di Eventi {#tabelle-di-eventi}
 
 Ogni volta che il gioco richiede un evento casuale, lancia due dadi a sei facce: uno per le decine e l'altro per le unità. Il risultato ti indicherà l'evento che si verifica nel tuo dominio.
 
@@ -490,7 +314,7 @@ Ogni volta che il gioco richiede un evento casuale, lancia due dadi a sei facce:
 | **65** | **Disastro Magico** | Un incantesimo fuori controllo o un rituale fallito provoca danni nel tuo dominio. Perdi una struttura o subisci una riduzione del 50% della produzione di tutte le risorse per un turno. |
 | **66** | **Miracolo Naturale** | Un evento naturale miracoloso porta abbondanza al tuo dominio. Raddoppia la produzione di tutte le risorse per questo turno e guadagna 1d6 unità di Oro. |
 
-### **Risoluzione degli Eventi** {#risoluzione-degli-eventi}
+### Risoluzione degli Eventi {#risoluzione-degli-eventi}
 
 Gli eventi generati dalle tabelle possono avere un impatto significativo sul tuo dominio. Per risolverli, segui queste semplici regole:
 
@@ -503,7 +327,7 @@ Gli eventi generati dalle tabelle possono avere un impatto significativo sul tuo
 
 La diplomazia è uno strumento potente per espandere l'influenza del tuo dominio e gestire le relazioni con altri territori, regni, o personaggi importanti. Anche in un contesto solitario, l'arte della diplomazia ti permette di costruire alleanze, risolvere conflitti e sfruttare opportunità commerciali che possono portare prosperità al tuo dominio. In *Sovereign Havoc*, la diplomazia non si limita alle parole: le azioni del tuo Eroe, le sue competenze, e le decisioni strategiche determineranno il successo delle tue interazioni con PNG e altri domini.
 
-### **Interazioni con PNG** {#interazioni-con-png}
+### Interazioni con PNG {#interazioni-con-png}
 
 Durante la gestione del dominio, potrai incontrare vari PNG (personaggi non giocanti) o interagire con altri domini. Queste interazioni possono essere diplomatiche, commerciali o conflittuali, e richiederanno un uso attento delle risorse e delle competenze dell'Eroe.
 
@@ -518,7 +342,7 @@ Per negoziare con successo un trattato, usa una Prova di *Diplomazia* o *Carisma
 * **Successo**: Ottieni i benefici del trattato, come risorse extra, truppe alleate o accesso a mercati vantaggiosi.  
 * **Fallimento**: Il negoziato fallisce o l'altra parte chiede ulteriori concessioni che potresti non essere disposto a fare. Potresti dover decidere se accettare un compromesso o ritirarti dall'accordo.
 
-#### **Relazioni Commerciali**
+#### Relazioni Commerciali
 
 Il commercio è una delle principali fonti di ricchezza e risorse per un dominio. Stabilire relazioni commerciali con altri domini o PNG può garantire un flusso costante di beni e oro, oltre a rafforzare i legami diplomatici.
 
@@ -527,7 +351,7 @@ Per stabilire una relazione commerciale, effettua una Prova di *Diplomazia* o *C
 * **Successo**: L'accordo commerciale viene concluso e iniziano le transazioni regolari.  
 * **Fallimento**: L'altra parte non è convinta, e l'accordo commerciale non viene siglato. Potresti tentare di migliorare l'offerta o cercare altri partner commerciali.
 
-#### **Risoluzione dei Conflitti Diplomatici**
+#### Risoluzione dei Conflitti Diplomatici
 
 Non tutte le interazioni diplomatiche vanno come previsto. A volte, dovrai risolvere conflitti con altri domini, che possono variare da dispute territoriali a rivendicazioni su risorse condivise.
 
@@ -536,23 +360,23 @@ Per risolvere un conflitto diplomatico senza ricorrere alla guerra, effettua una
 * **Successo**: Il conflitto viene risolto pacificamente, con possibili concessioni minori da entrambe le parti.  
 * **Fallimento**: Il conflitto si intensifica, e potresti dover preparare il tuo dominio a un confronto militare o accettare la perdita di risorse.
 
-### **Uso delle Competenze** {#uso-delle-competenze}
+### Uso delle Competenze {#uso-delle-competenze}
 
 Le Competenze Specializzate del tuo Eroe, come *Diplomazia*, *Carisma* e *Intuito*, giocano un ruolo cruciale nelle interazioni diplomatiche. Utilizzarle con saggezza può fare la differenza tra un trattato di successo e un conflitto devastante.
 
-#### **Diplomazia**
+#### Diplomazia
 
 La competenza in *Diplomazia* rappresenta l'abilità dell'Eroe di negoziare trattati, costruire alleanze e risolvere dispute. È fondamentale nelle interazioni con altri domini e PNG che richiedono una comunicazione chiara e convincente.
 
 Usa *Diplomazia* per negoziare accordi commerciali, alleanze militari, o patti di non aggressione. Un'alta competenza in *Diplomazia* aumenta le probabilità di successo nelle prove e può portare a condizioni più favorevoli per il tuo dominio.
 
-#### **Carisma**
+#### Carisma
 
 *Carisma* riflette il magnetismo personale dell'Eroe, la capacità di ispirare fiducia e persuasione negli altri. È utile non solo in diplomazia, ma anche nel mantenere alto il morale della popolazione e delle truppe.
 
 Usa *Carisma* per influenzare i leader di altri domini, risolvere conflitti interni o esterni e ottenere supporto in situazioni critiche. Il successo nelle prove di *Carisma* può trasformare un incontro difficile in un'opportunità vantaggiosa.
 
-#### **Intuito**
+#### Intuito
 
 *Intuito* permette all'Eroe di leggere le situazioni e le persone, cogliendo segnali nascosti e comprendendo le vere intenzioni degli interlocutori. È particolarmente utile nelle negoziazioni e nei momenti di tensione diplomatica.
 
@@ -562,29 +386,29 @@ Usa *Intuito* per valutare la sincerità di un'offerta, anticipare mosse avversa
 
 Mentre il tuo dominio si espande e prospera, non saranno solo le minacce esterne a richiedere la tua attenzione. I problemi interni possono mettere alla prova la stabilità e la coesione del tuo regno. Che si tratti di rivolte, conflitti tra fazioni, o epidemie, affrontare queste sfide richiede una leadership forte e decisioni rapide. In *Sovereign Havoc*, la gestione efficace dei problemi interni può fare la differenza tra un dominio che prospera e uno che crolla sotto il peso delle tensioni interne.
 
-### **Gestione dei Problemi Interni** {#gestione-dei-problemi-interni}
+### Gestione dei Problemi Interni {#gestione-dei-problemi-interni}
 
 Il tuo dominio non è immune ai conflitti e alle crisi interne. Quando sorgono problemi, dovrai intervenire per ristabilire l'ordine, proteggere la popolazione e mantenere la produttività del territorio.
 
-#### **Rivolte**
+#### Rivolte
 
 Quando la popolazione è insoddisfatta, a causa di tasse elevate, carestie, o malgoverno, può esplodere in una rivolta. Le rivolte possono causare danni significativi alle strutture e ridurre la produttività del dominio.
 
 Per affrontare una rivolta, l'Eroe può scegliere di reprimere la rivolta con la forza o negoziare con i ribelli. Usa una Prova di *Carisma* per negoziare o *Combattimento Ravvicinato* per reprimere. Il fallimento potrebbe portare a ulteriori tensioni e perdite.
 
-#### **Conflitti tra Fazioni**
+#### Conflitti tra Fazioni
 
 Diverse fazioni all'interno del dominio—come nobili, mercanti, o gruppi religiosi—possono entrare in conflitto per il potere o le risorse. Se non gestiti, questi conflitti possono destabilizzare il dominio.
 
 Usa una Prova di *Diplomazia* o *Intuito* per mediare tra le fazioni. Una risoluzione positiva può portare a un rafforzamento delle alleanze interne, mentre un fallimento può esacerbare il conflitto, richiedendo ulteriori risorse o interventi.
 
-#### **Epidemie**
+#### Epidemie
 
 Le epidemie possono devastare la popolazione del dominio, riducendo la manodopera disponibile e diffondendo il panico. Senza un intervento rapido, possono portare a morti massicce e un crollo della produttività.
 
 Per gestire un'epidemia, l'Eroe può investire risorse in rimedi o cercare l'aiuto di guaritori. Usa una Prova di *Curare* per contenere l'epidemia o spendi Oro e Cibo per distribuire medicinali. Il successo riduce l'impatto dell'epidemia, mentre il fallimento può causare gravi perdite.
 
-### **Tabelle di Risoluzione** {#tabelle-di-risoluzione}
+### Tabelle di Risoluzione {#tabelle-di-risoluzione}
 
 Quando si verificano problemi interni, puoi utilizzare le seguenti tabelle d66 per determinare la gravità dei problemi e le possibili soluzioni basate sulle azioni dell'Eroe.
 
@@ -627,8 +451,6 @@ Quando si verificano problemi interni, puoi utilizzare le seguenti tabelle d66 p
 | **65** | **Rivolta su Larga Scala** | Una rivolta massiccia minaccia di abbattere il tuo governo. Usa una Prova di Combattimento Ravvicinato con penalità di \-4 per reprimere. Se fallisci, il dominio è scosso da violenze e perdite enormi. |
 | **66** | **Scisma Religioso** | Un conflitto religioso divide il dominio, portando a scontri violenti. Usa una Prova di Diplomazia con penalità di \-4 per risolvere. Se fallisci, perdi 2d6 unità di Manodopera e subisci una riduzione delle risorse. |
 
-# 
-
 # Eserciti e Battaglie in Solitario {#eserciti-e-battaglie-in-solitario}
 
 Una parte cruciale della gestione di un dominio in *Sovereign Havoc* è la capacità di difenderlo e di espandere i suoi confini attraverso la forza militare. La creazione e il mantenimento di un esercito non solo proteggono il territorio dalle minacce esterne, ma consentono anche di esercitare pressione sui nemici, conquistare nuovi territori e risolvere conflitti con la forza. In questa sezione, esploreremo come reclutare e mantenere truppe, nonché le diverse tipologie di unità militari disponibili.
@@ -637,7 +459,7 @@ Una parte cruciale della gestione di un dominio in *Sovereign Havoc* è la capac
 
 Per costruire un esercito che sia all'altezza delle sfide che il tuo dominio deve affrontare, dovrai reclutare truppe, mantenerle e garantire che siano pronte a combattere quando necessario. La gestione delle truppe richiede risorse, pianificazione e una strategia chiara per il loro utilizzo.
 
-### **Reclutamento di Truppe** {#reclutamento-di-truppe}
+### Reclutamento di Truppe {#reclutamento-di-truppe}
 
  Il reclutamento di truppe è il processo attraverso il quale trasformi la manodopera del tuo dominio in forze militari. Questo può includere il reclutamento di contadini per formare la fanteria, l'arruolamento di mercenari per rinforzare le tue fila, o la creazione di unità specializzate come arcieri o cavalieri.
 
@@ -663,7 +485,7 @@ Una volta reclutate, le truppe devono essere mantenute. Questo include il pagame
 
 Il mantenimento delle truppe influisce direttamente sul loro morale e fedeltà. Se non puoi pagare o nutrire le tue truppe adeguatamente, il morale scenderà e potrebbe portare a diserzioni o ammutinamenti. Usa una Prova di *Carisma* o paga una tassa di emergenza per mantenere le truppe sotto controllo in caso di crisi.
 
-### **Tipologie di Truppe** {#tipologie-di-truppe}
+### Tipologie di Truppe {#tipologie-di-truppe}
 
 Diverse tipologie di truppe offrono vantaggi unici in battaglia. La scelta delle truppe dipende dalle risorse disponibili, dalla strategia militare del tuo dominio, e dalle minacce specifiche che dovrai affrontare.
 
@@ -675,7 +497,6 @@ Diverse tipologie di truppe offrono vantaggi unici in battaglia. La scelta delle
   * **Ruolo**: La fanteria pesante è formata da soldati ben equipaggiati con armature e armi pesanti. Sono l'élite della fanteria, capaci di resistere a colpi duri e di infliggere danni considerevoli.  
   * **Vantaggi**: Alta resistenza e potenza d'attacco; ideale per mantenere le posizioni o per assalti diretti.  
   * **Svantaggi**: Costi elevati di reclutamento e mantenimento; richiede più risorse per mantenere l'efficienza.
-
 
 * **Arcieri**:  
   * **Ruolo**: Gli arcieri sono truppe specializzate nel combattimento a distanza. Possono infliggere danni significativi prima che il nemico entri in contatto con la tua fanteria.  
@@ -690,17 +511,15 @@ Diverse tipologie di truppe offrono vantaggi unici in battaglia. La scelta delle
   * **Vantaggi**: Non consumano risorse come cibo; reclutamento rapido e flessibile.  
   * **Svantaggi**: Costi di mantenimento più alti; fedeltà limitata al pagamento regolare.
 
-## 
-
 ## Risoluzione delle Battaglie {#risoluzione-delle-battaglie}
 
 Quando arriva il momento di difendere il tuo dominio o di espandere i suoi confini attraverso la guerra, avrai bisogno di un sistema semplice ma efficace per risolvere le battaglie in solitario. Questo sistema si basa sui valori di ABILITÀ, FORTUNA e il morale delle truppe, consentendoti di gestire scontri, assedi e attacchi senza la necessità di un GM.
 
-### **Sistema di Battaglia** {#sistema-di-battaglia}
+### Sistema di Battaglia {#sistema-di-battaglia}
 
 Il sistema di battaglia è progettato per essere rapido e facile da gestire, permettendoti di determinare l'esito degli scontri senza complicazioni eccessive.
 
-#### **Preparazione della Battaglia**
+#### Preparazione della Battaglia
 
 * **Determina la Forza d'Attacco**: Ogni esercito coinvolto nella battaglia calcola la propria Forza d'Attacco sommando:
 
@@ -709,7 +528,7 @@ Il sistema di battaglia è progettato per essere rapido e facile da gestire, per
 
 * **Determina la TENACIA delle Truppe**: Ogni esercito ha un valore totale di TENACIA, che rappresenta la resistenza complessiva delle truppe in battaglia. Somma la TENACIA di tutte le unità coinvolte per determinare la TENACIA totale.
 
-#### **Svolgimento della Battaglia**
+#### Svolgimento della Battaglia
 
 * **Tiro di Battaglia**: Ogni esercito lancia 2d6 e aggiunge il risultato alla propria Forza d'Attacco.  
 * **Confronto dei Risultati**: Confronta i risultati tra i due eserciti:  
@@ -717,13 +536,13 @@ Il sistema di battaglia è progettato per essere rapido e facile da gestire, per
   * La differenza tra i due risultati determina il numero di punti TENACIA persi dall'esercito sconfitto.  
 * **Ripetizione del Processo**: Continua a ripetere i Tiri di Battaglia finché uno degli eserciti non vede la propria TENACIA ridotta a zero, determinando così la sconfitta.
 
-#### **Determinazione dell'Esito**
+#### Determinazione dell'Esito
 
 * **Vittoria**: L'esercito vincente ha la possibilità di saccheggiare risorse, prendere prigionieri, o conquistare il territorio nemico.  
 * **Sconfitta**: L'esercito sconfitto deve ritirarsi, perdendo una parte significativa delle sue truppe. Potrebbe anche subire ulteriori conseguenze come perdita di morale o risorse.  
 * **Patta**: Se entrambi gli eserciti hanno una TENACIA molto bassa ma non è chiaro un vincitore, entrambe le parti potrebbero decidere di ritirarsi, terminando la battaglia in stallo.
 
-### **Tabelle di Risultato** {#tabelle-di-risultato}
+### Tabelle di Risultato {#tabelle-di-risultato}
 
 Le seguenti tabelle d66 ti aiuteranno a determinare gli esiti specifici delle battaglie, inclusi assedi, difese, e attacchi, basati sul risultato della battaglia e su eventuali fattori speciali come il terreno, il supporto esterno o la sorpresa tattica.
 
@@ -766,17 +585,15 @@ Le seguenti tabelle d66 ti aiuteranno a determinare gli esiti specifici delle ba
 | **65** | **Accerchiamento** | Riesci ad accerchiare il nemico, tagliando ogni via di fuga. Aumenta la tua Forza d'Attacco di 4 punti e guadagna risorse extra in caso di vittoria. |
 | **66** | **Fuga Caotica** | Il nemico è in rotta totale. Aumenta il morale delle tue truppe di 2 punti e recupera 1d6 unità di risorse dal bottino lasciato indietro. |
 
-## 
-
 ## Gestione delle Perdite e delle Vittorie {#gestione-delle-perdite-e-delle-vittorie}
 
 Dopo ogni battaglia, sia che tu abbia vinto o perso, ci sono conseguenze che devono essere affrontate. La gestione delle perdite, la riparazione delle strutture danneggiate, e il recupero delle truppe sono tutte operazioni essenziali per mantenere il dominio stabile e preparato per le sfide future. Questa sezione fornisce le regole e le linee guida per gestire le conseguenze delle battaglie e il morale dell'esercito.
 
-### **Conseguenze delle Battaglie** {#conseguenze-delle-battaglie}
+### Conseguenze delle Battaglie {#conseguenze-delle-battaglie}
 
 Le battaglie in *Sovereign Havoc* non sono solo eventi isolati; hanno un impatto duraturo sul tuo dominio. Dovrai gestire le perdite, sfruttare le ricompense, e riparare i danni subiti per garantire che il tuo esercito e il tuo territorio rimangano forti.
 
-#### **Gestione delle Perdite di Risorse**
+#### Gestione delle Perdite di Risorse
 
 Ogni battaglia comporta delle perdite, che possono includere Manodopera, Oro, Cibo, e altre risorse. Queste perdite devono essere gestite con attenzione per evitare il collasso economico del dominio.
 
@@ -794,7 +611,7 @@ Usa la seguente tabella per determinare i costi di riparazione:
 
 **Perdite di Truppe**: Dopo una battaglia, conta il numero di truppe perse e aggiorna la tua scheda del dominio. Le perdite possono essere sostituite reclutando nuove truppe, ma questo richiede tempo e risorse.
 
-#### **Ricompense di Battaglia**
+#### Ricompense di Battaglia
 
 Le vittorie in battaglia portano ricompense che possono rafforzare il dominio. Queste ricompense possono includere Oro, risorse saccheggiate, e l'annessione di nuovi territori.
 
@@ -808,11 +625,11 @@ Se la battaglia si è svolta in un territorio nemico, puoi saccheggiare risorse.
 
 **Annessione di Territori**: Se hai conquistato un territorio nemico, puoi decidere di annetterlo al tuo dominio. Questo porta nuovi benefici come manodopera, risorse naturali, o nuove strutture.
 
-### **Recupero e Morale** {#recupero-e-morale}
+### Recupero e Morale {#recupero-e-morale}
 
 Il morale delle tue truppe e la loro capacità di recuperare dalle perdite sono cruciali per mantenere un esercito efficace. Dopo ogni battaglia, è importante gestire il morale e il recupero delle truppe per prepararle ai conflitti futuri.
 
-#### **Recupero delle Truppe**
+#### Recupero delle Truppe
 
 Dopo una battaglia, le truppe superstiti devono essere curate e riorganizzate. Puoi spendere risorse per accelerare il recupero o rischiare di affrontare il prossimo scontro con un esercito indebolito.
 
@@ -826,7 +643,7 @@ Puoi accelerare il recupero delle truppe spendendo risorse extra:
 | 15 unità di Oro | \+2 TENACIA |
 | 5 unità di Cibo e 5 Oro | \+1d6 TENACIA |
 
-#### **Gestione del Morale**
+#### Gestione del Morale
 
 Il morale delle truppe influisce direttamente sulla loro efficacia in battaglia e sulla loro fedeltà. Il morale può essere influenzato da vittorie, sconfitte, mantenimento, e altre decisioni strategiche.
 
@@ -838,7 +655,7 @@ Il morale delle truppe influisce direttamente sulla loro efficacia in battaglia 
 
 **Decremento del Morale**: Se il morale scende sotto un certo livello (-3), le truppe potrebbero iniziare a disertare o a rifiutarsi di combattere. Effettua una Prova di *Carisma* ogni turno per evitare il crollo totale del morale.
 
-### **Esempio di Gestione Post-Battaglia** {#esempio-di-gestione-post-battaglia}
+### Esempio di Gestione Post-Battaglia {#esempio-di-gestione-post-battaglia}
 
 Dopo una dura battaglia in cui il tuo esercito ha subito significative perdite, decidi di spendere 20 unità di Oro e 10 unità di Cibo per accelerare il recupero della TENACIA delle tue truppe. Ottieni un recupero di \+3 punti TENACIA, riportando il tuo esercito in condizioni quasi ottimali. Effettui anche una Prova di *Carisma*, con successo, e organizzi una piccola celebrazione per onorare i caduti e rafforzare la fedeltà delle truppe, guadagnando così 1 punto di morale.
 
@@ -850,7 +667,7 @@ La gestione di un dominio in *Sovereign Havoc* non è un'attività separata dall
 
 Le avventure dell'Eroe non solo arricchiscono la sua esperienza e potenza, ma possono anche portare benefici diretti al dominio. Allo stesso modo, le sfide e le esigenze del dominio possono spingere l'Eroe a intraprendere missioni specifiche per proteggere e migliorare il suo territorio.
 
-#### **Missioni Legate al Dominio**
+#### Missioni Legate al Dominio
 
 Le missioni legate al dominio sono avventure che l'Eroe intraprende con l'obiettivo di migliorare il suo dominio o di risolvere problemi interni. Queste missioni possono variare dal recupero di risorse critiche alla difesa del territorio contro minacce esterne, fino alla diplomazia per stringere alleanze utili.
 
@@ -907,7 +724,7 @@ Le missioni possono essere generate in base alle esigenze del dominio, agli even
 
 Le missioni specifiche del dominio sono avventure particolari che hanno un impatto diretto sul territorio gestito dall'Eroe. Queste missioni sono concepite per affrontare sfide particolari, sfruttare opportunità o risolvere problemi che minacciano la prosperità del dominio. Ogni missione è legata a un obiettivo concreto che, se completato con successo, può portare vantaggi significativi al dominio.
 
-### **Esempi di Missioni** {#esempi-di-missioni}
+### Esempi di Missioni {#esempi-di-missioni}
 
 Ecco alcuni esempi di missioni specifiche che possono sorgere durante la gestione del dominio. Queste missioni possono essere personalizzate in base alla situazione corrente del dominio e alle capacità dell'Eroe.
 
@@ -951,7 +768,7 @@ Una creatura magica o una forza oscura si è stabilita in un'area del dominio, c
 
 **Ricompensa**: La rimozione della minaccia porta un aumento del morale (+2) e la liberazione di risorse (1d6 unità di Oro o Cibo) precedentemente inaccessibili a causa del pericolo.
 
-### **Risoluzione delle Missioni** {#risoluzione-delle-missioni}
+### Risoluzione delle Missioni {#risoluzione-delle-missioni}
 
 La risoluzione delle missioni specifiche del dominio è cruciale per determinare l'impatto che le azioni dell'Eroe avranno sul territorio. Ecco come gestire il successo o il fallimento delle missioni e le relative ricompense.
 
@@ -971,13 +788,11 @@ La risoluzione delle missioni specifiche del dominio è cruciale per determinare
 
 Le azioni e le scelte dell'Eroe non si limitano a impatti immediati; esse possono plasmare il futuro del dominio per anni, se non per generazioni. Questa sezione esplora come le decisioni dell'Eroe influenzano l'evoluzione a lungo termine del dominio e introduce il concetto di *Eredità dell'Eroe*, offrendo regole per rappresentare come il dominio possa continuare a prosperare o decadere nel tempo, anche dopo la fine delle avventure attive dell'Eroe.
 
-### **Evoluzione del Dominio** {#evoluzione-del-dominio}
+### Evoluzione del Dominio {#evoluzione-del-dominio}
 
 Ogni decisione presa dall'Eroe, dalle battaglie combattute alle missioni completate, contribuisce all'evoluzione del dominio. Questi cambiamenti si riflettono nelle risorse disponibili, nella popolazione, e nelle alleanze formate o distrutte.
 
-#### 
-
-#### **Sviluppo delle Risorse**
+#### Sviluppo delle Risorse
 
 Le risorse del dominio, come Oro, Cibo, Legname, e Manodopera, possono aumentare o diminuire in base alle scelte dell'Eroe. Ad esempio, l'espansione territoriale attraverso missioni esplorative può portare a una crescita delle risorse, mentre una gestione inefficace può causare scarsità e carestie.
 
@@ -990,7 +805,7 @@ Ogni turno di gestione del dominio, valuta come le azioni recenti dell'Eroe hann
 | Alleanza Commerciale | \+1d6 Cibo per turno |
 | Disastro Naturale | \-2d6 Legname |
 
-#### **Crescita e Decrescita della Popolazione**
+#### Crescita e Decrescita della Popolazione
 
 La popolazione del dominio è influenzata dalle condizioni di vita, dalla sicurezza, e dalle opportunità offerte. Una popolazione sana e crescente porta a un aumento della Manodopera e delle entrate fiscali, mentre carestie, malattie o conflitti riducono la popolazione e, di conseguenza, le risorse disponibili
 
@@ -1003,7 +818,7 @@ Ogni volta che l'Eroe compie azioni che influenzano direttamente la popolazione,
 | Sconfitta Militare | \-1d6 Manodopera |
 | Espansione Territoriale | \+2d6 Popolazione |
 
-#### **Formazione e Rottura delle Alleanze**
+#### Formazione e Rottura delle Alleanze
 
 Le alleanze con altri domini, tribù o regni possono portare benefici significativi al dominio, come supporto militare, scambi commerciali favorevoli, o protezione reciproca. Tuttavia, rompere un'alleanza può causare conflitti o isolamento.
 
@@ -1016,7 +831,7 @@ Le alleanze possono essere formate attraverso missioni diplomatiche o concession
 | Rottura di un Trattato | \-2d6 Risorse condivise |
 | Guerra con un Ex-Alleato | \-2d6 Popolazione, \-1d6 Risorse |
 
-#### **Eredità dell'Eroe**
+#### Eredità dell'Eroe
 
 Anche dopo la conclusione delle avventure dell'Eroe, il dominio può continuare a evolversi. L'eredità lasciata dall'Eroe determinerà se il dominio prospererà o cadrà in declino. Questa sezione esplora come rappresentare l'evoluzione del dominio a lungo termine.
 
@@ -1036,7 +851,7 @@ Alla fine delle avventure dell'Eroe, valuta l'impatto delle sue azioni principal
 
 Sulla base del punteggio finale, puoi determinare se il dominio prospererà, rimarrà stabile o entrerà in declino.
 
-#### **Evoluzione del Dominio**
+#### Evoluzione del Dominio
 
 Anche dopo la fine delle avventure dell'Eroe, il dominio continua a evolversi in base alla sua eredità. Un dominio prospero attirerà nuove popolazioni, crescerà economicamente, e si difenderà meglio dalle minacce. Un dominio in declino, invece, potrebbe vedere una riduzione delle risorse, un calo del morale, e un aumento delle minacce esterne.
 
@@ -1048,7 +863,7 @@ Periodicamente (ad esempio, ogni 5 anni di gioco), valuta l'evoluzione del domin
 | \+1 a \+4 | Il dominio è stabile: \+1d6 Risorse, \+1 Manodopera |
 | 0 o inferiore | Il dominio è in declino: \-1d6 Risorse, \+1 Minaccia |
 
-#### **Cambio di Leadership**
+#### Cambio di Leadership
 
 Se l'Eroe si ritira o muore, la leadership del dominio passa a un successore. Questo può essere un figlio dell'Eroe, un consigliere fidato, o un nuovo Eroe scelto per guidare il dominio. La competenza del nuovo leader può influenzare l'evoluzione del dominio.
 
@@ -1103,11 +918,11 @@ Le tabelle di eventi e incontri sono progettate per generare scenari e sfide in 
 | **65** | **Rivalità Interna** | Una rivalità all'interno del consiglio minaccia l'unità del dominio. Usa una Prova di Carisma per risolvere il conflitto. Se fallisci, il morale cala di \-2 e perdi 1d6 unità di Risorse. |
 | **66** | **Avvistamento di Creature Leggendarie** | Voci su una creatura leggendaria nei confini del dominio emergono. Puoi decidere di dare la caccia alla creatura per ricompense o evitarla per evitare rischi. |
 
-### **Risoluzione Autonoma** {#risoluzione-autonoma}
+### Risoluzione Autonoma {#risoluzione-autonoma}
 
 Giocare in solitario richiede un sistema per risolvere autonomamente le interazioni con PNG o altri domini, specialmente durante negoziati diplomatici o accordi commerciali. Questi strumenti permettono di mantenere il gioco equilibrato e interessante, senza la necessità di un GM.
 
-#### **Interazioni Diplomatiche**
+#### Interazioni Diplomatiche
 
 Quando l'Eroe o il dominio devono interagire con PNG o altri domini, è possibile usare semplici tiri di dado e tabelle per determinare il successo di negoziati, trattati, o risoluzioni di conflitti.
 
@@ -1133,15 +948,15 @@ Effettua una Prova di *Commercio* (un aspetto della *Diplomazia*) per determinar
 | Fallimento (2d6 \< 7\) | Perdita di risorse o nessun guadagno |
 | Fallimento Critico (2d6 \= 2\) | Truffa o furto, perdita significativa di risorse |
 
-#### **Schede di Gestione del Dominio**
+#### Schede di Gestione del Dominio
 
 Per facilitare la gestione del dominio e mantenere un'organizzazione chiara durante le sessioni di gioco solitario, *Sovereign Havoc* offre schede specializzate che ti aiuteranno a tenere traccia delle risorse, delle strutture, delle truppe, e degli eventi. Queste schede sono progettate per semplificare il gioco, permettendoti di concentrarti sulle decisioni strategiche e sull'evoluzione del dominio.
 
-### **Tracciamento delle Risorse** {#tracciamento-delle-risorse}
+### Tracciamento delle Risorse {#tracciamento-delle-risorse}
 
 Tenere traccia delle risorse è fondamentale per il buon funzionamento del dominio. Le schede di tracciamento forniscono un modo semplice per monitorare le risorse disponibili, i progressi delle costruzioni, e l'allocazione delle truppe.
 
-#### **Fogli di Calcolo delle Risorse**
+#### Fogli di Calcolo delle Risorse
 
 Le schede di tracciamento delle risorse ti permettono di monitorare facilmente le quantità di Oro, Cibo, Legname, Manodopera, e altre risorse critiche del tuo dominio. Queste schede possono essere utilizzate per registrare le variazioni di risorse a seguito di eventi, costruzioni, o battaglie.
 
@@ -1153,7 +968,7 @@ Le schede di tracciamento delle risorse ti permettono di monitorare facilmente l
 | 2 | 70 | 25 | 40 | 17 | Commercio (+20 Oro) |
 | 3 | 65 | 22 | 35 | 14 | Battaglia (-3 Manodopera) |
 
-#### **Schede delle Strutture e delle Costruzioni**
+#### Schede delle Strutture e delle Costruzioni
 
 Queste schede aiutano a tenere traccia delle strutture esistenti nel dominio, delle costruzioni in corso, e degli eventuali miglioramenti apportati. Ogni struttura può avere un impatto diretto sulle risorse disponibili o sulle capacità del dominio.
 
@@ -1178,11 +993,11 @@ Gestire le truppe e le difese è cruciale per proteggere il dominio. Le schede d
 | Arcieri | 50 | 7/10 | 10 | \+1 Difesa |
 | Cavalleria Pesante | 30 | 8/10 | 5 | \+3 Difesa |
 
-### **Schede di Battaglia** {#schede-di-battaglia}
+### Schede di Battaglia {#schede-di-battaglia}
 
 Le schede di battaglia sono strumenti rapidi che ti consentono di risolvere scontri e battaglie in modo efficiente, senza rallentare il flusso del gioco. Queste schede ti aiutano a tenere traccia delle forze in campo, dei danni inflitti, e dell'esito delle battaglie.
 
-#### **Scheda di Risoluzione delle Battaglie**
+#### Scheda di Risoluzione delle Battaglie
 
 La scheda di risoluzione delle battaglie fornisce una struttura per seguire i vari turni di combattimento, annotare i tiri di dado, i modificatori applicati, e i risultati di ogni scontro.
 
@@ -1194,7 +1009,7 @@ La scheda di risoluzione delle battaglie fornisce una struttura per seguire i va
 | 2 | 14 | 11 | 8/10 | 6/10 | 3 | 2 |  |
 | 3 | 16 | 9 | 8/10 | 5/10 | 5 | 0 | Vittoria |
 
-#### **Scheda di Eventi di Battaglia**
+#### Scheda di Eventi di Battaglia
 
 Gli eventi imprevisti possono ribaltare l'esito di una battaglia. Questa scheda ti permette di annotare eventi speciali che avvengono durante la battaglia, come il crollo di una fortificazione o l'arrivo di rinforzi.
 
@@ -1206,7 +1021,7 @@ Gli eventi imprevisti possono ribaltare l'esito di una battaglia. Questa scheda 
 | 3 | Arrivo di Rinforzi | \+5 Forza d'Attacco (Eroe) | Vittoria rapida |
 | 4 | Ritirata del Nemico | Fine della battaglia | Vittoria |
 
-### **Generazione di Domini** {#generazione-di-domini}
+### Generazione di Domini {#generazione-di-domini}
 
 Creare nuovi domini, PNG e situazioni di gioco è essenziale per mantenere l'avventura fresca e stimolante. Questo generatore fornisce una serie di tabelle e guide per aiutare i giocatori a creare contenuti unici e coerenti con l'ambientazione di *Sovereign Havoc*.
 
@@ -1251,9 +1066,7 @@ Questo strumento permette di generare nuovi domini che l'Eroe può incontrare, c
 | **65** | **Oasi del Deserto** | Un piccolo dominio situato intorno a un'oasi. Essenziale per il commercio nel deserto, ma vulnerabile a incursioni e siccità. |
 | **66** | **Biblioteca dei Sogni** | Un luogo sacro dove i sogni prendono forma. Offre risorse magiche uniche, ma richiede sacrifici o cerimonie per essere utilizzata. |
 
-### 
-
-### **Generazione di PNG e Situazioni** {#generazione-di-png-e-situazioni}
+### Generazione di PNG e Situazioni {#generazione-di-png-e-situazioni}
 
 Oltre ai domini, è importante popolare il mondo con personaggi non giocanti (PNG) interessanti e situazioni che arricchiscono la narrativa. Questo generatore aiuta a creare PNG con motivazioni, abilità, e sfide uniche che l'Eroe può incontrare.
 
@@ -1296,20 +1109,18 @@ Oltre ai domini, è importante popolare il mondo con personaggi non giocanti (PN
 | **65** | **Scavatore di Tesori** | Scoprire ricchezze nascoste | Escavazione e conoscenza di antichi sigilli |
 | **66** | **Maestro di Spade** | Perfezionare l'arte della scherma | Combattimento con spade leggendarie |
 
-### **Adattamento Tematico** {#adattamento-tematico}
+### Adattamento Tematico {#adattamento-tematico}
 
 Ogni giocatore ha le proprie preferenze narrative e stilistiche.
 
 * Se desideri che il tuo dominio e le avventure dell'Eroe riflettano un tema specifico, come un mondo oscuro e gotico, una terra selvaggia e primitiva, o un'ambientazione high fantasy, questa guida ti fornisce strumenti e suggerimenti per adattare l'esperienza di gioco.  
 * Modifica le tabelle di eventi, PNG, e domini per riflettere il tema scelto. Ad esempio, in un'ambientazione gotica, le tabelle possono includere eventi come invasioni di non morti, PNG come stregoni oscuri, e domini come castelli infestati.
 
-#### **Esempi di adattamento tematico**
+#### Esempi di adattamento tematico
 
 * **Ambiente Gotico**: Personalizza il gioco con temi oscuri e inquietanti, dove il dominio potrebbe essere una fortezza gotica, l'Eroe potrebbe affrontare creature della notte, e gli eventi potrebbero includere maledizioni antiche o spiriti vendicativi.  
 * **Terra Selvaggia**: Un'ambientazione primitiva dove il dominio è una tribù nomade, l'Eroe è un cacciatore, e gli eventi includono lotte per la sopravvivenza contro bestie feroci o tribù rivali.  
 * **High Fantasy**: Espandi il mondo con domini magici, dove l'Eroe può essere un mago potente e gli eventi includono battaglie contro draghi o la scoperta di artefatti leggendari.
-
-# 
 
 # Esempi di Dominio per il Gioco Solitario {#esempi-di-dominio-per-il-gioco-solitario}
 
@@ -1340,11 +1151,11 @@ La Rocca di Highgate è una fortezza antica situata su un'alta collina che domin
   * **Clan dei Monti Oscuri**: Relazioni Ostili. I clan delle montagne vedono Highgate come un ostacolo alle loro incursioni e lo attaccano frequentemente.  
   * **Santuario del Nord**: Relazioni Neutre. Il santuario rispetta la neutralità, ma potrebbe diventare un potente alleato o un pericoloso nemico.
 
-### **Missioni e Obiettivi** {#missioni-e-obiettivi}
+### Missioni e Obiettivi {#missioni-e-obiettivi}
 
 La Rocca di Highgate offre numerose opportunità per missioni solitarie che possono portare il dominio a prosperare o a cadere in rovina. Ogni missione può essere personalizzata in base allo stile di gioco del giocatore, con obiettivi a lungo termine che riflettono le scelte dell'Eroe.
 
-#### **Missione 1: Riparare le Mura di Highgate**
+#### Missione 1: Riparare le Mura di Highgate
 
 Le mura di Highgate sono state il baluardo della resistenza contro molti nemici, ma ora necessitano di riparazioni. Senza un intervento tempestivo, potrebbero cedere al prossimo assalto.
 
@@ -1352,7 +1163,7 @@ Le mura di Highgate sono state il baluardo della resistenza contro molti nemici,
 
 **Ricompensa**: Bonus di \+2 al morale delle truppe e aumento della sicurezza del dominio.
 
-#### **Missione 2: Proteggere la Valle dai Clan dei Monti Oscuri**
+#### Missione 2: Proteggere la Valle dai Clan dei Monti Oscuri
 
 I clan dei Monti Oscuri hanno intensificato le loro incursioni nella valle. È necessario difendere i villaggi e fermare i razziatori prima che possano causare danni significativi.
 
@@ -1376,7 +1187,7 @@ Si dice che un antico artefatto giaccia nascosto nel Santuario di Stonemar. Recu
 
 **Ricompensa**: L'artefatto conferisce un bonus permanente di \+1 alla FORTUNA dell'Eroe e un aumento del morale del dominio.
 
-#### **Missione 5: Rafforzare le Relazioni con Goldhaven**
+#### Missione 5: Rafforzare le Relazioni con Goldhaven
 
 Le relazioni con il reame di Goldhaven sono cruciali per la prosperità di Highgate. Tuttavia, recenti tensioni potrebbero mettere in pericolo il patto commerciale. È necessario rafforzare i legami diplomatici.
 
@@ -1388,7 +1199,7 @@ Le relazioni con il reame di Goldhaven sono cruciali per la prosperità di Highg
 
 Oltre alla Rocca di Highgate, il mondo di *Heroic Havoc* è ricco di domini con caratteristiche uniche, pronti per essere esplorati e sviluppati. Di seguito troverai una serie di domini con descrizioni concise, ciascuno accompagnato da spunti di avventura e suggerimenti per gestire i conflitti interni ed esterni.
 
-### **Dominio 1: Il Villaggio di Ashwood** {#dominio-1:-il-villaggio-di-ashwood}
+### Dominio 1: Il Villaggio di Ashwood {#dominio-1:-il-villaggio-di-ashwood}
 
 Ashwood è un piccolo villaggio situato ai margini di una foresta incantata. I suoi abitanti vivono in armonia con la natura, ma sono costantemente minacciati dalle creature che abitano la foresta. Le risorse principali del villaggio sono legname e erbe medicinali, raccolte con cautela dai confini della foresta.
 
@@ -1407,7 +1218,7 @@ Ashwood è un piccolo villaggio situato ai margini di una foresta incantata. I s
   * **Conflitto Esterno**: Una tribù di lupi mannari rivendica il controllo sulla foresta e attacca i raccoglitori del villaggio. La guardia della foresta è sotto pressione per mantenere la sicurezza.  
     * **Risoluzione**: Organizzare una campagna per respingere i lupi mannari utilizzando Prove di *Combattimento Ravvicinato* e *Furtività*, oppure negoziare una tregua con la tribù usando *Diplomazia*.
 
-### **Dominio 2: La Città di Ironclad** {#dominio-2:-la-città-di-ironclad}
+### Dominio 2: La Città di Ironclad {#dominio-2:-la-città-di-ironclad}
 
 Ironclad è una città industriale, nota per le sue fucine e le miniere di ferro. Situata in una valle fumosa, Ironclad produce armi e armature di altissima qualità, ma soffre di inquinamento e condizioni di lavoro difficili. Le relazioni con le città vicine sono tese a causa della concorrenza e delle risorse limitate.
 
@@ -1426,7 +1237,7 @@ Ironclad è una città industriale, nota per le sue fucine e le miniere di ferro
   * **Conflitto Esterno**: La città vicina di Steelgate sta cercando di monopolizzare il commercio del ferro, imponendo tariffe elevate e blocchi commerciali. Ironclad deve trovare un modo per mantenere i suoi mercati aperti.  
     * **Risoluzione**: Organizzare una missione diplomatica per negoziare con Steelgate, oppure finanziare una campagna militare per rompere il blocco. Prove di *Diplomazia* o *Combattimento* determineranno l'esito.
 
-### **Dominio 3: Il Santuario di Seraphis** {#dominio-3:-il-santuario-di-seraphis}
+### Dominio 3: Il Santuario di Seraphis {#dominio-3:-il-santuario-di-seraphis}
 
 Il Santuario di Seraphis è un antico luogo sacro, nascosto tra le montagne. Un piccolo ordine monastico gestisce il santuario, dedicato alla divinità della luce e della guarigione. Il santuario è una fonte di grande potere spirituale e attrae pellegrini da tutto il regno, ma è anche un bersaglio per culti oscuri che cercano di corrompere il suo potere.
 
@@ -1446,7 +1257,7 @@ Il Santuario di Seraphis è un antico luogo sacro, nascosto tra le montagne. Un 
   * **Conflitto Esterno**: Un culto oscuro ha iniziato a infiltrarsi tra i pellegrini, cercando di corrompere il potere del santuario dall'interno.  
     * **Risoluzione**: Usa Prove di *Furtività* e *Magia* per scoprire e fermare i cospiratori prima che causino danni irreparabili. Potrebbe essere necessaria anche una purificazione rituale del santuario.
 
-### **Dominio 4: Il Porto di Stormhaven** {#dominio-4:-il-porto-di-stormhaven}
+### Dominio 4: Il Porto di Stormhaven {#dominio-4:-il-porto-di-stormhaven}
 
 Stormhaven è un porto affacciato su un mare agitato, noto per le sue tempeste improvvise e le acque pericolose. Nonostante ciò, il porto prospera grazie ai commerci marittimi e alle flotte di pescatori che sfidano i mari ogni giorno. Tuttavia, i pericoli non sono solo naturali: pirati e creature marine minacciano costantemente le rotte di Stormhaven.
 
@@ -1469,27 +1280,27 @@ Stormhaven è un porto affacciato su un mare agitato, noto per le sue tempeste i
 
 ## FAQ e Consigli per il Giocatore Solitario {#faq-e-consigli-per-il-giocatore-solitario}
 
-### **Come posso bilanciare la gestione del dominio e le avventure dell'Eroe?** {#come-posso-bilanciare-la-gestione-del-dominio-e-le-avventure-dell'eroe?}
+### Come posso bilanciare la gestione del dominio e le avventure dell'Eroe? {#come-posso-bilanciare-la-gestione-del-dominio-e-le-avventure-dell'eroe?}
 
 È importante alternare tra la gestione del dominio e le avventure per mantenere il gioco dinamico. Puoi usare le missioni legate al dominio come spunto per esplorare nuove aree, acquisire risorse o difendere il territorio. Ricorda di aggiornare regolarmente lo stato del dominio tra un'avventura e l'altra per assicurarti che le risorse siano gestite correttamente.
 
-### **Cosa succede se il mio dominio viene distrutto o se l'Eroe muore?** {#cosa-succede-se-il-mio-dominio-viene-distrutto-o-se-l'eroe-muore?}
+### Cosa succede se il mio dominio viene distrutto o se l'Eroe muore? {#cosa-succede-se-il-mio-dominio-viene-distrutto-o-se-l'eroe-muore?}
 
 Se il dominio viene distrutto o l'Eroe muore, puoi scegliere di terminare la campagna o di riprendere il gioco con un nuovo Eroe o un nuovo dominio. Puoi anche introdurre un elemento di eredità, dove il nuovo Eroe raccoglie le ceneri del dominio precedente e tenta di ricostruirlo o vendicarsi.
 
-### **Come posso gestire gli eventi casuali senza che interrompano il flusso del gioco?** {#come-posso-gestire-gli-eventi-casuali-senza-che-interrompano-il-flusso-del-gioco?}
+### Come posso gestire gli eventi casuali senza che interrompano il flusso del gioco? {#come-posso-gestire-gli-eventi-casuali-senza-che-interrompano-il-flusso-del-gioco?}
 
 Gli eventi casuali sono progettati per aggiungere varietà e sfide. Se trovi che un evento interrompe troppo il flusso del gioco, puoi scegliere di ignorarlo o modificarlo leggermente per adattarlo meglio alla tua narrazione. Ricorda che sei tu il padrone del gioco, quindi sentiti libero di fare ciò che ritieni più divertente e coinvolgente.
 
-### **Posso creare alleanze con altri domini e come funzionano?** {#posso-creare-alleanze-con-altri-domini-e-come-funzionano?}
+### Posso creare alleanze con altri domini e come funzionano? {#posso-creare-alleanze-con-altri-domini-e-come-funzionano?}
 
 Sì, puoi creare alleanze con altri domini attraverso interazioni diplomatiche. Utilizza le Prove di *Diplomazia* per negoziare alleanze che possono offrirti supporto militare, scambi commerciali vantaggiosi o protezione reciproca. Le alleanze possono evolversi nel tempo, diventando più forti o più deboli a seconda delle tue azioni e degli eventi casuali.
 
-### **Come posso tenere traccia di tutto durante una lunga campagna solitaria?** {#come-posso-tenere-traccia-di-tutto-durante-una-lunga-campagna-solitaria?}
+### Come posso tenere traccia di tutto durante una lunga campagna solitaria? {#come-posso-tenere-traccia-di-tutto-durante-una-lunga-campagna-solitaria?}
 
 Utilizza le schede di gestione del dominio per tenere traccia delle risorse, delle truppe, degli eventi e delle strutture. Organizzare le tue informazioni in modo chiaro e aggiornato ti aiuterà a mantenere il controllo durante una campagna lunga. Inoltre, prendi appunti su eventi importanti e decisioni chiave per ricordare come si è evoluto il dominio.
 
-### **Suggerimenti:** {#suggerimenti:}
+### Suggerimenti: {#suggerimenti:}
 
 * **Personalizza le Tabelle di Eventi**: Le tabelle di eventi e incontri sono flessibili. Non esitare a personalizzarle per adattarle meglio al tuo dominio o al tema che hai scelto. Puoi aggiungere nuovi eventi, modificarne altri o creare tabelle completamente nuove per un'esperienza di gioco unica.  
 * **Sperimenta con Temi Diversi**: Non limitarti a un unico stile di gioco. Sperimenta con diversi temi, come un'ambientazione oscura e gotica, una terra di avventure high fantasy, o un mondo selvaggio e primitivo. Ogni tema può offrire nuove sfide e opportunità, rendendo ogni campagna solitaria unica.  
@@ -1498,29 +1309,27 @@ Utilizza le schede di gestione del dominio per tenere traccia delle risorse, del
 * **Usa il Diario dell'Eroe**: Mantieni un diario dell'Eroe per annotare le sue avventure, le decisioni importanti, e l'evoluzione del dominio. Questo non solo ti aiuterà a ricordare gli eventi passati, ma arricchirà la narrazione del tuo gioco e ti offrirà spunti per future avventure.  
 * **Esplora i Limiti del Tuo Dominio**: Non aver paura di spingere i confini del tuo dominio. Esplora territori inesplorati, affronta minacce imponenti, e prendi decisioni rischiose. Le migliori storie nascono spesso da momenti di crisi e di coraggio, quindi osa sperimentare.
 
-## 
-
 ## Regole Opzionali {#regole-opzionali}
 
 Le regole opzionali in *Heroic Havoc* ti permettono di adattare il gioco al tuo stile, rendendo l'esperienza più semplice o più complessa a seconda delle tue preferenze. Questa sezione ti offre varianti di regole e idee per integrare nuove meccaniche o adattare il tema del dominio al contesto della tua campagna solitaria.
 
-### **Varianti di Regole** {#varianti-di-regole}
+### Varianti di Regole {#varianti-di-regole}
 
 Se desideri modificare il flusso di gioco o aggiungere nuove sfide, queste varianti di regole ti offriranno opzioni per personalizzare la tua esperienza di gioco.
 
-#### **Regola Opzionale: Risorse Limitate**
+#### Regola Opzionale: Risorse Limitate
 
 Se vuoi aumentare la sfida di gestione delle risorse, puoi introdurre una regola opzionale in cui le risorse si esauriscono più rapidamente e sono più difficili da ottenere.
 
 Riduci del 50% la produzione di risorse da strutture come fattorie, miniere e mercati. Inoltre, ogni turno lancia 1d6: su un risultato di 1 o 2, una risorsa a tua scelta (Oro, Cibo, Legname) si riduce di un'ulteriore unità a causa di sprechi, furti o malfunzionamenti.
 
-### **Regola Opzionale: Gestione Avanzata del Morale** {#regola-opzionale:-gestione-avanzata-del-morale}
+### Regola Opzionale: Gestione Avanzata del Morale {#regola-opzionale:-gestione-avanzata-del-morale}
 
 Questa variante introduce una gestione più dettagliata del morale delle truppe e della popolazione, rendendo più importanti le decisioni diplomatiche e le condizioni di vita nel dominio.
 
 Aggiungi un valore di *Soddisfazione* alla popolazione e alle truppe, che varia da 0 a 10\. Eventi positivi aumentano la Soddisfazione, mentre eventi negativi la riducono. Se la Soddisfazione scende sotto 3, il morale cala drasticamente, portando a scioperi, rivolte o diserzioni. Utilizza risorse o compi azioni specifiche per migliorare la Soddisfazione e mantenere la stabilità.
 
-#### **Regola Opzionale: Eventi Meteo**
+#### Regola Opzionale: Eventi Meteo
 
 Introduci un sistema di eventi meteorologici che influenzano la produzione di risorse, la navigazione, e le battaglie.
 
@@ -1531,29 +1340,29 @@ All'inizio di ogni turno, lancia 1d6 per determinare le condizioni meteo:
 3. **5**: Neve—Riduce del 25% la mobilità delle truppe e aumenta il costo delle riparazioni.  
 4. **6**: Nebbia—Difficoltà aumentata di \+2 a tutte le Prove di *Furtività* e *Combattimento a Distanza*.
 
-#### **Regola Opzionale: Alleanze Complesse**
+#### Regola Opzionale: Alleanze Complesse
 
 Questa variante introduce una gestione più dettagliata delle alleanze, con relazioni dinamiche che possono evolvere nel tempo.
 
 Ogni alleanza ha un valore di *Fedeltà* che varia da 0 a 10\. Eventi positivi, come aiuti militari o economici, aumentano la Fedeltà, mentre tradimenti o fallimenti la riducono. Se la Fedeltà scende sotto 3, l'alleato può abbandonare l'alleanza o addirittura diventare ostile. Puoi usare risorse e diplomazia per mantenere o migliorare la Fedeltà.
 
-### **Integrazione Tematica** {#integrazione-tematica}
+### Integrazione Tematica {#integrazione-tematica}
 
 Se vuoi che il tema del tuo dominio influisca maggiormente sulle meccaniche di gioco, queste idee ti aiuteranno a integrare nuove regole che riflettono meglio l'ambientazione e l'atmosfera che desideri creare.
 
-#### **Tema Gotico: Oscurità Crescente**
+#### Tema Gotico: Oscurità Crescente
 
 In un dominio con un'ambientazione gotica, l'oscurità e la corruzione possono crescere nel tempo, influenzando le risorse e il morale.
 
 Introduci un valore di *Oscurità* che varia da 0 a 10\. Ogni turno, eventi negativi o fallimenti possono aumentare l'Oscurità di 1 punto. Ogni 3 punti di Oscurità, riduci la produzione di Cibo e Legname del 10% e diminuisci il morale delle truppe di 1 punto. Per ridurre l'Oscurità, l'Eroe deve compiere missioni di purificazione o eliminare creature oscure che minacciano il dominio.
 
-#### **Tema Selvaggio: Sfide della Natura**
+#### Tema Selvaggio: Sfide della Natura
 
 In un ambiente selvaggio, le forze della natura giocano un ruolo fondamentale nel determinare il successo del dominio.
 
 Introduci eventi naturali come tempeste, siccità, o invasioni di bestie selvatiche. Ogni turno, lancia un dado per determinare se si verifica un evento naturale che può influenzare le risorse o richiedere interventi dell'Eroe. Per esempio, una siccità potrebbe ridurre la produzione di Cibo del 50% per 3 turni, mentre un'invasione di bestie potrebbe richiedere l'invio di truppe per proteggere le fattorie.
 
-#### **Tema High Fantasy: Potere Arcano**
+#### Tema High Fantasy: Potere Arcano
 
 In un dominio dove la magia è potente e pervasiva, l'uso di incantesimi e artefatti può cambiare drasticamente le sorti del regno.
 
@@ -1570,12 +1379,8 @@ Cerchi altri appassionati con cui confrontarti?
 
 Unisciti al gruppo **Ruolatori Solitari**\!
 
-![][image2]
+<!-- illustrazione: image2 -->
 
 [t.me/ruolatorisolitari](http://t.me/ruolatorisolitari)
 
 Visita anche il portale [ruolatorisolitari.it](http://ruolatorisolitari.it) dove potrai trovare articoli di approfondimento e una lista di risorse per iniziare le tue partite\!
-
-[image1]: <data:image/png;base64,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>
-
-[image2]: <data:image/png;base64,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>

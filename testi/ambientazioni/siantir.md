@@ -1,16 +1,18 @@
-# Síantír, le Isole di Nebbia
+---
+title: "Síantír, le Isole di Nebbia"
+frontespizio: |
+  ## Un'ambientazione per
 
-## **Un'ambientazione per**
+  ## Heroic Havoc
 
-## Heroic Havoc
+  versione 1.0
 
-versione 1.0
+  (CC) Ruolatori Solitari
+  Testi: Roberto Bisceglie
+  Mappa: da realizzare
 
-(CC) Ruolatori Solitari
-Testi: Roberto Bisceglie
-Mappa: da realizzare
-
-Quest'opera è stata rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+  Quest'opera è stata rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+---
 
 # Oltre il Mare Nebbioso {#oltre-il-mare-nebbioso}
 

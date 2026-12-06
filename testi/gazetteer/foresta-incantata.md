@@ -1,15 +1,17 @@
-# La Foresta Incantata
+---
+title: "La Foresta Incantata"
+frontespizio: |
+  ## Un gazetteer per Heroic Havoc
 
-## Un gazetteer per Heroic Havoc
+  versione 1.0 \- 2024-09-17
 
-versione 1.0 \- 2024-09-17
+  (CC) 2024 Ruolatori Solitari
 
-(CC) 2024 Ruolatori Solitari
+  Testi: Roberto Bisceglie  
+  Mappa: BICrumw
 
-Testi: Roberto Bisceglie  
-Mappa: BICrumw
-
-Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+  Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+---
 
 *Ai piedi settentrionali delle vetuste Montagne Eremite, dove le antiche rovine sussurrano di ere perdute, giace la Foresta Incantata di Arcanastrum, un enigma avvolto nel mistero di un'altra dimensione. Frutto di quella catastrofica commistione conosciuta come la Frattura, questo bosco è una reliquia di mondi scomparsi, un frammento di terra strappato da una realtà aliena e intricatamente intrecciato con il tessuto di Arcanastrum. Qui, gli alberi ancestrali si ergono come guardiani silenti, le loro fronde sussurrano segreti antichi con voce ventosa, mentre le ombre danzano a un ritmo sconosciuto, rivelando le meraviglie e gli orrori di un universo dimenticato.*
 
@@ -35,7 +37,7 @@ La cultura degli Elfi delle Foreste è permeata da una profonda spiritualità, c
 
 Gli Elfi Isolazionisti della Foresta Incantata, conosciuti come i Custodi dell'Anima Antica, si ergono come guardiani delle antiche tradizioni e della purezza dei boschi. Avvolti nell'ombra della foresta, essi mantengono un rigido isolamento dagli altri popoli di Arcanastrum, temendo che le influenze esterne possano corrompere l'integrità della loro terra sacra. Fedeli alle leggi antiche e alla volontà degli spiriti della natura, essi vigilano silenziosamente sulle frontiere della foresta, pronti a respingere qualsiasi intruso che osi minacciare la loro quiete.
 
-### **Rapporti con le Fazioni maggiori**
+### Rapporti con le Fazioni maggiori
 
 1. **Concilio degli Stregoni:** I Custodi dell'Anima Antica vedono il Concilio degli Stregoni come un'entità estranea, le cui azioni e ambizioni sono viste con sospetto.   
    Preferiscono mantenere la loro distanza e non si impegnano in alleanze o conflitti con loro, concentrandosi invece sulla protezione e sulla conservazione della foresta.  
@@ -51,7 +53,7 @@ Gli Elfi Isolazionisti della Foresta Incantata, conosciuti come i Custodi dell'A
 
 I Protettori dell'Abbraccio Verde sono gli Elfi Xenofili della Foresta Incantata, noti per la loro accoglienza e apertura verso gli stranieri e le influenze esterne. Incarnano lo spirito dell'ospitalità e della cooperazione, accogliendo forestieri con gentilezza e curiosità. Per loro, la diversità è una fonte di arricchimento e crescita, e cercano attivamente di stabilire legami positivi con altri popoli di Arcanastrum. Attraverso il dialogo e lo scambio culturale, sperano di promuovere la comprensione reciproca e la conservazione della foresta.
 
-### **Rapporti con le Fazioni maggiori**
+### Rapporti con le Fazioni maggiori
 
 1. **Concilio degli Stregoni:** I Protettori dell'Abbraccio Verde vedono nel Concilio una fonte potenziale di conoscenza e di scambio culturale. Sono disposti a collaborare con gli stregoni per imparare e condividere conoscenze magiche, ma mantengono una certa cautela per evitare di compromettere l'integrità della foresta.  
      
@@ -60,15 +62,13 @@ I Protettori dell'Abbraccio Verde sono gli Elfi Xenofili della Foresta Incantata
 4. **Dominio dei Draghi:** La presenza dei draghi è accolta con una certa riverenza dai Protettori dell'Abbraccio Verde, che li vedono come guardiani antichi e saggi della foresta. Cercano di stabilire rapporti pacifici con loro, offrendo rispetto e collaborazione quando appropriato.  
 5. **Società delle Antiche Tecnologie:** Sebbene siano cauti riguardo alla Società, i Protettori dell'Abbraccio Verde sono aperti all'idea di interagire con loro per scambi culturali e commerciali. Tuttavia, mantengono una sorveglianza attenta per garantire che i loro interessi non minaccino l'integrità della foresta.
 
-## 
-
 ## I Guardiani dell'Equilibrio Selvaggio
 
 *Fazione Neutrale*
 
 I Guardiani dell'Equilibrio Selvaggio incarnano l'essenza stessa della neutralità nella Foresta Incantata. Interessati unicamente alla preservazione e al bene della foresta, essi cercano di mantenere un delicato equilibrio tra le forze della natura e gli interessi esterni. Non schierati né con gli Isolazionisti né con gli Xenofili, i Guardiani operano con saggezza e discernimento, scegliendo di stabilire legami con l'esterno solo quando ciò serve agli interessi della foresta. La loro priorità assoluta è proteggere la bellezza e la vitalità della foresta, senza farsi trascinare nei conflitti esterni o nelle passioni degli altri popoli di Arcanastrum.
 
-### **Rapporti con le Fazioni maggiori**
+### Rapporti con le Fazioni maggiori
 
 1. **Concilio degli Stregoni:** I Guardiani dell'Equilibrio Selvaggio cercano di mantenere una posizione neutrale nei confronti del Concilio degli Stregoni, valutando attentamente gli effetti delle politiche del Concilio sull'equilibrio della foresta.   
    Non si oppongono né sostengono apertamente le loro azioni, ma sono pronti a intervenire se necessario per proteggere la natura.  
@@ -83,7 +83,7 @@ I Guardiani dell'Equilibrio Selvaggio incarnano l'essenza stessa della neutralit
 
 ## Luoghi notevoli
 
-### **Albero del Sapere**
+### Albero del Sapere
 
 Nel cuore pulsante della Foresta Incantata si erge l'Albero del Sapere, una quercia colossale che domina il paesaggio con la sua imponente presenza. Questa antica sentinella verdeggiante è il centro spirituale e culturale degli Elfi delle Foreste, che vi si radunano per celebrare rituali sacri e condividere conoscenze tramandate da generazioni. Le sue radici affondano profondamente nella terra, intrecciandosi con i segreti del passato e nascondendo l'accesso a un'antica città sotterranea, ormai sommersa dalla vegetazione.
 
@@ -91,23 +91,19 @@ Le fronde dell'Albero del Sapere si allungano come braccia protettrici sopra un 
 
 Qui, gli elfi si riuniscono in armonia con la natura, studiando i segreti degli spiriti e delle forze naturali. I saggi del clan elfico raccontano storie e leggende sotto queste fronde, mentre le foglie sussurrano antiche conoscenze a chiunque sappia ascoltare.
 
-### **Radura del Vespro Eterno**
+### Radura del Vespro Eterno
 
 La Radura del Vespro Eterno è un luogo magico e incantevole, dove il sole sembra essere sempre sull'orlo del tramonto. Questo spazio è avvolto in una luce dorata e soffusa che dona un senso di calma perpetua e bellezza mozzafiato. La radura è circondata da alberi maestosi le cui foglie brillano di una luce dorata, creando un'atmosfera eterea e quasi surreale.
 
 Qui, gli elfi e altri abitanti della foresta vengono a meditare e a trovare un rifugio dalla frenesia del mondo esterno. La Radura del Vespro Eterno è anche un luogo di incontro con gli spiriti della natura, che si manifestano in forme eteree e sussurrano saggezza antica ai visitatori. Questo luogo è ideale per chi cerca introspezione, pace e una connessione profonda con il mondo spirituale.
 
-### 
-
-### **L'Antico Sentiero delle Foglie**
+### L'Antico Sentiero delle Foglie
 
 Nascosto tra le fronde e il sottobosco della Foresta Incantata, l'Antico Sentiero delle Foglie è una via segreta e semi-occulta che si snoda capricciosamente attraverso la vegetazione. Questo sentiero è conosciuto solo dai più saggi e dai cuori puri, coloro che sono in perfetta armonia con la foresta e le sue energie. Seguendo il sentiero, i viandanti possono raggiungere vari luoghi di potere e importanza all'interno della foresta.
 
 Il sentiero è segnato da foglie particolari che brillano di una luce tenue e magica, guidando i passi di chi sa come trovarle. Camminare lungo l'Antico Sentiero delle Foglie è un'esperienza mistica, con il fruscio delle foglie sotto i piedi e il canto degli uccelli che accompagna ogni passo. È una scorciatoia magica, un percorso che unisce i vari luoghi sacri della foresta e consente a chi lo percorre di sentire la vera essenza della natura.
 
-### 
-
-### **La Gola degli Echi Perduti**
+### La Gola degli Echi Perduti
 
 La Gola degli Echi Perduti è un luogo misterioso e affascinante, nascosto tra le colline della Foresta Incantata. Ogni suono prodotto in questa gola risuona con echi strani e lontani, come se le voci degli antichi fossero intrappolate nell'aria stessa. 
 
@@ -115,9 +111,7 @@ La Gola degli Echi Perduti è un luogo misterioso e affascinante, nascosto tra l
 
 Il paesaggio della gola è caratterizzato da colline dolci e coperte di muschio, con fiori selvatici che aggiungono tocchi di colore vibrante. L'aria è fresca e cristallina, e ogni passo sembra risuonare con un eco inquietante e affascinante. Si dice che coloro che sanno ascoltare possano udire i sussurri degli spiriti antichi, ricevendo saggezza e consigli dai tempi passati.
 
-### 
-
-### **I Sussurri di Thelion**
+### I Sussurri di Thelion
 
 Nella parte più densa della Foresta Incantata si trova un'area conosciuta come i Sussurri di Thelion. Qui, gli alberi antichi crescono fitti e alti, con rami che si intrecciano formando una cupola naturale che cattura e amplifica ogni suono.
 
@@ -125,9 +119,7 @@ Nella parte più densa della Foresta Incantata si trova un'area conosciuta come 
 
 Questo luogo è venerato come sacro, un luogo dove gli elfi vengono a cercare guida e conforto nelle parole dei loro predecessori. Le foglie, quando mosse dal vento, sembrano cantare una melodia antica e rassicurante, infondendo pace e serenità a chi si trova lì. I Sussurri di Thelion sono un punto focale per la meditazione e la riflessione, un luogo dove il passato e il presente si incontrano.
 
-### 
-
-### **La Cascata delle Visioni**
+### La Cascata delle Visioni
 
 La Cascata delle Visioni è una delle meraviglie naturali più affascinanti della Foresta Incantata. Questa imponente cascata sgorga da una sorgente magica nascosta tra le rocce, le cui acque cristalline si dice abbiano il potere di donare visioni e rivelazioni a chi medita nelle sue vicinanze.
 
@@ -135,9 +127,7 @@ La Cascata delle Visioni è una delle meraviglie naturali più affascinanti dell
 
 Gli elfi e altri cercatori di saggezza spesso si recano alla Cascata delle Visioni per trovare risposte ai loro dilemmi e per ricevere ispirazione spirituale. Il suono dell'acqua che cade crea una melodia rilassante che facilita la meditazione e il contatto con il mondo degli spiriti. Questo luogo è considerato sacro e protetto, un santuario di pace e illuminazione.
 
-### 
-
-### **Gli Archi di Velen**
+### Gli Archi di Velen
 
 Gli Archi di Velen sono una serie di archi naturali formati da intricati intrecci di radici e rami, situati in una parte remota della Foresta Incantata. 
 
@@ -145,7 +135,7 @@ Questi archi sono venerati dagli elfi come simboli di passaggio e crescita, e at
 
 Camminare attraverso gli Archi di Velen è un'esperienza spirituale e simbolica, con ogni passo che rappresenta una nuova fase della vita. I rami e le radici che formano gli archi sono decorati con simboli e incisioni che raccontano storie di coraggio, saggezza e crescita. Gli elfi che completano questo percorso sentono un profondo legame con la loro cultura e le loro tradizioni, emergendo con una rinnovata comprensione di sé stessi e del loro posto nella foresta.
 
-### **Il Circolo delle Stelle Danzanti**
+### Il Circolo delle Stelle Danzanti
 
 Il Circolo delle Stelle Danzanti è una radura incantata dove, nelle notti senza nuvole, le stelle sembrano danzare vicino al suolo. Questo fenomeno magico è causato da un'antica incantesimo elfico che connette il cielo alla terra, creando un luogo di meraviglia e di grande significato spirituale. 
 
@@ -153,17 +143,13 @@ Qui, gli elfi celebrano cerimonie astronomiche, osservano i cieli e traggono isp
 
 Il Circolo delle Stelle Danzanti è un luogo di grande bellezza e tranquillità, con un manto erboso soffice e fiori selvatici che emettono una luce soffusa. La radura è circondata da alberi alti e maestosi che sembrano proteggere questo spazio sacro. Durante le celebrazioni, gli elfi si riuniscono per ballare e cantare sotto le stelle, rafforzando il loro legame con il ciclo cosmico e il destino dell'universo.
 
-### 
-
-### **Il Boschetto del Riposo Eterno**
+### Il Boschetto del Riposo Eterno
 
 Il Boschetto del Riposo Eterno è un'area tranquilla e sacra nella Foresta Incantata, dove gli alberi secolari offrono pace e rifugio. Questo luogo è dedicato alla memoria dei defunti, e gli elfi vi si recano per commemorare i loro cari, lasciando offerte naturali e canti di addio. Le tombe sono semplici e rispettose, integrate armoniosamente con l'ambiente circostante.
 
 Il boschetto è pervaso da un senso di serenità e riverenza, con l'aria intrisa di un profumo dolce e leggero di fiori e incenso. Gli uccelli cantano melodie tristi ma belle, e il fruscio delle foglie crea una sinfonia naturale che accompagna i visitatori nel loro momento di riflessione. Questo luogo è un rifugio per l'anima, un santuario di ricordo e di pace eterna.
 
-### 
-
-### **La Faglia Nascosta**
+### La Faglia Nascosta
 
 La Faglia Nascosta è una crepa terrestre avvolta da nebbie misteriose, da cui emergono vapori e luci fatate. Esplorarla è pericoloso, ma può rivelare passaggi a grotte piene di cristalli magici e altre meraviglie nascoste. Questo luogo è avvolto in un'aura di mistero e pericolo, e solo i più coraggiosi osano avventurarsi nelle sue profondità.
 
@@ -171,15 +157,11 @@ Le nebbie che avvolgono la faglia creano un'atmosfera spettrale, con luci scinti
 
 Tuttavia, per coloro che riescono a superare i pericoli, la Faglia Nascosta offre ricompense incredibili, con cristalli magici e antichi artefatti nascosti nelle sue caverne.
 
-### 
-
-### **Le Grotte del Murmure**
+### Le Grotte del Murmure
 
 Vicino alla Radura del Vespro Eterno si trova il complesso delle Grotte del Murmure, un insieme di caverne naturali dove il suono dell'acqua gocciolante crea melodie ipnotiche. Queste grotte sono un luogo di grande fascino e mistero, con pareti di pietra liscia e cristalli scintillanti che riflettono la luce in modi sorprendenti.
 
 Le melodie create dalle gocce d'acqua sembrano raccontare storie antiche, e si narra che le grotte siano abitate da creature eteree che custodiscono tesori nascosti. Gli elfi e altri avventurieri visitano le Grotte del Murmure per ascoltare le melodie ipnotiche e cercare segreti nascosti. Questo luogo è considerato sacro e magico, un punto di incontro tra il mondo materiale e quello spirituale.
-
-# 
 
 # Esplorare la Foresta Incantata {#esplorare-la-foresta-incantata}
 
@@ -195,8 +177,6 @@ Ricordati di porre anche un dado di valore 1 al centro della mappa per rappresen
 | **4** | Radura | Vuoto | Manufatto incantato | Medio | Cambio Clima |
 | **5** | Palude | Vuoto | Gemma preziosa | Elevato | Indizio |
 | **6** | Fiume | Vuoto | Manoscritto antico | Elevato | Esplorazione Libera |
-
-## 
 
 ## Esplorare i Sentieri della Foresta
 
@@ -221,9 +201,7 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 | **5** | Sala degli Alberi | Altare | 3 | Luminosa | Indizio |
 | **6** | Crocevia Silvano | Incantesimo | 4 | Sinistra | Esplorazione Libera |
 
-### 
-
-### **Esempi di Caratteristiche**
+### Esempi di Caratteristiche
 
 1. **Radura Segreta**: Nascondiglio  
    * *Atmosfera*: Misteriosa  
@@ -262,8 +240,6 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 * **Abilità:** Eccezionale conoscenza della fauna e della flora, abile arciere e tracciatore, comunicazione con gli animali.  
 * Storia: Una volta membro dei Custodi dell'Anima Antica, Lyrian scelse di seguire un cammino solitario per essere più vicino agli animali della foresta e proteggerli da minacce esterne.
 
-## 
-
 ## 2\. Elenora, l'Arpista delle Radure
 
 **Ruolo:** Musicista itinerante, ambasciatrice dei Protettori dell'Abbraccio Verde.
@@ -272,8 +248,6 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 * **Personalità:** Gioiosa e accogliente, irradia un'aura di pace. Crede fermamente nel potere della musica per unire i popoli.  
 * **Abilità:** Virtuosismo all'arpa, capacità di incantare e curare attraverso la musica, conoscenza profonda delle leggende elfiche.  
 * **Storia:** Cresciuta nei Protettori dell'Abbraccio Verde, Elenora ha viaggiato per tutta Arcanastrum, imparando le storie di molte culture. La sua musica ha il potere di calmare bestie feroci e addolcire i cuori.
-
-## 
 
 ## 3\. Thalion, il Sussurratore di Radici
 
@@ -284,8 +258,6 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 * **Abilità:** Comunicazione con gli spiriti della foresta, magia druidica potente, custode di antichi incantesimi e rituali.  
 * **Storia:** Custode delle antiche tradizioni, Thalion ha assistito a molteplici cicli di vita e morte nella foresta. Si dice che abbia visto l'alba degli alberi stessi.
 
-## 
-
 ## 4\. Mirela, la Guardiana dei Cristalli
 
 **Ruolo:** Esploratrice e protettrice delle Grotte del Murmure.
@@ -294,8 +266,6 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 * **Personalità:** Avventurosa e coraggiosa, ha una passione per scoprire i segreti nascosti della foresta. Nonostante il suo spirito indipendente, è estremamente leale agli amici.  
 * **Abilità:** Abile nell'esplorazione di caverne e nella lotta contro creature oscure, conoscenza dei cristalli magici, capacità di orientamento sotterraneo.  
 * Storia: Cresciuta con le storie delle meraviglie nascoste sotto la foresta, Mirela divenne una protettrice delle Grotte del Murmure, difendendole da coloro che cercano di sfruttarne i cristalli per scopi malvagi.
-
-## 
 
 ## 5\. Faelan, lo Spezza Incantesimi
 
@@ -306,8 +276,6 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 * **Abilità:** Maestro della diplomazia e del compromesso, esperto di magie di protezione e di dispelling, abile nel combattimento non letale.  
 * **Storia:** Nato in una famiglia dei Guardiani dell'Equilibrio Selvaggio, Faelan ha dedicato la sua vita a mantenere la pace nella foresta, lavorando per riconciliare le differenze tra le fazioni elfiche e proteggere la foresta da minacce esterne.
 
-## 
-
 ## 6\. Vaelis, l'Ombra tra gli Alberi
 
 **Ruolo:** Esploratore misterioso e guardiano dei confini della Foresta Incantata.
@@ -316,8 +284,6 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 * **Personalità:** Enigmatico e solitario, parla raramente, preferendo l'azione alla parola. La sua presenza è quasi impercettibile, rendendolo un fantasma tra gli alberi.  
 * **Abilità:** Maestro nell'arte del camuffamento e nell'uso dell'arco lungo, possiede una conoscenza intima dei passaggi segreti e dei percorsi nascosti della foresta.  
 * **Storia:** Si dice che Vaelis abbia scoperto un portale verso il perduto mondo originario degli Elfi durante le sue esplorazioni. Protegge gelosamente questo segreto, assistendo coloro che cercano di preservare la foresta mentre ostacola chiunque minacci il suo equilibrio naturale.
-
-# 
 
 # Semi d'Avventura {#semi-d'avventura}
 
@@ -378,7 +344,7 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 
 # Creature {#creature}
 
-### **Cervo Incantato**
+### Cervo Incantato
 
 Cervi maestosi con corna iridescenti, guidano verso segreti e mondi.
 
@@ -387,7 +353,7 @@ Cervi maestosi con corna iridescenti, guidano verso segreti e mondi.
 * **ATTACCA** 1  
 * Competenze Specializzate: Percezione (3), Agilità (4)
 
-### **Chimera Dimensionale**
+### Chimera Dimensionale
 
 Creature nate dalla Frattura, combinazioni di esseri di mondi diversi.
 
@@ -396,7 +362,7 @@ Creature nate dalla Frattura, combinazioni di esseri di mondi diversi.
 * **ATTACCA** 4  
 * Competenze Specializzate: Adattabilità (3), Forza (4)
 
-### **Drago Minore**
+### Drago Minore
 
 Custodi di saggezza e poteri arcani, meno potenti dei loro antenati.
 
@@ -405,7 +371,7 @@ Custodi di saggezza e poteri arcani, meno potenti dei loro antenati.
 * **ATTACCA** 3  
 * Competenze Specializzate: Magia (3), Volo (3)
 
-### **Driade**
+### Driade
 
 Ninfe degli alberi, protettrici delle foreste e degli alberi antichi.
 
@@ -414,7 +380,7 @@ Ninfe degli alberi, protettrici delle foreste e degli alberi antichi.
 * ATTACCA 2  
 * Competenze Specializzate: Magia Naturale (3), Furtività (2)
 
-### **Gnomo di Sottobosco**
+### Gnomo di Sottobosco
 
 Piccoli esseri abili nella furtività e custodi di segreti antichi.
 
@@ -423,7 +389,7 @@ Piccoli esseri abili nella furtività e custodi di segreti antichi.
 * **ATTACCA** 1  
 * Competenze Specializzate: Furtività (4), Artigianato (3)
 
-### **Golem di Muschio e Pietra**
+### Golem di Muschio e Pietra
 
 Protettori di luoghi sacri, mimetizzati fino a quando non si attivano.
 
@@ -432,11 +398,7 @@ Protettori di luoghi sacri, mimetizzati fino a quando non si attivano.
 * **ATTACCA** 2  
 * Competenze Specializzate: Resistenza (4), Forza (4)
 
-### 
-
-### 
-
-### **Grifone**
+### Grifone
 
 Guardiani alati delle cime, difensori maestosi dei loro territori.
 
@@ -445,7 +407,7 @@ Guardiani alati delle cime, difensori maestosi dei loro territori.
 * **ATTACCA** 3  
 * Competenze Specializzate: Volo (4), Percezione (3)
 
-### **Lupo Intermittente**
+### Lupo Intermittente
 
 Lupi magici del bosco capaci di comunicazione telepatica e di viaggi dimensionali.
 
@@ -454,9 +416,7 @@ Lupi magici del bosco capaci di comunicazione telepatica e di viaggi dimensional
 * **ATTACCA** 2  
 * Competenze Specializzate: Telepatia (3), Camuffamento (2)
 
-### 
-
-### **Naiade**
+### Naiade
 
 Spiriti acquatici che proteggono le acque della foresta e i suoi misteri.
 
@@ -465,7 +425,7 @@ Spiriti acquatici che proteggono le acque della foresta e i suoi misteri.
 * **ATTACCA** 1  
 * Competenze Specializzate: Magia dell'Acqua (4), Persuasione (2)
 
-### **Pixie**
+### Pixie
 
 Creature fatate scherzose, note per magie minori e inganni.
 
@@ -474,7 +434,7 @@ Creature fatate scherzose, note per magie minori e inganni.
 * **ATTACCA** 1  
 * Competenze Specializzate: Illusione (4), Agilità (3)
 
-### **Spirito della Foresta**
+### Spirito della Foresta
 
 Creature eteree, custodi della natura e guide dei perduti.
 
@@ -483,7 +443,7 @@ Creature eteree, custodi della natura e guide dei perduti.
 * **ATTACCA** 1  
 * Competenze Specializzate: Camuffamento (3), Guarigione (2)
 
-### **Troll delle Radure**
+### Troll delle Radure
 
 Creature robuste delle radure, potenziali guardiani o avversari.
 
@@ -492,15 +452,11 @@ Creature robuste delle radure, potenziali guardiani o avversari.
 * ATTACCA 3  
 * Competenze Specializzate: Combattimento (3), Intimidazione (2)
 
-## 
-
-# 
-
 Cerchi altri appassionati con cui confrontarti? 
 
 Unisciti al gruppo **Ruolatori Solitari**\!
 
-![][image2]
+<!-- illustrazione: image2 -->
 
 [t.me/ruolatorisolitari](http://t.me/ruolatorisolitari)
 
