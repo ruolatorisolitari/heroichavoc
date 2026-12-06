@@ -1,0 +1,70 @@
+# Compila un titolo e pubblica i PDF in una Release di GitHub.
+#
+# Dalla scheda Actions (anche dall'app mobile di GitHub):
+# "Rilascio libro" > Run workflow > id del file libro e versione.
+#   <id>_interno_digitale.pdf  6 x 9 in, segnalibri (DriveThruRPG, itch.io)
+#   <id>_interno_stampa.pdf    6.125 x 9.25 in con abbondanza (KDP, Lulu)
+# e li allega alla release <id>-<versione> (pre-release finché non è finale).
+# I font con licenza commerciale non sono disponibili qui: i titoli che li
+# usano vanno compilati in locale.
+
+name: Rilascio libro
+
+on:
+  workflow_dispatch:
+    inputs:
+      libro:
+        description: "Id del file libro in impaginazione/libri/ (es. heroic-havoc)"
+        required: true
+      versione:
+        description: "Versione (es. 1.7)"
+        required: true
+      finale:
+        description: "Finale: i file sono quelli in vendita (altrimenti pre-release)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  rilascio:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Controlla il file libro
+        run: test -f "impaginazione/libri/${{ inputs.libro }}.yml"
+      - name: Installa pandoc e md-typst-book
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q pandoc poppler-utils
+          pip install "git+https://github.com/zeruhur/md-typst-book"
+      - name: Compila le due edizioni
+        run: |
+          id="${{ inputs.libro }}"
+          mkdir -p out
+          md-typst-book build "impaginazione/libri/$id.yml" -o "out/${id}_interno_digitale.pdf"
+          md-typst-book build --print "impaginazione/libri/$id.yml" -o "out/${id}_interno_stampa.pdf" 2> kdp.log || { cat kdp.log; exit 1; }
+          cat kdp.log
+          if grep -qi "^KDP margins" kdp.log; then echo "::error::testo dentro i margini KDP, vedi il log"; exit 1; fi
+          pages=$(pdfinfo "out/${id}_interno_stampa.pdf" | awk '/^Pages/{print $2}')
+          if [ $((pages % 2)) -ne 0 ]; then echo "::error::numero di pagine dispari ($pages)"; exit 1; fi
+      - name: Crea o aggiorna la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id="${{ inputs.libro }}"
+          tag="$id-${{ inputs.versione }}"
+          pages=$(pdfinfo "out/${id}_interno_stampa.pdf" | awk '/^Pages/{print $2}')
+          notes="Compilato da ${GITHUB_SHA::7} con md-typst-book. ${pages} pagine.
+          Digitale: 6 x 9 in, segnalibri. Stampa: 6.125 x 9.25 in, abbondanza KDP."
+          pre="--prerelease"; [ "${{ inputs.finale }}" = "true" ] && pre="--prerelease=false --latest"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" out/*.pdf --clobber
+            gh release edit "$tag" --notes "$notes" $pre
+          else
+            gh release create "$tag" out/*.pdf --target "$GITHUB_SHA" \
+              --title "$id ${{ inputs.versione }}" --notes "$notes" $pre
+          fi

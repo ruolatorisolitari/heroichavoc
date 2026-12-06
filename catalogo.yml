@@ -1,0 +1,78 @@
+# Catalogo della linea Heroic Havoc: stato redazionale di ogni titolo.
+# Stati, in ordine: idea, bozza, revisione, impaginazione, pronto, pubblicato.
+# `libro` è l'id del file in impaginazione/libri/ (vuoto se non ce l'ha).
+# `da verificare`: stato non ancora confermato da Roberto.
+# Aggiornalo nello stesso commit che sposta un titolo di stato.
+
+titoli:
+  - id: heroic-havoc
+    titolo: Heroic Havoc
+    tipo: regolamento
+    sorgente: testi/regolamento/heroic-havoc.md
+    libro: heroic-havoc
+    versione: "1.6"
+    stato: da verificare
+
+  - id: sovereign-havoc
+    titolo: Sovereign Havoc
+    tipo: supplemento
+    sorgente: testi/supplementi/sovereign-havoc.md
+    libro: sovereign-havoc
+    versione: "1.0"
+    stato: da verificare
+
+  - id: marches-havoc
+    titolo: Marches Havoc
+    tipo: supplemento
+    sorgente: testi/supplementi/marches-havoc.md
+    libro: marches-havoc
+    versione: "0.3"
+    stato: bozza
+
+  - id: arcanastrum
+    titolo: Arcanastrum
+    tipo: ambientazione
+    sorgente: testi/ambientazioni/arcanastrum.md
+    libro: arcanastrum
+    versione: "1.0"
+    stato: pubblicato
+
+  - id: bjornfell
+    titolo: Bjornfell
+    tipo: ambientazione
+    sorgente: testi/ambientazioni/bjornfell.md
+    libro: bjornfell
+    versione: "1.0"
+    stato: da verificare
+
+  - id: siantir
+    titolo: Síantír, le Isole di Nebbia
+    tipo: ambientazione
+    sorgente: testi/ambientazioni/siantir.md
+    libro: siantir
+    versione: "1.0"
+    stato: da verificare
+
+  - id: paludi-maledette
+    titolo: Le Paludi Maledette
+    tipo: gazetteer
+    sorgente: testi/gazetteer/paludi-maledette.md
+    libro: paludi-maledette
+    versione: "0.5"
+    stato: pubblicato
+
+  - id: foresta-incantata
+    titolo: La Foresta Incantata
+    tipo: gazetteer
+    sorgente: testi/gazetteer/foresta-incantata.md
+    libro: foresta-incantata
+    versione: "1.0"
+    stato: pubblicato
+
+  - id: oasi-di-nalshaghrik
+    titolo: L'Oasi di Nalshaghrik
+    tipo: gazetteer
+    sorgente: testi/gazetteer/oasi-di-nalshaghrik.md
+    libro: oasi-di-nalshaghrik
+    versione: "1.0"
+    stato: pubblicato
