@@ -19,7 +19,7 @@ frontespizio: |
 
 *Questa terra, dove il velo tra le dimensioni sembra consumarsi fino a scomparire, è una sinfonia di bellezze ineffabili. Camminare sotto il suo firmamento è come viaggiare attraverso i confini dell'eternità, un pellegrinaggio tra le pieghe stesse dell'esistenza, dove ogni passo può rivelare gli arcani più oscuri o dischiudere panorami di una bellezza che sfida la mente. In questo angolo di Arcanastrum l'avventuriero può scoprire non solo i segreti celati sotto l'ombra di foglie immortali, ma anche la verità nascosta nel più profondo del proprio essere, una verità tanto vasta quanto il multiverso da cui questa foresta trae origine.*
 
-# Gli Elfi di delle Foreste {#gli-elfi-di-delle-foreste}
+# Gli Elfi di delle Foreste
 
 Gli Elfi delle Foreste, guardiani silenziosi e misteriosi della Foresta Incantata di Arcanastrum, sono creature leggendarie avvolte da un'aura di magia antica e spiritualità selvaggia. Connessi profondamente alla natura che li circonda, essi si ergono come custodi dei segreti millenari dei boschi, incarnando la bellezza eterea e la maestosità degli alberi che li ospitano.
 
@@ -29,7 +29,7 @@ La loro magia è intrecciata con l'essenza stessa della foresta, un'energia prim
 
 La cultura degli Elfi delle Foreste è permeata da una profonda spiritualità, celebrata attraverso cerimonie antiche e festività legate agli spiriti della natura. Pur accogliendo coloro che dimostrano rispetto per il loro mondo, mantengono un'aura di mistero e riservatezza, rivelando solo frammenti dei loro segreti più profondi a coloro che dimostrano di essere degni della loro fiducia.
 
-# Fazioni {#fazioni}
+# Fazioni
 
 ## I Custodi dell'Anima Antica
 
@@ -79,7 +79,7 @@ I Guardiani dell'Equilibrio Selvaggio incarnano l'essenza stessa della neutralit
 5. **Società delle Antiche Tecnologie:** La Società delle Antiche Tecnologie è vista dai Guardiani con una miscela di curiosità e cautela.   
    Sebbene riconoscano il potenziale delle antiche tecnologie, temono anche gli effetti che il loro riutilizzo indiscriminato potrebbe avere sull'equilibrio della foresta. Tuttavia, sono disposti a dialogare e collaborare con la Società se ciò contribuisce alla protezione della natura e degli antichi segreti delle rovine.
 
-# Geografia della Foresta {#geografia-della-foresta}
+# Geografia della Foresta
 
 ## Luoghi notevoli
 
@@ -163,7 +163,7 @@ Vicino alla Radura del Vespro Eterno si trova il complesso delle Grotte del Murm
 
 Le melodie create dalle gocce d'acqua sembrano raccontare storie antiche, e si narra che le grotte siano abitate da creature eteree che custodiscono tesori nascosti. Gli elfi e altri avventurieri visitano le Grotte del Murmure per ascoltare le melodie ipnotiche e cercare segreti nascosti. Questo luogo è considerato sacro e magico, un punto di incontro tra il mondo materiale e quello spirituale.
 
-# Esplorare la Foresta Incantata {#esplorare-la-foresta-incantata}
+# Esplorare la Foresta Incantata
 
 Per creare una regione della Foresta Incantata, tira una manciata di d6 su un foglio. Segna dove cade il dado. Il valore sulla faccia visibile corrisponde alla Tipologia di luogo appena tirato. Tira ulteriori d6 per determinare altre caratteristiche, se necessarie.
 
@@ -229,7 +229,7 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
    * *Evento*: Esplorazione Libera  
    * *Descrizione*: Un crocevia nel cuore della foresta, dove la magia è palpabile. È un luogo di grande potere, ma anche di grande pericolo.
 
-# Personaggi Non Giocanti {#personaggi-non-giocanti}
+# Personaggi Non Giocanti
 
 ## 1\. Lyrian, il Vegliante del Bosco
 
@@ -285,7 +285,7 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 * **Abilità:** Maestro nell'arte del camuffamento e nell'uso dell'arco lungo, possiede una conoscenza intima dei passaggi segreti e dei percorsi nascosti della foresta.  
 * **Storia:** Si dice che Vaelis abbia scoperto un portale verso il perduto mondo originario degli Elfi durante le sue esplorazioni. Protegge gelosamente questo segreto, assistendo coloro che cercano di preservare la foresta mentre ostacola chiunque minacci il suo equilibrio naturale.
 
-# Semi d'Avventura {#semi-d'avventura}
+# Semi d'Avventura
 
 | D66 | Seme d'Avventura |
 | ----- | :---- |
@@ -326,7 +326,7 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 | **65** | **La Caduta della Meteora:** Una meteora cade nella foresta, portando con sé materiali sconosciuti e potenzialmente pericolosi. Gli avventurieri indagano l'area d'impatto. |
 | **66** | **Il Ritorno dell'Antico Drago:** Un antico drago, creduto morto da secoli, si risveglia dalle profondità delle Montagne Eremite, minacciando la foresta e i suoi abitanti. Gli avventurieri devono trovare un modo per placarlo o sconfiggerlo. |
 
-# Incontri {#incontri}
+# Incontri
 
 | 2d6 | Incontro |
 | :---: | :---: |
@@ -342,7 +342,7 @@ Per creare un dungeon nella foresta, tira una manciata di d6. Il valore sulla fa
 | **11** | Lupo Intermittente |
 | **12** | Golem di Muschio e di Pietra |
 
-# Creature {#creature}
+# Creature
 
 ### Cervo Incantato
 

@@ -10,7 +10,7 @@ frontespizio: |
   <!-- illustrazione: image1 -->
 ---
 
-# Introduzione {#introduzione}
+# Introduzione
 
 Ricordi quell'emozione e quell'incredibile senso di avventura quando hai affrontato il tuo primo librogame? Era più di una semplice storia con bivi narrativi e una narrazione in seconda persona, vero? C'era qualcosa di speciale nel segnare l'equipaggiamento, lanciare i dadi e rischiare la morte contro temibili mostri.
 
@@ -20,7 +20,7 @@ Questo regolamento si basa sullo scheletro di regole della celebre serie di libr
 
 La creazione del tuo Eroe richiederà solo pochi minuti. Una volta fatto, puoi immergerti nell'avventura leggendo il capitolo "Avventurarsi" e iniziare le tue epiche gesta\!
 
-# Crea un Eroe {#crea-un-eroe}
+# Crea un Eroe
 
 Per iniziare la tua avventura in Heroic Havoc avrai bisogno di generare il tuo Eroe. Esso possiede una serie di caratteristiche:
 
@@ -44,7 +44,7 @@ Ogni eroe inizia con un equipaggiamento iniziale che include:
 
 **Nota importante:** a differenza di altri giochi di ruolo fantasy,  in Heroic Havoc l’equipaggiamento non ha un impatto sui tiri dei dadi, ma ha due scopi: dare colore all’ambientazione e fornire un possibile bottino all’Eroe.
 
-# Sei un… {#sei-un…}
+# Sei un…
 
 Tira un d66 (un d6 rappresenta le decine, l’altro le unità) per scoprire il tuo concetto. Puoi inventarne anche di tuoi.
 
@@ -87,7 +87,7 @@ Tira un d66 (un d6 rappresenta le decine, l’altro le unità) per scoprire il t
 | 65 | **Fabbro Ambulante:** Ripara attrezzi ovunque lo chiamino. |
 | 66 | **Mercante di Antichità:** Trova e vende reliquie antiche. |
 
-# Attributi {#attributi}
+# Attributi
 
 Determina i valori di ABILITÀ, TENACIA e FORTUNA nel seguente modo:
 
@@ -101,7 +101,7 @@ Questi punteggi iniziali sono cruciali. Sebbene possano fluttuare, di solito aum
 * **TENACIA** riflette la tua salute e la forma fisica; se raggiunge lo zero, il tuo Eroe muore.  
 * **FORTUNA** indica la buona sorte dell’Eroe.
 
-# Competenze Specializzate {#competenze-specializzate}
+# Competenze Specializzate
 
 Le *Competenze Specializzate* rappresentano campi di competenza specifici degli Eroi. Puoi spendere un totale di Punti Specializzazione pari al punteggio totale di **ABILITÀ** a tuo piacimento. Nessuna *Competenza Specializzata* può superare il valore massimo di 4 punti in fase di creazione del personaggio. Alle *Competenze* *Specializzate* elencate nelle pagine seguenti puoi aggiungerne altre di tua invenzione e preferenza.
 
@@ -134,7 +134,7 @@ Le *Competenze Specializzate* rappresentano campi di competenza specifici degli 
 |  | **5** | **Sopravvivenza** | Sapersi orientare, adattarsi ad ambienti selvaggi o pericolosi, foraggiare cibo, trovare rifugi sicuri, evitare pericoli naturali e rintracciare creature o individui in natura |
 |  | **6** | **Sotterfugio** | Ingannare il prossimo, imbastire truffe, saper vivere nei bassifondi |
 
-# Magia {#magia}
+# Magia
 
 Un eroe che possiede almeno un punto nella Competenza Specializzata **Magia** può lanciare incantesimi e magie.
 
@@ -185,7 +185,7 @@ L’Eroe ha un totale di Punti Magia pari al punteggio della competenza *Magia* 
 | **65** | **Vincolo d'Anima (4):** Vincola temporaneamente l'anima di un individuo a un oggetto o a un luogo specifico. |
 | **66** | **Visione del Futuro (3):** Permette al lanciatore di vedere eventi futuri per una breve durata. |
 
-# Azioni {#azioni}
+# Azioni
 
 In Heroic Havoc ci sono due modi possibili per determinare il successo di un'azione:
 
@@ -196,7 +196,7 @@ In entrambi i casi, lancia 2d6 e confronta il risultato con il punteggio rilevan
 
 Dopo aver effettuato una prova di FORTUNA, sottrai un punto dal tuo punteggio di FORTUNA, indipendentemente dall’esito. Se hai successo, sei *Fortunato*, altrimenti sei *Sfortunato*.
 
-# Combattimento {#combattimento}
+# Combattimento
 
 Il combattimento è un aspetto centrale del gioco. Ecco come funziona:
 
@@ -205,17 +205,17 @@ Il combattimento è un aspetto centrale del gioco. Ecco come funziona:
 3. Chi ha la Forza d'Attacco più alta ferisce l'altro, sottraendo alla TENACIA la differenza tra le due Forze d’Attacco.  
 4. Ogni round di questo processo costituisce un Round d'Attacco. Continua finché la TENACIA di qualcuno raggiunge lo zero, causando la morte.
 
-# Fuga {#fuga}
+# Fuga
 
 Potresti avere l'opzione di fuggire da una battaglia se le cose si mettono male o sceglierla volontariamente. Tuttavia, la fuga comporta sempre una ferita automatica inflitta dal tuo avversario mentre scappi. Sottrai 2 punti di TENACIA dal tuo totale.
 
-# Combattimento Multiplo {#combattimento-multiplo}
+# Combattimento Multiplo
 
 In alcune situazioni, potresti doverti confrontare con più nemici contemporaneamente. Puoi scegliere quale nemico attaccare all'inizio di ciascun Round d'Attacco. Il combattimento procede come descritto in precedenza, ma puoi infliggere danni solo al bersaglio che hai scelto.
 
 **Tieni presente, però, che il punteggio di ABILITÀ è ridotto di un ammontare di punti pari al numero degli avversari che si stanno affrontando per la durata della lotta.**
 
-# Utilizzare la FORTUNA nel Combattimento {#utilizzare-la-fortuna-nel-combattimento}
+# Utilizzare la FORTUNA nel Combattimento
 
 Puoi **Testare la tua FORTUNA** per influenzare il numero di punti di TENACIA sottratti quando infliggi o ricevi ferite in battaglia.
 
@@ -224,13 +224,13 @@ Puoi **Testare la tua FORTUNA** per influenzare il numero di punti di TENACIA so
 
 Tutte le modifiche ai danni sono da considerarsi arrotondate per **difetto**.
 
-# Guarigione {#guarigione}
+# Guarigione
 
 * **ABILITÀ:** di solito non verrà influenzata negativamente; nel caso accadesse, puoi utilizzare una pozione di ABILITÀ o il Tocco Curativo per ripristinarne una parte. Si recupera completamente dopo una notte intera di riposo.  
 * **TENACIA**: si recupera parzialmente (4 punti) con il Tocco Curativo, con una notte di sonno indisturbato o mangiando una razione. Si recupera completamente con una settimana intera di riposo.  
 * **FORTUNA:** si recupera completamente con una pozione di FORTUNA (che aumenta anche il suo totale di 1 punto).
 
-# Esperienza e Avanzamento {#esperienza-e-avanzamento}
+# Esperienza e Avanzamento
 
 Alla fine di ogni avventura, assegna un punteggio da 1 (mediocre) a 3 (eccellente) per ciascuno dei seguenti punti:
 
@@ -252,7 +252,7 @@ Per apprendere un nuovo incantesimo sono necessari:
 * Punti Magia spendibili. Questi possono essere avanzati dalla fase di creazione dell’Eroe, o in caso contrario sarà necessario un aumento del punteggio dell’abilità Magia (al costo di Punti Esperienza), per garantire Punti Magia aggiuntivi. **In questo caso non è necessario sottrarre punti dall’attributo ABILITÀ.**  
 * un numero di Punti Esperienza pari al costo dell'incantesimo.
 
-# Emporio {#emporio}
+# Emporio
 
 Di seguito è riportato un prezzario per oggetti di uso comune, attrezzatura da spedizione, armi e armature per le tue avventure in *Heroic Havoc*.
 
@@ -350,7 +350,7 @@ Le armature non hanno effetto sui tiri di dado, ma come qualsiasi altro oggetto 
 |  | **5** | Armatura del Mago | 140 MO |
 |  | **6** | Elmo Imbottito | 150 MO |
 
-# Avventurarsi {#avventurarsi}
+# Avventurarsi
 
 Se utilizzi Heroic Havoc per giocare in solitario, puoi seguire la seguente procedura per muovere verso la tua avventura:
 
@@ -719,7 +719,7 @@ I nemici controllano il morale quando si dimezza la TENACIA o il loro numero.
 | 4-5 | Ritirata Cauta |
 | 6 | Rinnovato vigore, riacquista 1d6 TENACIA. |
 
-# Tesori {#tesori}
+# Tesori
 
 Per determinare la consistenza di un tesoro, tira 1d6 sulla tabella seguente e consulta la colonna corrispondente al punteggio di TENACIA della creatura a sua guardia.
 
@@ -750,7 +750,7 @@ Quando richiesto dalla tabella dei tesori tira 2d6 sulla tabella sottostante per
 | **11** | **Occhio di Drago** (ottieni scurovisione fino a 30 m) |
 | **12** | **Arma incantata** ( \+2 ABILITÀ) |
 
-# Creature {#creature}
+# Creature
 
 ### Aeronix
 
@@ -1650,7 +1650,7 @@ Se vuoi interpretare le creature del bestiario o descriverne altre in aggiunta ,
 * **ATTACCA** \[numero di avversari che può attaccare contemporaneamente da 1 a 4\]  
 * **Competenze Specializzate** \[due/tre parole, valori da 1 a 4\]
 
-# Licenza {#licenza}
+# Licenza
 
 (CC) 2023 Ruolatori Solitari  
 Testi: Roberto Bisceglie  
@@ -1660,7 +1660,7 @@ Con la collaborazione dei membri di Ruolatori Solitari
 
 Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 
-# Appendice A: Giocare in gruppo {#appendice-a:-giocare-in-gruppo}
+# Appendice A: Giocare in gruppo
 
 *Heroic Havoc* è stato progettato per essere giocato in modalità solitaria, ma il regolamento che clona è stato usato in passato anche da gruppi  e con successo\!
 
@@ -1678,7 +1678,7 @@ L'interpretazione della risposta oracolare spetta a chi ha posto la domanda, ma 
 
 I PNG incontrati possono essere interpretati da giocatori scelti al momento. Per i combattimenti, ciascun giocatore effettua i tiri per la propria creatura avversaria. Questa modalità enfatizza la collaborazione creativa e la narrazione emergente dalle azioni di tutti i partecipanti.
 
-# Appendice B: Domande Frequenti {#appendice-b:-domande-frequenti}
+# Appendice B: Domande Frequenti
 
 ## Un Eroe che ha ABILITÀ pari a 12 avrà sempre successo automatico nelle prove?
 
@@ -1783,7 +1783,7 @@ L’attributo FORTUNA deve essere inteso come una riserva a cui attingere nel co
 
 ***Esempio:** una creatura con “ATTACCA: 2” è in grado di colpire con un singolo attacco 2 avversari contemporaneamente (può succedere se il vostro eroe ha un gregario al suo seguito\!). Se la stessa creatura stesse attaccando solo 1 eroe, effettuerà sempre 1 singolo attacco in caso di successo.*
 
-# Appendice C:  L’ecosistema aperto di Heroic Havoc {#appendice-c:-l’ecosistema-aperto-di-heroic-havoc}
+# Appendice C:  L’ecosistema aperto di Heroic Havoc
 
 Fin dalla sua ideazione, *Heroic Havoc* si è posto l'obiettivo di creare non solo un gioco di ruolo, ma un vero e proprio ecosistema collaborativo.
 
@@ -1811,7 +1811,7 @@ Infine, per consentire tutto questo, *Heroic Havoc* è pubblicato sotto licenza 
 
 Questa "apertura" giuridica è una condizione essenziale per far decollare la creatività della comunità e far fiorire un autentico ecosistema narrativo collaborativo\!
 
-# Appendice D: Registro delle Modifiche {#appendice-d:-registro-delle-modifiche}
+# Appendice D: Registro delle Modifiche
 
 **V 1.6:** Aggiunte le tabelle di specificazione dei risultati di Esplorazione.   
 Aggiunte le procedure e le tabelle della sezione “Vivere negli insediamenti”.   

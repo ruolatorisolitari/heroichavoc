@@ -15,13 +15,13 @@ frontespizio: |
   Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 ---
 
-# Introduzione {#introduzione}
+# Introduzione
 
 *Le Paludi Maledette non sono semplici acquitrini infestati. Qui, la natura è contaminata da scienze oscure e arti dimenticate, dove la magia si fonde con tecnologie aliene e il confine tra vita e morte è estremamente sottile. Le acque stagnanti riflettono cieli stranamente distorti, popolati da nuvole nere cariche di energia elettrica. Le antiche civiltà che un tempo abitavano queste terre sono ora sepolte sotto uno strato di fango e ruggine, ma le loro creazioni semi-senzienti a volte emergono dalle nebbie tossiche.*
 
 *L'Insediamento delle Lanterne, situato a nord, rappresenta l'unico rifugio sicuro. Qui, le lanterne alchemiche, alimentate da strani cristalli trovati sotto le paludi, illuminano le strade e proteggono gli abitanti dalle nebbie radioattive. A sud si ergono le Rovine delle Ombre Eterne, antichi complessi tecnologico-magici in cui si crede che i segreti del multiverso siano sigillati. Tuttavia, le Paludi nascondono molto di più: dalle leggende dei Negromanti delle Paludi, una setta che esplora l'arte della resurrezione e la scienza oscura dei non-morti, alle misteriose macchine senzienti che ancora vagano tra le torri distrutte delle civiltà dimenticate.*
 
-# Le Fazioni delle Paludi Maledette {#le-fazioni-delle-paludi-maledette}
+# Le Fazioni delle Paludi Maledette
 
 ## Negromanti delle Paludi
 
@@ -74,7 +74,7 @@ I **Briganti del Fango** prosperano nelle paludi, sfruttando la loro conoscenza 
 * **Culto dell'Eterna Profezia**: Alcuni briganti sono stati assoldati dal Culto per recuperare artefatti legati alle profezie. Tuttavia, questi accordi non durano mai a lungo, poiché i briganti sono spesso più interessati al profitto che al destino di Arcanastrum.  
 * **Dominio dei Draghi**: I briganti non hanno quasi alcun rapporto con il Dominio, preferendo evitare i draghi a tutti i costi. Tuttavia, alcuni credono che ci siano tesori nascosti tra le montagne e sognano di scovarli un giorno.
 
-# Geografia delle Paludi {#geografia-delle-paludi}
+# Geografia delle Paludi
 
 ## Insediamento delle Lanterne
 
@@ -96,7 +96,7 @@ Le **Nebbie Maledette** sono uno dei più grandi pericoli della regione. Queste 
 
 Isolata nel cuore della palude, la **Torre dell’Eco Pallido** è una struttura anomala che sembra sfidare le leggi della fisica. Durante la notte, strani suoni rimbalzano sulle sue pareti come un’eco infinita, mentre dall’interno si vedono bagliori misteriosi. Gli avventurieri che osano entrare parlano di spazi che cambiano forma e corridoi che portano a dimensioni sconosciute.
 
-# L’Insediamento delle Lanterne {#l’insediamento-delle-lanterne}
+# L’Insediamento delle Lanterne
 
 L'**Insediamento delle Lanterne** è un centro vivace e pericoloso, situato nel cuore delle **Paludi Maledette**. Senza mura o bastioni, si affida alle sue lanterne magiche e alle difese naturali per respingere le minacce delle paludi. La mancanza di un'agricoltura tradizionale ha portato gli abitanti a sviluppare soluzioni creative per la coltivazione di risorse e la difesa del territorio.
 
@@ -235,7 +235,7 @@ Le strade principali dell'insediamento, non essendo protette da mura, sono per l
 * **Sentiero dei Cacciatori di Reliquie:** Una strada che porta verso le rovine delle Ombre Eterne, usata da avventurieri che sperano di recuperare preziosi manufatti.  
 * **Crocevia delle Lanterne:** Un incrocio principale dell'insediamento, sempre illuminato dalle lanterne magiche per evitare intrusioni delle creature delle nebbie.
 
-# Le Rovine delle Ombre Eterne {#le-rovine-delle-ombre-eterne}
+# Le Rovine delle Ombre Eterne
 
 ## Livello 1: La Superficie delle Rovine
 
@@ -338,7 +338,7 @@ Nel terzo e ultimo livello si trovano le **Sale degli Oracoli**, il centro delle
 * **Simbolismo Circolare**: Il tema del cerchio è predominante. Le stanze circolari rappresentano cicli temporali, connessioni tra epoche e la ripetizione dell’eterno ritorno. Ogni ciclo potrebbe influenzare le scelte e le azioni dei personaggi.  
 * **Rituali Temporali**: Per accedere alle parti più profonde del livello o sbloccare il potere delle macchine oracolari, gli avventurieri potrebbero dover eseguire rituali intricati che coinvolgono la sincronizzazione temporale, la raccolta di artefatti o la manipolazione delle correnti temporali che attraversano le rovine.
 
-# Esplorare le Paludi Maledette {#esplorare-le-paludi-maledette}
+# Esplorare le Paludi Maledette
 
 Per creare una regione delle Paludi Maledette, tira una manciata di d6 su un foglio. Segna dove cade il dado. Il valore sulla faccia visibile corrisponde alla Tipologia di luogo appena tirato. Tira ulteriori d6 per determinare altre caratteristiche, se necessarie.
 
@@ -389,7 +389,7 @@ Per creare un dungeon nelle paludi, tira una manciata di d6. Il valore sulla fac
 * **Cripta Radionica**: Un'antica sala funebre, illuminata da cristalli radioattivi che proiettano una luce verdastra. L'energia accumulata nel tempo crea distorsioni magiche che possono essere interpretate come messaggi o indizi.  
 * **Crocevia Necrotech**: Un crocevia in cui convergono passaggi oscuri. Il luogo è impregnato di magia necrotica e tecnologia dimenticata, e la presenza di esperimenti incompleti rende l'atmosfera opprimente.
 
-# Personaggi Non Giocanti {#personaggi-non-giocanti}
+# Personaggi Non Giocanti
 
 ## 1\. **Morton, il Tecno-Negromante**
 
@@ -440,7 +440,7 @@ Per creare un dungeon nelle paludi, tira una manciata di d6. Il valore sulla fac
 * **Personalità:** Pragmatica e sospettosa, Sylka preferisce lavorare da sola e raramente si fida di chiunque. Ha un'intelligenza acuta e una profonda conoscenza delle vie segrete delle paludi. È motivata dal profitto, ma con un forte codice personale di onore.  
 * **Abilità:** Sylka è un'abile tracciatrice e spia. Sa muoversi silenziosamente attraverso le terre più pericolose e utilizzare antichi congegni per aprire passaggi o disattivare trappole tecnologiche. Inoltre, è esperta nel combattimento con armi leggere e veloci.
 
-# Semi d'Avventura {#semi-d'avventura}
+# Semi d'Avventura
 
 | D66 | Seme d'Avventura |
 | :---: | :---- |
@@ -481,7 +481,7 @@ Per creare un dungeon nelle paludi, tira una manciata di d6. Il valore sulla fac
 | **65** | **Il Risveglio delle Macchine Custodi:** Le Macchine Custodi, antiche difese costruite dalle civiltà perdute, si sono attivate e stanno pattugliando le paludi. Gli avventurieri devono trovare il modo di disattivarle o convincerle a proteggere la regione. |
 | **66** | **L’Ascesa della Torre Nascosta:** Una torre tecnologica sepolta sotto la palude sta lentamente emergendo dalle acque. All'interno, si dice che vi siano armi e conoscenze capaci di cambiare le sorti del mondo. Vari gruppi stanno cercando di prenderne possesso. |
 
-# Incontri {#incontri}
+# Incontri
 
 | 2d6 | Incontro |
 | :---: | :---: |
@@ -497,7 +497,7 @@ Per creare un dungeon nelle paludi, tira una manciata di d6. Il valore sulla fac
 | **11** | Naiade Mutante |
 | **12** | Strega del Fango |
 
-# Creature {#creature}
+# Creature
 
 ### Abominio Necrotech
 

@@ -15,7 +15,7 @@ frontespizio: |
   Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 ---
 
-# Introduzione {#introduzione}
+# Introduzione
 
 Dalle fessure nella realtà a sud del Deserto delle Ombre di Arcanastrum è possibile raggiungere Nalshaghrik, un'oasi di un altro mondo  avvolta da un'aura di mistero e stranezze, circonda un lago di origini mistiche.
 
@@ -35,7 +35,7 @@ Nalshaghrik, a sud di Righkak, è un crogiolo di culture e creature, dove la mag
 
 <!-- illustrazione: image2 -->
 
-# Rakhirafub {#rakhirafub}
+# Rakhirafub
 
 <!-- illustrazione: image3 -->
 
@@ -125,19 +125,19 @@ Le Lame del Crepuscolo sono un'organizzazione segreta di assassini e ladri che o
 | 11 | **Bancarella di Pozioni Rare \-** Un venditore ambulante espone pozioni dalle proprietà esotiche. Alcune di dubbia provenienza. |
 | 12 | **Arrivo di un Mercante Nomade \-** Un mercante interdimensionale arriva in città, portando con sé artefatti di terre lontane, impossibili da trovare altrove. |
 
-# Nakkhirafub {#nakkhirafub}
+# Nakkhirafub
 
 <!-- illustrazione: image5 -->
 
 Abbarbicata alle pendici delle montagne a est, Nakkhirafub è un piccolo villaggio isolato, ma il suo significato va ben oltre la sua modesta popolazione di 170 abitanti. Gli anziani del villaggio sono considerati i custodi del sapere ancestrale di Nalshaghrik, e si dice che la saggezza delle montagne si tramandi attraverso la loro stessa lingua. Le creature crepuscolari, enigmatici spiriti della notte, scambiano raramente parole con gli abitanti, ma sono loro a portare messaggi arcani e visioni da tempi antichi. Questo piccolo insediamento sopravvive grazie al baratto e alle sue misteriose conoscenze, facendo da ponte tra il mondo degli uomini e le forze più oscure e insondabili delle montagne.
 
-# Atubkhirafub {#atubkhirafub}
+# Atubkhirafub
 
 <!-- illustrazione: image6 -->
 
 Atubkhirafub, con i suoi appena 94 abitanti, è forse il più remoto degli insediamenti, situato a sud della foresta di Righkak. Qui, il tempo sembra essersi fermato, e il villaggio custodisce frammenti di saggezza dimenticata, scritti in lingue che nessun altro in Nalshaghrik ricorda. Gli abitanti vivono in simbiosi con la foresta, protetti da antichi patti e magie tessute nei secoli. Molti credono che Atubkhirafub sia stato fondato da un ordine segreto di studiosi, fuggiti dalle città maggiori per preservare conoscenze proibite. Le reliquie che si trovano nel villaggio potrebbero contenere chiavi per risolvere i misteri delle rovine de Il Velo, ma i suoi abitanti non si fidano facilmente degli estranei, e la protezione magica del villaggio rende difficile l'accesso ai suoi segreti.
 
-# Il Velo {#il-velo}
+# Il Velo
 
 *Il Velo* è un antico tempio sotterraneo, nascosto tra le dune di Nalshaghrik e avvolto da leggende che sfidano il tempo. Si dice che al suo interno siano custoditi i segreti della creazione stessa, frammenti di una conoscenza dimenticata e protetta da poteri arcani. Alcuni credono che il tempio fosse il cuore di un ordine mistico ormai estinto, mentre altri lo vedono come un pericoloso rifugio di antiche maledizioni.
 
@@ -377,7 +377,7 @@ Questa stanza è l’epicentro del Velo, dominata da un pozzo circolare sigillat
 
 **Ricompensa:** Se il sigillo viene aperto correttamente, gli avventurieri ottengono la leggendaria *Essenza del Velo*, una reliquia che conferisce un potere immenso o la capacità di plasmare il tessuto della realtà stessa.
 
-# Incontri nelle Lande {#incontri-nelle-lande}
+# Incontri nelle Lande
 
 | 2d6 | Incontro con Creature |
 | :---: | :---- |
@@ -393,7 +393,7 @@ Questa stanza è l’epicentro del Velo, dominata da un pozzo circolare sigillat
 | 11 | **Guardiani di Righkak \-** Creature Protettrici del Villaggio |
 | 12 | **Rocce Parlanti \-** Antichi Guardiani Animati |
 
-# Creature {#creature}
+# Creature
 
 ### Alchimisti della Palude
 

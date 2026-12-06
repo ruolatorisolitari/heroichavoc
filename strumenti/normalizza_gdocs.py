@@ -14,7 +14,10 @@ Modifica i file sul posto. Non tocca il testo dei capitoli:
    tolto: l'indice lo genera l'impaginazione.
 3. I titoli vuoti (`# ` senza testo) sono tolti.
 4. Il grassetto attorno a un titolo intero (`## **Titolo**`) è tolto.
-5. Le immagini incorporate in base64 (`[image1]: <data:...>`) sono tolte;
+5. Gli ancoraggi automatici di Google Docs in coda ai titoli
+   (`{#titolo-del-capitolo}`) sono tolti: pandoc genera da sé gli id, e
+   gli ancoraggi con apostrofi o puntini di sospensione finivano stampati.
+6. Le immagini incorporate in base64 (`[image1]: <data:...>`) sono tolte;
    ogni loro richiamo (`![][image1]`) diventa un commento
    `<!-- illustrazione: image1 -->`, che segna dove andava l'immagine.
 
@@ -26,7 +29,8 @@ import sys
 from pathlib import Path
 
 EMPTY_HEADING = re.compile(r"^#{1,6}\s*$")
-BOLD_HEADING = re.compile(r"^(#{1,6}) +\*\*(.+?)\*\*\s*(\{#[^}]*\})?\s*$")
+BOLD_HEADING = re.compile(r"^(#{1,6}) +\*\*(.+?)\*\*\s*$")
+ANCHOR = re.compile(r"^(#{1,6} .*?)\s*\{#[^}]*\}\s*$")
 TOC_ENTRY = re.compile(r"^\[(\*\*)?.*\t\s*\d+(\*\*)?\]\(#.*\)\s*$")
 TOC_TITLE = re.compile(r"^(#\s+)?\**Sommario\**\s*$")
 IMAGE_DEF = re.compile(r"^\[image\d+\]:\s*<data:")
@@ -40,8 +44,7 @@ def yaml_quote(s: str) -> str:
 
 
 def normalize(text: str) -> str:
-    if text.startswith("---\n"):
-        return text  # già normalizzato
+    already = text.startswith("---\n")
     out = []
     for line in text.split("\n"):
         if IMAGE_DEF.match(line):
@@ -50,15 +53,18 @@ def normalize(text: str) -> str:
             continue
         if EMPTY_HEADING.match(line):
             continue
+        m = ANCHOR.match(line)
+        if m:
+            line = m.group(1)
         m = BOLD_HEADING.match(line)
         if m:
-            line = f"{m.group(1)} {m.group(2).strip()}" + (f" {m.group(3)}" if m.group(3) else "")
+            line = f"{m.group(1)} {m.group(2).strip()}"
         line = IMAGE_REF.sub(lambda m: f"<!-- illustrazione: {m.group(1)} -->", line)
         out.append(line)
 
     # frontespizio: dal primo "# " al secondo "# "
     chapters = [i for i, l in enumerate(out) if CHAPTER.match(l)]
-    if len(chapters) >= 2:
+    if len(chapters) >= 2 and not already:
         first, second = chapters[0], chapters[1]
         title = re.sub(r"\s*\{#[^}]*\}$", "", out[first][1:].strip()).replace("**", "")
         front = out[first + 1:second]

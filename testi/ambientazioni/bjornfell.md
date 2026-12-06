@@ -19,7 +19,7 @@ frontespizio: |
   Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 ---
 
-# Una terra di gelidi arcani {#una-terra-di-gelidi-arcani}
+# Una terra di gelidi arcani
 
 *Nella vastità gelida e desolata di Bjornfell, le stelle stesse sembrano riverberare un'antica inquietudine, come se i loro tremolii argentei fossero riflessi dei segreti imperscrutabili sepolti sotto le coltri di ghiaccio eterno. È una terra dove il freddo non è solo un padrone crudele, ma un carceriere spietato che stringe nei suoi artigli rovine dimenticate e orrori senza nome.*
 
@@ -43,7 +43,7 @@ Ogni elemento dell’ambientazione può essere adattato liberamente: prendi ciò
 
 Ricorda: *Heroic Havoc* è il ***tuo*** gioco\!
 
-# Storia di Bjornfell {#storia-di-bjornfell}
+# Storia di Bjornfell
 
 **Ere Antiche (Prima della Frattura):**
 
@@ -82,7 +82,7 @@ Ricorda: *Heroic Havoc* è il ***tuo*** gioco\!
 * Korrvhal e Varngrim sono sotto pressione: le risorse scarseggiano, e la competizione tra clan e avventurieri si intensifica.  
 * Alcuni parlano di un antico portale Thranir che potrebbe essere ancora attivo, nascosto in un ghiacciaio remoto, capace di condurre a una dimensione sconosciuta... o forse di annientare Bjornfell una volta per tutte.
 
-# Popoli e Civiltà {#popoli-e-civiltà}
+# Popoli e Civiltà
 
 In **Bjornfell**, il gelo eterno e le Fratture Dimensionali hanno plasmato una popolazione resiliente e diversificata. Oltre agli umani, i sopravvissuti alle antiche civiltà Thranir, la regione ospita esseri mitologici e leggendari che hanno trovato rifugio tra le nevi e i ghiacci.
 
@@ -106,7 +106,7 @@ In **Bjornfell**, il gelo eterno e le Fratture Dimensionali hanno plasmato una p
 
 ***Vodyanoy del Gelo***: Creatura anfibia che abita i laghi congelati. I Vodyanoy del Gelo sono noti per la loro capacità di controllare l’acqua ghiacciata e spesso offrono alleanze temporanee in cambio di tesori o tributi. Sono astuti e non sempre affidabili.
 
-# Geografia di Bjornfell {#geografia-di-bjornfell}
+# Geografia di Bjornfell
 
 ## Regioni delle Rovine Glaciali
 
@@ -138,7 +138,7 @@ In **Bjornfell**, il gelo eterno e le Fratture Dimensionali hanno plasmato una p
 
 ***Lago delle Ombre Luminose***: Un grande lago ghiacciato la cui superficie riflette il cielo in modi innaturali. Si dice che chi guardi nel lago troppo a lungo possa vedere i suoi desideri più profondi o le sue peggiori paure. Le **Rusalki del Ghiaccio** abitano queste acque, attirando i viaggiatori verso la loro morte.
 
-# Khorrval, la Città delle Lame di Ghiaccio {#khorrval,-la-città-delle-lame-di-ghiaccio}
+# Khorrval, la Città delle Lame di Ghiaccio
 
 L'**insediamento principale di Bjornfell**, Khorrval, è un centro nevralgico di sopravvivenza e commercio in una regione ostile. Situata su una collina che domina una vasta tundra, Khorrval si affida alle sue mura rinforzate con cristalli Thranir luminescenti per respingere le minacce delle Fratture e delle creature selvagge. La mancanza di risorse agricole ha portato gli abitanti a sviluppare strategie di caccia, commercio e sfruttamento delle reliquie Thranir.
 
@@ -263,7 +263,7 @@ Zona riservata agli eserciti locali e alle pattuglie che difendono Khorrval.
 * **Armeria del Nord**: Deposito di armi e equipaggiamenti, molti potenziati con tecnologie Thranir.  
 * **Stalla del Branco Gelido**: Dove vengono allevati e addestrati i lupi da battaglia della città.
 
-# Varngrim, il Porto del Gelo {#varngrim,-il-porto-del-gelo}
+# Varngrim, il Porto del Gelo
 
 L'**insediamento costiero principale di Bjornfell**, Varngrim, è un avamposto commerciale strategico e un rifugio per avventurieri e mercenari. Situato lungo una costa ghiacciata, Varngrim si affida a banchine naturali di ghiaccio rinforzato e a navi speciali per sostenere le sue rotte commerciali. La mancanza di risorse naturali, come legname e cibo, ha portato gli abitanti a sviluppare un'economia basata sull'importazione, lo scambio di manufatti Thranir e la pesca nel ghiaccio.
 
@@ -388,7 +388,7 @@ Zona militare destinata alla protezione di Varngrim e alla preparazione delle sp
 * **Torre delle Maree**: Punto di osservazione per monitorare le creature marine e le navi nemiche.  
 * **Sala delle Strategie**: Dove i comandanti pianificano le difese e le incursioni.
 
-# Tecnologia e Usi {#tecnologia-e-usi}
+# Tecnologia e Usi
 
 In **Bjornfell**, la tecnologia si mescola con l’eredità delle antiche civiltà Thranir e le influenze delle Fratture Dimensionali. Nonostante la vita quotidiana sia dominata da strumenti rudimentali e tecniche tradizionali, le rovine Thranir e i frammenti di altre dimensioni offrono spunti per un’integrazione unica tra magia, tecnologia e adattamento alla natura ostile.
 
@@ -424,7 +424,7 @@ Mentre gli insediamenti principali beneficiano delle reliquie Thranir e delle sc
 * **Utensili da Sopravvivenza**: Coltelli e seghe alimentati da piccole quantità di energia magica, in grado di tagliare ghiaccio e legno con facilità.  
 * **Barriere Protettive**: Installate in punti strategici nei villaggi, respingono creature provenienti dalle Fratture grazie a incantesimi semplici ma efficaci.
 
-# Creature di Bjornfell {#creature-di-bjornfell}
+# Creature di Bjornfell
 
 Le terre gelide di Bjornfell ospitano una varietà unica di creature, molte delle quali ispirate alla mitologia nordica e slava, intrecciate con le influenze delle Fratture Dimensionali. Questi esseri, spesso letali, rappresentano sfide e opportunità per gli avventurieri che osano esplorare la regione.
 
@@ -462,7 +462,7 @@ Le terre gelide di Bjornfell ospitano una varietà unica di creature, molte dell
 
 ***Fenrir il Riconfinato***: Una figura mitica che alcuni credono essere il lupo gigante sigillato sotto le pianure di Bjornfell. Alcuni esploratori giurano di aver udito i suoi ruggiti sotto il gelo, accompagnati da tremori nella terra.
 
-# Fazioni e Politica {#fazioni-e-politica}
+# Fazioni e Politica
 
 Nel territorio aspro e spietato di Bjornfell, le fazioni giocano un ruolo cruciale nel determinare il destino degli insediamenti e dei loro abitanti. Le poche organizzazioni che prosperano in questa terra gelida devono bilanciare la lotta per la sopravvivenza con ambizioni più grandi, intrecciando intrighi e rivalità con un ambiente già ostile. Le Fratture Dimensionali, con i loro misteri e pericoli, sono spesso al centro delle loro lotte e alleanze.
 
@@ -496,7 +496,7 @@ Questa corporazione mercantile gestisce il traffico di manufatti, pellicce e ris
 
 Un piccolo ma influente gruppo di mistici e studiosi che studia i Cristalli di Aurora per comprenderne i segreti. I Custodi credono che i cristalli siano più di semplici fonti di calore e luce: potrebbero essere il collegamento diretto tra Bjornfell e il suo passato Thranir. Le loro ricerche, tuttavia, attirano spesso l’attenzione della Congrega delle Ombre Luminose e delle creature delle Fratture.
 
-# Religione e Mitologia {#religione-e-mitologia}
+# Religione e Mitologia
 
 In **Bjornfell**, la religione e la mitologia sono intrecciate al gelo eterno e alle Fratture Dimensionali. Gli abitanti venerano antiche divinità e spiriti che riflettono la natura implacabile della regione, mentre i miti parlano di eroismo, tradimento e misteri dimenticati. Le credenze religiose non solo guidano la vita quotidiana, ma offrono anche conforto e protezione in una terra dominata dal caos.
 
@@ -522,7 +522,7 @@ In **Bjornfell**, la religione e la mitologia sono intrecciate al gelo eterno e 
 
 ***La Caccia del Sole Gelido***: Un racconto epico in cui Vorna guidò gli eroi di Bjornfell nella caccia a un colosso delle Fratture, salvando il Tempio del Sole Gelido dalla distruzione. Si dice che le sue rune siano ancora visibili sulla superficie del tempio.
 
-# Artefatti {#artefatti}
+# Artefatti
 
 Bjornfell è una terra intrisa di mistero, dove le rovine Thranir e le Fratture Dimensionali offrono una vasta gamma di artefatti straordinari. Questi oggetti, forgiati con tecnologia antica e magia, sono ricercati da avventurieri, studiosi e mercenari, e rappresentano sia un'opportunità che un pericolo per chi osa reclamarli.
 
@@ -574,7 +574,7 @@ Bjornfell è una terra intrisa di mistero, dove le rovine Thranir e le Fratture 
 
 ***Descrizione***: Un mantello tessuto con fibre iridescenti trovate nelle Fratture. Chi lo indossa può muoversi senza fare rumore, diventando invisibile al freddo magico. Tuttavia, il mantello richiede un prezzo: più viene usato, più il portatore diventa isolato dagli altri, incapace di essere visto o udito anche da chi lo conosce.
 
-# Aree Inesplorate {#aree-inesplorate}
+# Aree Inesplorate
 
 La vastità selvaggia di Bjornfell nasconde innumerevoli aree inesplorate, dove il gelo e le Fratture Dimensionali celano segreti antichi e pericoli letali. Queste regioni offrono un richiamo irresistibile per avventurieri coraggiosi, ma solo i più preparati possono sperare di tornare vivi con tesori o risposte.
 
@@ -616,7 +616,7 @@ La vastità selvaggia di Bjornfell nasconde innumerevoli aree inesplorate, dove 
 
 <!-- illustrazione: image3 -->
 
-# Generatore di Personaggi {#generatore-di-personaggi}
+# Generatore di Personaggi
 
 Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, adattati alla natura selvaggia e mitologica di Bjornfell. Le tabelle sottostanti includono razze, nomi, tratti e comportamenti legati all'ambientazione.
 
@@ -754,7 +754,7 @@ Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, 
 | **65** | Solenne | Muove il capo lentamente |
 | **66** | Sprezzante | Sorride con disprezzo |
 
-# Avventurarsi {#avventurarsi}
+# Avventurarsi
 
 ## Esplorare le Lande di Bjornfell
 
@@ -899,7 +899,7 @@ Per creare un insediamento, tira una manciata di d6 su un foglio per segnare i p
 | **Scoperta** | Cristallo Nascosto | Libro Antico | Reliquia Smarrita | Frammento di Mappa | Dialogo Enigmatico | Passaggio Segreto |
 | **Esplorazione Libera** | Vicolo Abbandonato | Bottega Segreta | Sotterraneo Nascosto | Porta Sigillata | Passaggio Tra i Tetti | Corridoio Mai Esplorato |
 
-# Incontri {#incontri}
+# Incontri
 
 Se hai bisogno di determinare casualmente un incontro, puoi usare la seguente tabella tirando sulla colonna corrispondente al bioma in cui si trova il tuo eroe..
 
@@ -917,7 +917,7 @@ Se hai bisogno di determinare casualmente un incontro, puoi usare la seguente ta
 | **11** | Ombra di Bjornfell | Valkiria del Gelo | Predatore del Vuoto | Spettro delle Fratture | Valkiria del Gelo | Fenice Gelata |
 | **12** | Custode del Cristallo Vivo | Colosso dei Ghiacci Eterni | Wyrm del Gelo Profondo | Spettro della Nebbia | Drago del Gelo Eterno | Drago del Gelo Eterno |
 
-# Semi d’avventura {#semi-d’avventura}
+# Semi d’avventura
 
 | d66 | Avventura |
 | ----- | :---- |
@@ -958,7 +958,7 @@ Se hai bisogno di determinare casualmente un incontro, puoi usare la seguente ta
 | **65** | La Marcia dei Predoni: Il Clan del Gelo Insanguinato sta pianificando un attacco massiccio. Gli avventurieri devono avvisare i villaggi e preparare la difesa. |
 | **66** | L’Alba delle Fratture: Una Frattura senza precedenti si sta aprendo vicino a Korrvhal. Gli avventurieri devono impedire che inghiotta l’intero insediamento. |
 
-# Creature {#creature}
+# Creature
 
 ### Aquile del Gelo
 

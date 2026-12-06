@@ -17,7 +17,7 @@ frontespizio: |
   Quest’opera è stata rilasciata con licenza Creative Commons Attribuzione \- Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 ---
 
-# Un Mondo di Antichi Misteri {#un-mondo-di-antichi-misteri}
+# Un Mondo di Antichi Misteri
 
 *Mio signore lascia che ti racconti le cronache di Arcanastrum, una terra antica, stretta tra i venti di un tempo perduto e le ombre delle epoche che si sono dileguate. Le città antiche, con le loro colonne doriche e i mosaici intrisi di profezie celate, risuonano come echi di una gloria ormai svanita.* 
 
@@ -49,7 +49,7 @@ Ovviamente tutto questo è un pretesto. Quello che è davvero importante è stim
 
 Ricorda: *Heroic Havoc* è il ***tuo*** gioco\!
 
-# Storia di Arcanastrum {#storia-di-arcanastrum}
+# Storia di Arcanastrum
 
 Migliaia di anni fa, Arcanastrum fu sconvolta da un cataclisma così potente che le memorie dell'umanità furono oscurate da un velo di oblio. Questo evento, chiamato "La Grande Frattura", gettò il mondo nell'oscurità e fece sprofondare avanzate civiltà nell'oblio. Di seguito, una cronologia che documenta le principali fasi della storia di Arcanastrum:
 
@@ -73,7 +73,7 @@ Migliaia di anni fa, Arcanastrum fu sconvolta da un cataclisma così potente che
 * *Incursioni Aliene (Anni 1001 DF in poi)*: Le fessure interdimensionali cominciano a sprigionare creature aliene. Questi incontri portano a conflitti e alleanze insospettate tra le diverse culture di Arcanastrum.  
 * *Risveglio delle Antiche Minacce (Anni 1100 DF in poi)*: Antiche profezie parlano di un male primordiale che si risveglia, minacciando di gettare il mondo nell'oscurità ancora una volta. Avventurieri e studiosi si mettono alla ricerca di antichi segreti per fermare questa minaccia.
 
-# Popoli e Civiltà {#popoli-e-civiltà}
+# Popoli e Civiltà
 
 In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, ambientali e magiche del mondo. Oltre agli umani, che costituiscono la popolazione più diffusa, ci sono alcuni popoli peculiari che vi prosperano.
 
@@ -91,7 +91,7 @@ In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, amb
 
 ***Orchi**:* Creature robuste che abitano le paludi maledette, gli Orchi difendono ferocemente il loro territorio. Sono noti per la loro forza e resilienza, nonché per la loro abilità nella magia oscura. Gli Orchi sono spesso alleati dei Goblin contro le minacce esterne.
 
-# Geografia di Arcanastrum {#geografia-di-arcanastrum}
+# Geografia di Arcanastrum
 
 ## Regioni delle Città Antiche
 
@@ -145,7 +145,7 @@ Situato al largo della costa occidentale di Arcanastrum, l'**Arcipelago delle Om
 
 ***Mare delle Ombre**:* Il tratto d'acqua che circonda l'Arcipelago delle Ombre d'Argento è conosciuto come il **Mare delle Ombre**, una denominazione che fa eco al senso di mistero e meraviglia che avvolge questa regione. I venti costanti e le correnti imprevedibili rendono la navigazione in queste acque un'impresa avventurosa e perigliosa per i marinai coraggiosi.
 
-# Tecnologia e Usi {#tecnologia-e-usi}
+# Tecnologia e Usi
 
 Nel mondo di Arcanastrum, la tecnologia e gli usi si intrecciano in un tessuto straordinario e complesso. Sebbene gran parte di Arcanastrum abbia un livello tecnologico medievale, le rovine delle civiltà perdute offrono una quantità di tecnologie avanzate e segreti scientifici che sfidano la comprensione. Ecco come questa fusione tra antico e moderno influenza la vita quotidiana:
 
@@ -169,7 +169,7 @@ Alcune città di Arcanastrum hanno adottato e adattato le tecnologie delle civil
 
 Mentre le città delle civiltà perdute possono godere di una tecnologia avanzata, molte persone nelle aree rurali di Arcanastrum conducono una vita più tradizionale. Tuttavia, la conoscenza tecnologica e magica continua a diffondersi, spingendo gli abitanti a trovare nuovi modi di applicare queste scoperte nel loro quotidiano. Ad esempio, agricoltori possono usare macchine antiche per seminare campi più velocemente, mentre guaritori combinano magia e medicina per curare malattie.
 
-# Creature di Arcanastrum {#creature-di-arcanastrum}
+# Creature di Arcanastrum
 
 Queste creature, alcune familiari e altre uniche di Arcanastrum, aggiungono profondità e varietà al mondo, fornendo sfide, alleanze e opportunità di esplorazione per gli avventurieri che si avventurano nelle terre della Grande Frattura.
 
@@ -203,7 +203,7 @@ Queste creature, alcune familiari e altre uniche di Arcanastrum, aggiungono prof
 
 ***Troll:*** Creature gigantesche e resistenti che abitano le profonde valli delle montagne. Sono noti per la loro forza bruta e spesso vivono in solitudine o in piccole tribù. Alcuni troll sono creature malvagie, mentre altri possono essere alleati inaspettati.
 
-# Fazioni e Politica {#fazioni-e-politica}
+# Fazioni e Politica
 
 Nel mondo complesso di Arcanastrum, le fazioni e le organizzazioni giocano un ruolo cruciale nel plasmare il destino del mondo. Queste fazioni, ognuna con obiettivi e motivazioni uniche, influenzano direttamente gli eventi e le dinamiche politiche. Gli eroi, scegliendo da quale parte schierarsi o decidendo se seguire un cammino indipendente, possono trovarsi immersi in intrighi politici, conflitti o alleanze improbabili. Di seguito, alcune delle principali fazioni e organizzazioni di Arcanastrum:
 
@@ -227,7 +227,7 @@ Questo misterioso culto crede che le rovine delle civiltà perdute siano la chia
 
 I draghi che popolano le montagne di Arcanastrum hanno formato una società segreta chiamata il Dominio dei Draghi. Questi antichi custodi del sapere e delle profezie vivono nascosti tra le vette delle montagne. Hanno un profondo interesse per il destino del mondo e sono disposti a stringere alleanze con gli abitanti di Arcanastrum per proteggerlo da minacce imminenti.
 
-# Religione e Mitologia {#religione-e-mitologia}
+# Religione e Mitologia
 
 Nel mondo complesso di Arcanastrum, la religione e la mitologia svolgono un ruolo cruciale nella vita delle persone. Le divinità, gli esseri mitici e le credenze religiose influenzano direttamente le azioni e le decisioni dei personaggi, offrendo loro opportunità di guadagnare benedizioni divine o di affrontare dilemmi morali. Ecco alcune delle divinità principali e dei miti antichi che plasmano l'ambientazione:
 
@@ -251,7 +251,7 @@ Nel mondo complesso di Arcanastrum, la religione e la mitologia svolgono un ruol
 
 ***La Caccia Divina**:* Un racconto di caccia celestiale in cui le divinità cacciano creature leggendarie e, in alcuni casi, concedono ai mortali il dono della conoscenza o del potere per aiutarli nella lotta contro le forze oscure.
 
-# Economia e Commercio {#economia-e-commercio}
+# Economia e Commercio
 
 L'economia di Arcanastrum è un intricato intreccio di risorse preziose, antiche tecnologie e commercio interdimensionale. Le città principali fungono da centri di scambio, ciascuna specializzata in risorse e manufatti unici, creando una rete di interdipendenza economica che influenza le sfide commerciali affrontate dai personaggi e le opportunità per guadagnare ricchezza e potere.
 
@@ -291,7 +291,7 @@ L'economia di Arcanastrum è un intricato intreccio di risorse preziose, antiche
 
 ***Guardiani delle Rotte Commerciali**:* L'eroe può essere assunto per proteggere le rotte commerciali, guadagnando ricompense e guadagnando reputazione tra i commercianti.
 
-# Artefatti {#artefatti}
+# Artefatti
 
 Arcanastrum è un mondo ricco di creatività e artefatti unici. La fusione di tecnologia avanzata e magia ha prodotto una vasta gamma di oggetti straordinari che i giocatori possono cercare o creare. Di seguito, troverai un elenco di alcuni degli artefatti più noti che si possono trovare nelle rovine di Arcanastrum:
 
@@ -355,7 +355,7 @@ Arcanastrum è un mondo ricco di creatività e artefatti unici. La fusione di te
 
 ***Descrizione*****:** Questa corona è adornata con gemme antiche che conferiscono al portatore una grande autorità e saggezza. Chi la indossa può ottenere l'obbedienza di molte fazioni e comunità.
 
-# Segreti Nascosti {#segreti-nascosti}
+# Segreti Nascosti
 
 Arcanastrum è un mondo intriso di misteri e segreti, e molti di essi giacciono nascosti in luoghi chiave o tra le diverse creature che popolano questa terra unica. Svelare questi segreti può rivelare informazioni vitali sull'ambientazione o avviare trame specifiche per i giocatori. Di seguito, troverai alcuni esempi di segreti nascosti in Arcanastrum:
 
@@ -401,7 +401,7 @@ Arcanastrum è un mondo intriso di misteri e segreti, e molti di essi giacciono 
 
 ***Localizzazione*****:** Le porte sono sparse lungo le rive dei laghi, ma solo coloro con la giusta conoscenza possono attivarle.
 
-# Aree Inesplorate {#aree-inesplorate}
+# Aree Inesplorate
 
 Data la natura stessa così vasta  di Arcanastrum, ci sono ancora aree inesplorate che attendono di essere scoperte dagli avventurieri coraggiosi. Queste regioni misteriose o pericolose offrono opportunità per nuove avventure e possono nascondere minacce impreviste o straordinarie scoperte. Ecco alcune delle aree inesplorate più intriganti:
 
@@ -441,7 +441,7 @@ Data la natura stessa così vasta  di Arcanastrum, ci sono ancora aree inesplora
 
 ***Minacce Potenziali*****:** Creature acquatiche, trappole nelle rovine, il rischio di annegamento.
 
-# Generatore di personaggi {#generatore-di-personaggi}
+# Generatore di personaggi
 
 Per creare un PNG o cercare ispirazione per il proprio Eroe è possibile avvalersi della tabelle sottostanti per generare maggiori dettagli.
 
@@ -577,7 +577,7 @@ Per creare un PNG o cercare ispirazione per il proprio Eroe è possibile avvaler
 | **65** | Assennato | Maligno |
 | **66** | Fermo | Sprezzante |
 
-# Semi d’avventura {#semi-d’avventura}
+# Semi d’avventura
 
 | d66 | Avventura |
 | :---: | :---- |

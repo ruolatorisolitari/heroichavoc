@@ -14,7 +14,7 @@ frontespizio: |
   Quest'opera è stata rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita il sito web creativecommons.org/licenses/by-sa/4.0/ o spedisci una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 ---
 
-# Oltre il Mare Nebbioso {#oltre-il-mare-nebbioso}
+# Oltre il Mare Nebbioso
 
 *Chi ha navigato oltre l'Arcipelago delle Ombre d'Argento, lasciandosi alle spalle Lysandria e i suoi tetti di pietra levigata, racconta di un punto preciso in cui il vento cambia. Le correnti si fanno lente, il cielo si abbassa, e una nebbia bianca e fredda comincia a salire dall'acqua come un respiro. I marinai la chiamano il Velo di Manannán, e quelli che tornano indietro sani di mente dicono tutti la stessa cosa: non si esce da quella nebbia dove si è entrati.*
 
@@ -36,7 +36,7 @@ Síantír è pensata come una terra di meraviglia venata di minaccia, dove il pe
 
 Ricorda: *Heroic Havoc* è il ***tuo*** gioco!
 
-# Storia di Síantír {#storia-di-síantír}
+# Storia di Síantír
 
 **Era dei Primi Popoli:**
 
@@ -63,7 +63,7 @@ Ricorda: *Heroic Havoc* è il ***tuo*** gioco!
 * Il Concilio dei Tuath governa Dúnbrigh e le terre che vi fanno riferimento, ma la sua autorità si assottiglia rapidamente man mano che ci si allontana dalla costa, dove le antiche leggi non scritte contano più di qualsiasi editto.
 * Negli ultimi anni il velo tra Síantír e l'Altrove si è fatto insolitamente sottile. Gli anziani di Ard Ciar parlano di una Caccia Selvaggia avvistata più spesso del solito, e i druidi di Cráglinn si interrogano su cosa possa significare per il continente e, forse, per il resto del mondo oltre il Mare Nebbioso.
 
-# Popoli e Creature {#popoli-e-creature}
+# Popoli e Creature
 
 Síantír è abitata da genti umane e da un ricco tessuto di popoli e creature legati all'Altrove, che i Tuath chiamano collettivamente *il Buon Vicinato*, più per prudenza che per affetto.
 
@@ -87,7 +87,7 @@ Síantír è abitata da genti umane e da un ricco tessuto di popoli e creature l
 
 ***Cŵn Annwn***: I Cani dell'Altrove, segugi bianchi dalle orecchie rosso sangue che cacciano nella nebbia al seguito della Caccia Selvaggia. Il loro ululato, quando sembra lontano, in realtà è vicinissimo; e quando sembra vicino, il cacciatore è ancora lontano.
 
-# Geografia di Síantír {#geografia-di-síantír}
+# Geografia di Síantír
 
 ## Le Coste Orientali
 
@@ -121,7 +121,7 @@ Al largo della costa occidentale di Síantír, oltre acque agitate e notoriament
 
 ***Le Secche Cantanti***: Un tratto di mare basso e frastagliato dove il vento, filtrando tra le rocce sommerse, produce un canto che i marinai giurano essere opera dei Fomori superstiti, intenti a richiamare le navi verso gli scogli.
 
-# Dúnbrigh, la Città delle Maree {#dúnbrigh-la-città-delle-maree}
+# Dúnbrigh, la Città delle Maree
 
 Dúnbrigh sorge su una lingua di terra bassa che l'alta marea trasforma quasi in un'isola, collegata alla terraferma da una strada rialzata percorribile solo con la bassa marea. Questa particolarità, lungi dall'essere uno svantaggio, ha reso la città facilmente difendibile e ha dato origine al suo nome, che significa letteralmente "fortezza sulle acque".
 
@@ -180,7 +180,7 @@ Il Concilio dei Tuath si riunisce nella Sala dei Clan e delibera per consenso, n
 | 11 | **Marinai in Cerca di Guida** - Un capitano cerca qualcuno disposto ad attraversare il Mare Nebbioso |
 | 12 | **Udienza al Concilio** - Gli eroi vengono convocati per rispondere di qualcosa, o per essere ricompensati |
 
-# Cráglinn, il Cerchio di Pietra {#cráglinn-il-cerchio-di-pietra}
+# Cráglinn, il Cerchio di Pietra
 
 Cráglinn è poco più di un villaggio, ma la sua importanza per Síantír supera di gran lunga le sue dimensioni. Costruito attorno a un cerchio di undici pietre erette, alte quanto un uomo e coperte di incisioni che nessuno studioso è mai riuscito a leggere per intero, Cráglinn è il principale luogo di incontro sicuro tra i Tuath e il Buon Vicinato.
 
@@ -221,7 +221,7 @@ Rappresentanti degli Aos Sí che si presentano regolarmente al Cerchio di Pietra
 | 11 | **Segni nella Nebbia** - Forme indistinte si muovono ai margini del villaggio al crepuscolo |
 | 12 | **Un Dono degli Aos Sí** - Un oggetto di fattura non umana viene lasciato senza spiegazione |
 
-# Ard Ciar, il Villaggio delle Nebbie {#ard-ciar-il-villaggio-delle-nebbie}
+# Ard Ciar, il Villaggio delle Nebbie
 
 Arroccato sulle colline più settentrionali di Síantír, Ard Ciar vive all'ombra del Grande Sí, uno dei tumuli-soglia più imponenti di tutto il continente. La nebbia, qui, non si dirada quasi mai, e gli abitanti hanno imparato a convivere con una visibilità ridotta e con la costante consapevolezza di vivere accanto a una porta verso l'Altrove.
 
@@ -258,7 +258,7 @@ Un piccolo consiglio informale che governa Ard Ciar secondo tradizioni tramandat
 | 11 | **Un Patto Sospetto** - Un abitante del villaggio sembra prosperare in modo innaturale |
 | 12 | **Il Velo si Assottiglia** - Segni inequivocabili indicano che la soglia è più instabile del solito |
 
-# Il Grande Sí {#il-grande-sí}
+# Il Grande Sí
 
 *Da fuori, il Grande Sí è solo una collina. Erba grassa, qualche pecora che vi pascola distrattamente, un unico ingresso di pietra rivolto a occidente. È quando ci si avvicina abbastanza da leggere i simboli incisi sulla soglia che si capisce: questa non è una collina. È una porta, travestita da collina, e qualcuno ha lavorato a lungo perché restasse chiusa.*
 
@@ -327,7 +327,7 @@ Un'antica sentinella degli Aos Sí, legata al Grande Sí da un patto stipulato p
 ## Nota per l'Uso
 
 Il Grande Sí funziona meglio come destinazione di una singola sessione intensa, non come dungeon da svuotare stanza per stanza. Il vero premio non è il bottino, ma la scelta finale: prendere il calderone significa violare un patto antico quanto Síantír stesso, con conseguenze che possono alimentare intere campagne successive (il velo che si assottiglia ulteriormente, il Buon Vicinato che ritira la propria tolleranza verso i Tuath, la Caccia Selvaggia che si fa più frequente).
-# Tecnologia e Usi {#tecnologia-e-usi}
+# Tecnologia e Usi
 
 Síantír non conosce macchine né civiltà perdute da riscoprire: la sua "tecnologia" è fatta di saperi tramandati oralmente, incisioni rituali e un solo materiale che il Buon Vicinato non può ignorare. Non è progresso nel senso in cui lo intenderebbe Arcanastrum: è un equilibrio negoziato ogni giorno tra i Tuath e ciò che vive oltre il Velo.
 
@@ -366,7 +366,7 @@ Non tutta la "tecnologia" di Síantír richiede un fabbro o un druido. La maggio
 ## Nota per l'Uso
 
 Nessuna di queste pratiche è garantita: funzionano quasi sempre, il che a Síantír vuol dire che funzionano abbastanza da essere prese sul serio, e abbastanza raramente da lasciare sempre un margine di dubbio. È in quel margine che nascono le avventure.
-# Fazioni e Politica {#fazioni-e-politica}
+# Fazioni e Politica
 
 Oltre alle fazioni locali già descritte per ciascun insediamento, due forze attraversano tutto il continente e ne influenzano gli equilibri.
 
@@ -378,7 +378,7 @@ Non una fazione nel senso tradizionale, quanto una presenza costante e mutevole:
 
 Più un fenomeno che una fazione organizzata, la Caccia Selvaggia attraversa Síantír nelle notti in cui il velo si assottiglia, guidata da un cacciatore la cui identità cambia a seconda di chi racconta la leggenda. Chi la incontra sulla propria strada ha di rado scampo per la negoziazione: l'unica vera protezione è non trovarsi sul suo cammino.
 
-# Religione e Mitologia {#religione-e-mitologia}
+# Religione e Mitologia
 
 I Tuath di Síantír venerano un pantheon di divinità antiche quanto la terra stessa, la cui influenza si intreccia strettamente con l'Altrove e il Buon Vicinato.
 
@@ -406,7 +406,7 @@ I Tuath di Síantír venerano un pantheon di divinità antiche quanto la terra s
 
 ***Il Calderone di Cerridwen***: Un mito ammonitore, raccontato ai bambini di Síantír, su un giovane che bevve dal calderone leggendario senza esserne stato invitato, ottenendo saggezza infinita e una vita da fuggiasco, inseguito per sempre dalla dea che quella saggezza custodiva.
 
-# Economia e Commercio {#economia-e-commercio}
+# Economia e Commercio
 
 L'economia di Síantír è piccola e concentrata, ben diversa dalla rete di città interdipendenti di Arcanastrum: quasi tutto ciò che entra o esce dal continente passa da un solo porto, attraverso una sola rotta conosciuta da pochi. Questa scarsità, più che la ricchezza delle risorse, è ciò che definisce il commercio di Síantír.
 
@@ -445,7 +445,7 @@ L'economia di Síantír è piccola e concentrata, ben diversa dalla rete di citt
 ***Scorta di Carovane***: Il trasporto di lana, ferro freddo e pellicce tra Dúnbrigh, Cráglinn e Ard Ciar attraversa brughiere non sempre sicure, offrendo lavoro costante a chi sa maneggiare un'arma.
 
 ***Commercianti di Doni dell'Altrove***: Un mestiere ambiguo, potenzialmente lucroso, che espone chi lo pratica sia alla legge incerta del Concilio sia all'attenzione, ben più concreta, del Buon Vicinato.
-# Artefatti {#artefatti}
+# Artefatti
 
 Síantír non produce artefatti come li intende Arcanastrum: non ci sono forge Thranir né tecnologie perdute da riscoprire. Ciò che qui viene chiamato "manufatto" nasce quasi sempre da un contatto diretto con l'Altrove, un patto, un furto, o un dono mai del tutto disinteressato del Buon Vicinato. Possederne uno significa quasi sempre restare in debito con qualcosa che non dimentica.
 
@@ -483,7 +483,7 @@ Síantír non produce artefatti come li intende Arcanastrum: non ci sono forge T
 
 Nessuno di questi oggetti è pensato per essere "solo" un vantaggio meccanico. Ciascuno porta con sé un debito, un obbligo o una domanda morale che puoi sviluppare come propria linea di gioco: il vero costo di un artefatto di Síantír si paga sempre dopo, mai al momento in cui lo si trova.
 
-# Segreti Nascosti {#segreti-nascosti}
+# Segreti Nascosti
 
 Síantír custodisce alcune verità che nemmeno i suoi abitanti conoscono per intero. Svelarle può cambiare il modo in cui guardi a un luogo o a una fazione già incontrati, o avviare una linea di gioco tutta nuova.
 
@@ -517,7 +517,7 @@ Síantír custodisce alcune verità che nemmeno i suoi abitanti conoscono per in
 
 ***Localizzazione***: Ovunque nella Foresta di Fintan, se e quando Fintan stesso decide di farsi trovare.
 
-# Aree Inesplorate {#aree-inesplorate}
+# Aree Inesplorate
 
 Oltre ai tre insediamenti e al Grande Sí, Síantír nasconde luoghi che nessuna autorità, umana o del Buon Vicinato, controlla davvero. Sono i luoghi in cui le avventure nascono da sole, senza bisogno che qualcuno le porti in un villaggio.
 
@@ -548,7 +548,7 @@ Oltre ai tre insediamenti e al Grande Sí, Síantír nasconde luoghi che nessuna
 ## Nota per l'Uso
 
 Nessuna di queste aree ha bisogno di essere risolta o "ripulita": sono pensate per restare pericolose anche dopo una visita, pronte per essere riutilizzate in avventure successive.
-# Generatore di Personaggi {#generatore-di-personaggi}
+# Generatore di Personaggi
 
 Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, adattati all'ambientazione gaelica di Síantír. Le tabelle sottostanti includono razze, nomi, tratti e comportamenti coerenti con il mondo descritto nei capitoli precedenti.
 
@@ -686,7 +686,7 @@ Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, 
 | **65** | Cupo | Mormora una preghiera prima di attraversare l'acqua |
 | **66** | Equilibrato | Tiene sempre una moneta di ferro tra i denti prima di dormire |
 
-# Avventurarsi {#avventurarsi}
+# Avventurarsi
 
 ## Esplorare le Terre di Síantír
 
@@ -824,7 +824,7 @@ Tira una manciata di d6 su un foglio per segnare i punti di interesse. Il valore
 | **Scoperta** | Un Oggetto Dimenticato | Una Voce su Síantír | Un Nome Utile | Una Mappa Imprecisa | Un Favore da Ricambiare | Un Segreto Locale |
 | **Esplorazione Libera** | Vicolo Secondario | Retrobottega | Cantina Nascosta | Sentiero verso i Campi | Ingresso Sul Retro | Angolo mai Notato Prima |
 
-# Creature Rare e Leggendarie {#creature-rare-e-leggendarie}
+# Creature Rare e Leggendarie
 
 A differenza delle creature che popolano brughiere, foreste e coste di Síantír, le tre presenze che seguono non sono specie, ma individui: unici, nominati, e capaci da soli di reggere un'intera sessione o un'intera campagna. Il **Custode del Cuore**, già descritto nel capitolo *Il Grande Sí*, appartiene a questa stessa categoria. Le due voci seguenti la completano.
 
@@ -860,7 +860,7 @@ Il Cacciatore appare a cavallo, avvolto in un mantello che sembra fatto della st
 ## Nota per l'Uso
 
 Queste tre creature (il Custode del Cuore, Fintan, il Cacciatore) non vanno pensate come nemici da bilanciare in un combattimento equo: sono presenze che superano la scala delle creature ordinarie di Síantír, pensate per essere incontrate poche volte in una campagna, e per lasciare un segno quando accade. Sei incoraggiato ad adattarne stile e conseguenze alle tue esigenze narrative più che a trattarle come semplici blocchi di statistiche da sconfiggere.
-# Incontri {#incontri}
+# Incontri
 
 Le tabelle di Dúnbrigh, Cráglinn e Ard Ciar, nei rispettivi capitoli, coprono gli incontri urbani. Quella che segue copre le terre selvagge di Síantír, segmentata per zona geografica.
 
@@ -883,7 +883,7 @@ Tira 2d6 e consulta la colonna corrispondente alla zona in cui si trova il tuo g
 ## Nota per l'Uso
 
 Le voci di questa tabella danno per scontato che tu conosca i capitoli *Creature Rare e Leggendarie*, *Il Grande Sí* e *Aree Inesplorate*: molte di esse funzionano meglio come indizio o presagio che come scontro immediato, specialmente ai due estremi della tabella.
-# Creature di Síantír {#creature-di-síantír}
+# Creature di Síantír
 
 *Le creature uniche e leggendarie (il Custode del Cuore, Fintan, il Cacciatore) hanno le proprie schede nel capitolo* Creature Rare e Leggendarie*, e non sono ripetute qui.*
 
@@ -995,7 +995,7 @@ Umano iniziato ai segreti dell'Ordine, capace di parlare con il Buon Vicinato e 
 * **ATTACCA** 1
 * **Competenze Specializzate** Magia Naturale (4), Diplomazia con l'Altrove (3)
 
-# Semi d'Avventura {#semi-davventura}
+# Semi d'Avventura
 
 | d66 | Avventura |
 | ----- | :---- |
