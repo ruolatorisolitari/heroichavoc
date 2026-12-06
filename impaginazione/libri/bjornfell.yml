@@ -1,0 +1,22 @@
+# File libro di md-typst-book: uno per titolo. Riferimento delle chiavi:
+# https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md
+title: Bjornfell
+subtitle: Un'ambientazione per Heroic Havoc
+author: Roberto Bisceglie
+year: 2025
+lang: it
+source: ../../testi/ambientazioni/bjornfell.md
+themes: [../temi]
+theme: havoc
+trim: [6in, 9in]
+bleed: 0.125in
+credits: |
+  Testi e revisione: Roberto Bisceglie.
+  Mappa regionale: BICrumw.
+  Mappe cittadine generate con Procgen Arcana di watabou.
+  Illustrazioni: da indicare.
+license: |
+  Quest'opera è rilasciata con licenza Creative Commons Attribuzione -
+  Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).
+  Per leggere una copia della licenza visita
+  creativecommons.org/licenses/by-sa/4.0/.

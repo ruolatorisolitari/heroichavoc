@@ -1,0 +1,12 @@
+description: Tema provvisorio di Heroic Havoc, costruito su plain (nessun font da installare)
+extends: plain
+# Provvisorio: la veste grafica della linea va ancora misurata sui PDF
+# pubblicati (Arcanastrum, Paludi Maledette, Foresta Incantata, Oasi di
+# Nalshaghrik). I font del tema andranno in fonts/ (solo file statici,
+# licenza OFL o compatibile); i font con licenza commerciale stanno fuori
+# dal repo e si passano con $MDTB_FONTS o --font-path.
+options:
+  contents_title: Sommario
+  contents_depth: 1
+  chapter_start: next
+  accent: "#7a1f1f"

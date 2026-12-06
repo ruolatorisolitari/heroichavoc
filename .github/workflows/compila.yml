@@ -1,0 +1,40 @@
+# Controllo: compila ogni titolo (edizione digitale e di stampa) quando
+# cambiano i testi o l'impaginazione. I PDF restano come artefatto del
+# run per 14 giorni (scheda Actions > run > Artifacts).
+name: Compila i libri
+
+on:
+  push:
+    branches: [main]
+    paths: ["testi/**", "impaginazione/**", ".github/workflows/compila.yml"]
+  pull_request:
+    paths: ["testi/**", "impaginazione/**", ".github/workflows/compila.yml"]
+  workflow_dispatch:
+
+jobs:
+  compila:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa pandoc e md-typst-book
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q pandoc poppler-utils
+          pip install "git+https://github.com/zeruhur/md-typst-book"
+      - name: Compila
+        run: |
+          mkdir -p out
+          for b in impaginazione/libri/*.yml; do
+            id=$(basename "$b" .yml)
+            md-typst-book build "$b" -o "out/${id}_digitale.pdf"
+            md-typst-book build --print "$b" -o "out/${id}_stampa.pdf" 2> "out/${id}_kdp.log" || { cat "out/${id}_kdp.log"; exit 1; }
+            cat "out/${id}_kdp.log"
+            echo "$id: $(pdfinfo "out/${id}_stampa.pdf" | awk '/^Pages/{print $2}') pagine"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: libri
+          path: out/*.pdf
+          retention-days: 14
