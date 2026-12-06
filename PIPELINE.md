@@ -184,19 +184,10 @@ sull'immagine nel sorgente:
 | `.tavola` | quadrato a tutta colonna su una pagina sua, col numero di pagina | 1536 x 1536 o più |
 | `.mappa` | pagina intera al vivo, senza numero | 1875 x 2775 (6,25 x 9,25 in a 300 dpi) |
 
-Prima che l'arte esista, ogni titolo tiene in `impaginazione/arte/<id>/`
-un elenco `illustrazioni.yml` (file, formato, posizione, soggetto, prompt)
-e i segnaposto generati da quell'elenco:
-
-```sh
-python3 strumenti/segnaposto.py impaginazione/arte/siantir/illustrazioni.yml
-```
-
-Lo script crea solo i file che mancano. Per mettere un'illustrazione vera
-basta salvarla con lo stesso nome (PNG) al posto del segnaposto e
-ricompilare. Le mappe al vivo toccano il margine interno: nell'edizione di
-stampa il controllo dei margini KDP le segnala, ed è atteso (l'arte al vivo
-può arrivare alla piega, il testo no).
+Le mappe al vivo toccano il margine interno: nell'edizione di stampa il
+controllo dei margini KDP le segnala, ed è atteso (l'arte al vivo può
+arrivare alla piega, il testo no). Le illustrazioni si aggiungono quando
+il testo è impaginato e definitivo, nei vuoti che restano.
 
 Un supplemento nuovo: `theme: havoc` con `subtitle` e `title_line: true`
 (ambientazione), oppure `theme: havoc-gazetteer` con
@@ -215,14 +206,12 @@ copertine (`cover`).
   dell'edizione digitale, senza illustrazioni, e tra parentesi quelle del
   PDF pubblicato con le illustrazioni: Heroic Havoc 83 (88), Sovereign
   Havoc 99, Marches Havoc 36, Arcanastrum 46 (77), Bjornfell 83 (89),
-  Síantír 90 (con i segnaposto), Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
+  Síantír 75, Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
   Nalshaghrik 40 (41). Il testo di Bjornfell cade sulle stesse linee di
   base dell'originale.
 - La Foresta Incantata viene dall'edizione 1.0 (cartella `markdown/` del
   Drive, dicembre 2024), più recente della bozza di marzo 2024.
-- Síantír ha il primo provino con la veste di Bjornfell: 90 pagine, con 21
-  segnaposto (3 mappe, 5 scene, 8 tondi, 5 tavole; elenco in
-  `impaginazione/arte/siantir/illustrazioni.yml`) da riempire con l'arte.
+- Síantír ha il primo provino con la veste di Bjornfell, senza illustrazioni.
 - Le illustrazioni, le mappe e le copertine sono ancora nel Drive
   (`Arcanastrum/`), non nel repo.
 
