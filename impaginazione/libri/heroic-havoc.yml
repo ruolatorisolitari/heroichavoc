@@ -1,7 +1,7 @@
 # File libro di md-typst-book: uno per titolo. Riferimento delle chiavi:
 # https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md
 title: Heroic Havoc
-subtitle: Gioco d'avventura fantasy
+subtitle: "GDR Solitario fantasy"
 author: Roberto Bisceglie
 year: 2024
 lang: it
@@ -12,9 +12,15 @@ trim: [6in, 9in]
 bleed: 0.125in
 credits: |
   Testi: Roberto Bisceglie.
-  Illustrazioni: da indicare.
 license: |
   Quest'opera è rilasciata con licenza Creative Commons Attribuzione -
   Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).
   Per leggere una copia della licenza visita
   creativecommons.org/licenses/by-sa/4.0/.
+options:
+  version: "1.6"
+  date: "2024-10-03"
+  title_fit: 283pt
+  credits: none
+  chapter_break: false
+  table_small_from: 5

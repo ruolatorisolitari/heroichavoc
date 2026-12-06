@@ -1,12 +1,42 @@
-description: Tema provvisorio di Heroic Havoc, costruito su plain (nessun font da installare)
+description: Veste grafica di Heroic Havoc per manuali e ambientazioni (misurata su Bjornfell 1.0 e Heroic Havoc 1.6, 6 x 9 in)
 extends: plain
-# Provvisorio: la veste grafica della linea va ancora misurata sui PDF
-# pubblicati (Arcanastrum, Paludi Maledette, Foresta Incantata, Oasi di
-# Nalshaghrik). I font del tema andranno in fonts/ (solo file statici,
-# licenza OFL o compatibile); i font con licenza commerciale stanno fuori
-# dal repo e si passano con $MDTB_FONTS o --font-path.
+# Valori di base; il file libro può cambiarli sotto `options`.
+# Misure in pt dal taglio della pagina, prese sui PDF pubblicati.
 options:
+  font: Alegreya
+  body_weight: 500            # Alegreya Medium
+  font_size: 10pt
+  leading: 2.04pt             # passo di riga 15.65 pt (bordi ascender/descender)
+  paragraph_spacing: 14.09pt  # 27.7 pt tra le linee di base di due paragrafi
+  justify: false
+  hyphenate: false
+  margins:
+    inside: 46.3pt
+    outside: 46.3pt
+    top: 46.3pt
+    bottom: 103pt
+  folio_baseline: 573.2pt     # numero di pagina, Alegreya Bold 16, centrato
+  chapter_break: true         # un titolo # apre una pagina nuova
+  chapter_size: 16pt          # Alegreya Black
+  chapter_above: 20pt
+  chapter_below: 15.4pt
+  h2_size: 14pt
+  h2_weight: 900              # Black (Bjornfell); i gazetteer usano 800
+  h3_size: 12pt               # Alegreya Bold
+  table_narrow_max: 4         # fino a 4 colonne: testo a 10 pt, righe ariose
+  table_inset_y: 5.2pt
+  table_size: 9pt             # da 5 colonne: 9 pt, righe strette
+  table_inset_y_wide: 2.3pt
+  table_inset_x: 4.5pt
+  table_small_from: 99        # da quante colonne scendere a 8 pt (Heroic Havoc 1.6: 5)
+  table_small_size: 8pt
+  table_shade: "#efefef"
+  title_style: core           # frontespizio: core o gazetteer
+  title_line: false           # riga "Heroic Havoc" in Jolly Lodger 40 sotto il sottotitolo
+  title_font: Jolly Lodger
+  title_size: 72pt            # titolo dei manuali (Jolly Lodger)
+  subtitle_font: Almendra SC
+  credits: contents           # crediti e licenza sotto il sommario; none per non stamparli
   contents_title: Sommario
   contents_depth: 1
-  chapter_start: next
-  accent: "#7a1f1f"
+  license_badge: true

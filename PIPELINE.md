@@ -32,7 +32,8 @@ mondo/                    bibbia del mondo, non si impagina: Threnavir, proposte
 modelli/                  modelli di capitolo: ambientazione, gazetteer, fazione, isola, città
 impaginazione/
   libri/<id>.yml          file libro di md-typst-book, uno per titolo
-  temi/havoc/             tema della linea (theme.typ, theme.yml, fonts/)
+  temi/havoc/             tema dei manuali e delle ambientazioni (theme.typ, theme.yml, filter.lua, fonts/)
+  temi/havoc-gazetteer/   tema dei gazetteer (estende havoc)
   copertine/<id>.pdf      copertina dell'edizione digitale (una pagina, 6 x 9 in)
   arte/<id>/              illustrazioni e mappe usate come tavole
 strumenti/                script di servizio (normalizza_gdocs.py)
@@ -121,28 +122,71 @@ Scheda Actions del repo (anche dall'app mobile di GitHub):
   due edizioni e le allega alla release `<id>-<versione>` (pre-release
   finché non spunti "finale").
 
-## 6. Tema della linea
+## 6. Veste grafica
 
-`impaginazione/temi/havoc/` estende il tema `plain` di md-typst-book:
-sommario in italiano, titoli dei capitoli in maiuscolo con un filetto
-rosso scuro, titoli di livello 2 nello stesso colore. È **provvisorio**:
-usa i font incorporati in Typst (Libertinus) e non riproduce ancora la
-veste dei titoli pubblicati.
+Due temi in `impaginazione/temi/`, misurati sui PDF pubblicati (6 x 9 in):
 
-Per definirlo: misurare un PDF pubblicato (pagina, margini, font e corpi,
-titoli, piè di pagina, tabelle), mettere i font liberi in
-`temi/havoc/fonts/` (file statici, licenza OFL o simile) e riscrivere
-`theme.typ` partendo da `docs/themes.md` di md-typst-book. I font con
-licenza commerciale restano fuori dal repo e si passano con `$MDTB_FONTS`.
+| Tema | Per | Modello |
+| --- | --- | --- |
+| `havoc` | regolamento, supplementi, ambientazioni | Bjornfell 1.0, Heroic Havoc 1.6, Arcanastrum 1.0 |
+| `havoc-gazetteer` | gazetteer | Le Paludi Maledette 1.0 (stessa veste di Foresta Incantata e Oasi di Nalshaghrik) |
+
+Misure comuni (pt dal taglio della pagina):
+
+| Elemento | Valore |
+| --- | --- |
+| Pagina | 6 x 9 in; margini laterali 46.3, inferiore 103; superiore 46.3 (manuali) o 93.7 (gazetteer) |
+| Testo | Alegreya Medium 10, a bandiera, senza sillabazione; passo di riga 15.65, 27.7 tra due paragrafi |
+| Capitolo (`#`) | Alegreya Black 16, pagina nuova; 31 tra la sua linea di base e quella del testo |
+| Livello 2 (`##`) | 14 pt, Black nei manuali, ExtraBold nei gazetteer |
+| Livello 3 (`###`) | Alegreya Bold 12 |
+| Elenchi | pallino pieno a 18 dal margine, testo a 36 |
+| Numero di pagina | Alegreya Bold 16 centrato, linea di base a 573.2 |
+| Tabelle | larghe quanto la colonna, senza filetti; intestazione in grassetto, righe alterne #efefef; fino a 4 colonne 10 pt con righe ariose, oltre 9 pt con righe strette; fino a 16 righe non si spezzano |
+| Bestiario | il capitolo `# Creature` su due colonne, fino al titolo `#` o `##` successivo |
+| Frontespizio manuali | titolo Jolly Lodger 72, sottotitolo Almendra SC 22 (`subtitle`), "Heroic Havoc" Jolly Lodger 40 (`title_line: true`), versione, data, badge CC BY-SA |
+| Frontespizio gazetteer | titolo Alegreya Black 26, `subtitle` ("Un gazetteer per") in Alegreya SemiBold 14 seguito da "Heroic Havoc" in Jolly Lodger 20, "versione - data", badge |
+| Sommario | titolo come un capitolo, voci Alegreya Bold 10 ogni 16.6 con i puntini; sotto, crediti e licenza (`credits: contents`) |
+
+Font, tutti OFL, in `temi/havoc/fonts/`: Alegreya (istanze statiche
+ricavate dal font variabile di Google Fonts), Jolly Lodger, Almendra SC.
+
+Opzioni da usare nel file libro (`options:`): `version`, `date` (sul
+frontespizio), `title_line`, `title_fit` (titolo e sottotitolo larghi uguali,
+come Heroic Havoc 1.6), `chapter_break: false` quando i salti pagina sono
+nel sorgente (testi venuti da Google Docs), `credits: none`,
+`table_small_from` (da quante colonne le tabelle scendono a 8 pt). Le altre
+misure sono in `theme.yml` con un commento ciascuna.
+
+Convenzioni del Markdown che il tema riconosce (`temi/havoc/filter.lua`):
+
+- `# Creature`: bestiario su due colonne. Per altri capitoli,
+  `due_colonne: [Titolo, ...]` nel blocco YAML del sorgente.
+- `::: {.due-colonne}` ... `:::`: un pezzo qualsiasi su due colonne.
+- Dentro le due colonne `{{< pagebreak >}}` è un salto di colonna.
+- L'allineamento delle colonne delle tabelle viene dal sorgente (`:---:`
+  centrato, il resto a sinistra).
+
+Un supplemento nuovo: `theme: havoc` con `subtitle` e `title_line: true`
+(ambientazione), oppure `theme: havoc-gazetteer` con
+`subtitle: "Un gazetteer per"`.
+
+Non ancora riprodotti: illustrazioni e mappe (sono nel Drive), la pagina
+con la mappa dopo il frontespizio dei gazetteer (si fa con `plates`), le
+copertine (`cover`).
 
 ## 7. Stato (2026-12-06)
 
 - Importati i sorgenti dei nove titoli, ripuliti dalle esportazioni di
-  Google Docs. Tutti si compilano, edizione digitale e di stampa, senza
-  avvisi sui margini KDP (pagine dell'edizione digitale: Heroic Havoc 73,
-  Sovereign Havoc 81, Marches Havoc 33, Arcanastrum 37, Bjornfell 60,
-  Síantír 60, Paludi Maledette 38, Foresta Incantata 25, Oasi di
-  Nalshaghrik 26).
+  Google Docs (i titoli vuoti, che erano salti pagina, restano salti pagina).
+- Veste grafica riprodotta (sezione 6). Tutti i titoli si compilano,
+  edizione digitale e di stampa, senza avvisi sui margini KDP. Pagine
+  dell'edizione digitale, senza illustrazioni, e tra parentesi quelle del
+  PDF pubblicato con le illustrazioni: Heroic Havoc 83 (88), Sovereign
+  Havoc 99, Marches Havoc 36, Arcanastrum 46 (77), Bjornfell 83 (89),
+  Síantír 71, Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
+  Nalshaghrik 40 (41). Il testo di Bjornfell cade sulle stesse linee di
+  base dell'originale.
 - La Foresta Incantata viene dall'edizione 1.0 (cartella `markdown/` del
   Drive, dicembre 2024), più recente della bozza di marzo 2024.
 - Le illustrazioni, le mappe e le copertine sono ancora nel Drive
@@ -151,11 +195,12 @@ licenza commerciale restano fuori dal repo e si passano con `$MDTB_FONTS`.
 ## 8. Prossimi passi
 
 1. Confermare lo stato dei titoli segnati `da verificare` in `catalogo.yml`.
-2. Definire il tema della linea sui PDF pubblicati (sezione 6).
+2. Portare le illustrazioni e confrontare di nuovo i titoli con i PDF
+   pubblicati pagina per pagina.
 3. Portare nel repo mappe e illustrazioni scelte (`impaginazione/arte/<id>/`)
    e le copertine digitali (`impaginazione/copertine/<id>.pdf`), poi
    collegarle nei file libro (`cover`, `plates`).
-4. Completare i crediti delle illustrazioni nei file libro (oggi "da
-   indicare").
+4. Aggiungere ai crediti dei file libro le illustrazioni, quando entrano
+   nel libro.
 5. Rivedere a mano i titoli più lunghi: tabelle larghe (Heroic Havoc,
    Bjornfell), blocchi da tenere insieme (`::: {.keep}`).

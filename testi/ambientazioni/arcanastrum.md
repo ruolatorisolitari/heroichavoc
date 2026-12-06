@@ -49,6 +49,8 @@ Ovviamente tutto questo è un pretesto. Quello che è davvero importante è stim
 
 Ricorda: *Heroic Havoc* è il ***tuo*** gioco\!
 
+{{< pagebreak >}}
+
 # Storia di Arcanastrum
 
 Migliaia di anni fa, Arcanastrum fu sconvolta da un cataclisma così potente che le memorie dell'umanità furono oscurate da un velo di oblio. Questo evento, chiamato "La Grande Frattura", gettò il mondo nell'oscurità e fece sprofondare avanzate civiltà nell'oblio. Di seguito, una cronologia che documenta le principali fasi della storia di Arcanastrum:
@@ -73,6 +75,8 @@ Migliaia di anni fa, Arcanastrum fu sconvolta da un cataclisma così potente che
 * *Incursioni Aliene (Anni 1001 DF in poi)*: Le fessure interdimensionali cominciano a sprigionare creature aliene. Questi incontri portano a conflitti e alleanze insospettate tra le diverse culture di Arcanastrum.  
 * *Risveglio delle Antiche Minacce (Anni 1100 DF in poi)*: Antiche profezie parlano di un male primordiale che si risveglia, minacciando di gettare il mondo nell'oscurità ancora una volta. Avventurieri e studiosi si mettono alla ricerca di antichi segreti per fermare questa minaccia.
 
+{{< pagebreak >}}
+
 # Popoli e Civiltà
 
 In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, ambientali e magiche del mondo. Oltre agli umani, che costituiscono la popolazione più diffusa, ci sono alcuni popoli peculiari che vi prosperano.
@@ -90,6 +94,8 @@ In Arcanastrum, i popoli si mescolano con le molteplici influenze culturali, amb
 ***Goblin**:* Queste creature piccole e scaltre vivono nelle profondità di Arcanastrum. Amanti della natura e dell'ingegneria, i Goblin proteggono i segreti del sottosuolo e sono noti per le loro trappole  intricate e le macchine ingegnose. Spesso commerciano con le città delle pianure.
 
 ***Orchi**:* Creature robuste che abitano le paludi maledette, gli Orchi difendono ferocemente il loro territorio. Sono noti per la loro forza e resilienza, nonché per la loro abilità nella magia oscura. Gli Orchi sono spesso alleati dei Goblin contro le minacce esterne.
+
+{{< pagebreak >}}
 
 # Geografia di Arcanastrum
 
@@ -145,6 +151,8 @@ Situato al largo della costa occidentale di Arcanastrum, l'**Arcipelago delle Om
 
 ***Mare delle Ombre**:* Il tratto d'acqua che circonda l'Arcipelago delle Ombre d'Argento è conosciuto come il **Mare delle Ombre**, una denominazione che fa eco al senso di mistero e meraviglia che avvolge questa regione. I venti costanti e le correnti imprevedibili rendono la navigazione in queste acque un'impresa avventurosa e perigliosa per i marinai coraggiosi.
 
+{{< pagebreak >}}
+
 # Tecnologia e Usi
 
 Nel mondo di Arcanastrum, la tecnologia e gli usi si intrecciano in un tessuto straordinario e complesso. Sebbene gran parte di Arcanastrum abbia un livello tecnologico medievale, le rovine delle civiltà perdute offrono una quantità di tecnologie avanzate e segreti scientifici che sfidano la comprensione. Ecco come questa fusione tra antico e moderno influenza la vita quotidiana:
@@ -168,6 +176,8 @@ Alcune città di Arcanastrum hanno adottato e adattato le tecnologie delle civil
 ## Diffusione Tecnologica e Magica
 
 Mentre le città delle civiltà perdute possono godere di una tecnologia avanzata, molte persone nelle aree rurali di Arcanastrum conducono una vita più tradizionale. Tuttavia, la conoscenza tecnologica e magica continua a diffondersi, spingendo gli abitanti a trovare nuovi modi di applicare queste scoperte nel loro quotidiano. Ad esempio, agricoltori possono usare macchine antiche per seminare campi più velocemente, mentre guaritori combinano magia e medicina per curare malattie.
+
+{{< pagebreak >}}
 
 # Creature di Arcanastrum
 
@@ -203,6 +213,8 @@ Queste creature, alcune familiari e altre uniche di Arcanastrum, aggiungono prof
 
 ***Troll:*** Creature gigantesche e resistenti che abitano le profonde valli delle montagne. Sono noti per la loro forza bruta e spesso vivono in solitudine o in piccole tribù. Alcuni troll sono creature malvagie, mentre altri possono essere alleati inaspettati.
 
+{{< pagebreak >}}
+
 # Fazioni e Politica
 
 Nel mondo complesso di Arcanastrum, le fazioni e le organizzazioni giocano un ruolo cruciale nel plasmare il destino del mondo. Queste fazioni, ognuna con obiettivi e motivazioni uniche, influenzano direttamente gli eventi e le dinamiche politiche. Gli eroi, scegliendo da quale parte schierarsi o decidendo se seguire un cammino indipendente, possono trovarsi immersi in intrighi politici, conflitti o alleanze improbabili. Di seguito, alcune delle principali fazioni e organizzazioni di Arcanastrum:
@@ -227,6 +239,8 @@ Questo misterioso culto crede che le rovine delle civiltà perdute siano la chia
 
 I draghi che popolano le montagne di Arcanastrum hanno formato una società segreta chiamata il Dominio dei Draghi. Questi antichi custodi del sapere e delle profezie vivono nascosti tra le vette delle montagne. Hanno un profondo interesse per il destino del mondo e sono disposti a stringere alleanze con gli abitanti di Arcanastrum per proteggerlo da minacce imminenti.
 
+{{< pagebreak >}}
+
 # Religione e Mitologia
 
 Nel mondo complesso di Arcanastrum, la religione e la mitologia svolgono un ruolo cruciale nella vita delle persone. Le divinità, gli esseri mitici e le credenze religiose influenzano direttamente le azioni e le decisioni dei personaggi, offrendo loro opportunità di guadagnare benedizioni divine o di affrontare dilemmi morali. Ecco alcune delle divinità principali e dei miti antichi che plasmano l'ambientazione:
@@ -250,6 +264,8 @@ Nel mondo complesso di Arcanastrum, la religione e la mitologia svolgono un ruol
 ***L'Antica Profezia del Ritorno**:* Questo mito parla di un'antica profezia che predice il ritorno di una minaccia primordiale che potrebbe annientare Arcanastrum. Gli eroi, guidati dalle divinità stesse, dovranno rivelare gli antichi segreti per scongiurare la catastrofe.
 
 ***La Caccia Divina**:* Un racconto di caccia celestiale in cui le divinità cacciano creature leggendarie e, in alcuni casi, concedono ai mortali il dono della conoscenza o del potere per aiutarli nella lotta contro le forze oscure.
+
+{{< pagebreak >}}
 
 # Economia e Commercio
 
@@ -290,6 +306,8 @@ L'economia di Arcanastrum è un intricato intreccio di risorse preziose, antiche
 ***Cacciatori di Reliquie**:* I cercatori di avventura possono cercare manufatti tecnologici e magici tra le rovine delle civiltà perdute, vendendoli a collezionisti o studiosi.
 
 ***Guardiani delle Rotte Commerciali**:* L'eroe può essere assunto per proteggere le rotte commerciali, guadagnando ricompense e guadagnando reputazione tra i commercianti.
+
+{{< pagebreak >}}
 
 # Artefatti
 
@@ -355,6 +373,8 @@ Arcanastrum è un mondo ricco di creatività e artefatti unici. La fusione di te
 
 ***Descrizione*****:** Questa corona è adornata con gemme antiche che conferiscono al portatore una grande autorità e saggezza. Chi la indossa può ottenere l'obbedienza di molte fazioni e comunità.
 
+{{< pagebreak >}}
+
 # Segreti Nascosti
 
 Arcanastrum è un mondo intriso di misteri e segreti, e molti di essi giacciono nascosti in luoghi chiave o tra le diverse creature che popolano questa terra unica. Svelare questi segreti può rivelare informazioni vitali sull'ambientazione o avviare trame specifiche per i giocatori. Di seguito, troverai alcuni esempi di segreti nascosti in Arcanastrum:
@@ -400,6 +420,8 @@ Arcanastrum è un mondo intriso di misteri e segreti, e molti di essi giacciono 
 ***Segreto*****:** Le Rive Animate lungo i Laghi Interdimensionali nascondono una serie di porte interdimensionali instabili. Svelare come utilizzarle può consentire ai personaggi di viaggiare tra mondi diversi.
 
 ***Localizzazione*****:** Le porte sono sparse lungo le rive dei laghi, ma solo coloro con la giusta conoscenza possono attivarle.
+
+{{< pagebreak >}}
 
 # Aree Inesplorate
 
@@ -617,6 +639,8 @@ Per creare un PNG o cercare ispirazione per il proprio Eroe è possibile avvaler
 | **64** | **Il Mondo dei Sogni Infranti:** Un'entità oscura sta consumando i sogni degli abitanti di Arcanastrum. L'eroe deve viaggiare nel Mondo dei Sogni per affrontarla. |
 | **65** | **L'Incantesimo d'Amore:** Un incantesimo d'amore lanciato su un membro della società segreta ha scatenato il caos. L'eroe deve trovare un modo per spezzare l'incantesimo prima che la società si sgretoli. |
 | **66** | **La Mappa degli Elementi:** Una mappa magica mostra l'ubicazione dei punti di potere elementale nascosti in tutta Arcanastrum. L'eroe deve trovare questi punti e scoprire il loro significato. |
+
+{{< pagebreak >}}
 
 Cerchi altri appassionati con cui confrontarti? 
 

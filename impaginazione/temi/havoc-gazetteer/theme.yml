@@ -1,0 +1,11 @@
+description: Veste grafica dei gazetteer di Heroic Havoc (misurata su Le Paludi Maledette 1.0, 6 x 9 in)
+extends: havoc
+# Cambia solo quello che distingue i gazetteer dai manuali.
+options:
+  margins:
+    inside: 46.3pt
+    outside: 46.3pt
+    top: 93.7pt               # il testo parte più in basso che nei manuali
+    bottom: 103pt
+  h2_weight: 800              # Alegreya ExtraBold
+  title_style: gazetteer      # titolo Alegreya Black 26, "Un gazetteer per Heroic Havoc"
