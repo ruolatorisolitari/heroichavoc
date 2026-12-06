@@ -63,6 +63,8 @@ Rakhkhirafub si sviluppa su un leggero pendio che discende verso il lago mistico
 
 * **Il Mercato del Vento:** Un quartiere vibrante nella zona sud-est, dove mercanti da terre lontane vendono oggetti esotici e opere d’arte. Qui si trovano anche artisti di strada che esibiscono il loro talento nella **Via dei Colori**.
 
+{{< pagebreak >}}
+
 ## Fazioni di Rakhkhirafub
 
 ### Il Consiglio delle Onde (Fazione Legale)
@@ -76,6 +78,8 @@ I Mercanti del Vento sono una gilda di commercianti che opera con discrezione si
 ### Le Lame del Crepuscolo (Fazione Malavitosa)
 
 Le Lame del Crepuscolo sono un'organizzazione segreta di assassini e ladri che operano nell'ombra, specializzati in omicidi su commissione e nel contrabbando di oggetti proibiti. Le loro operazioni avvengono soprattutto nella zona ovest, attorno alla Taverna dell'Ombra Dorata, e hanno infiltrati anche nei ranghi del Consiglio delle Onde. Sono temuti per la loro efficienza e spietatezza, e la loro esistenza è solo sussurrata nelle strade.
+
+{{< pagebreak >}}
 
 ## Incontri Cittadini
 
@@ -124,6 +128,8 @@ Le Lame del Crepuscolo sono un'organizzazione segreta di assassini e ladri che o
 | 10 | **Spettacolo di Illusioni \-** Un illusionista crea visioni e spettacoli per strada. Le illusioni sono tanto reali che qualcuno teme siano vere. |
 | 11 | **Bancarella di Pozioni Rare \-** Un venditore ambulante espone pozioni dalle proprietà esotiche. Alcune di dubbia provenienza. |
 | 12 | **Arrivo di un Mercante Nomade \-** Un mercante interdimensionale arriva in città, portando con sé artefatti di terre lontane, impossibili da trovare altrove. |
+
+{{< pagebreak >}}
 
 # Nakkhirafub
 
@@ -258,6 +264,8 @@ Una vasta sala dominata da un grande cerchio rituale al centro del pavimento. Al
 * Successo: Il cerchio offre visioni criptiche sul livello successivo o sui segreti del Velo.  
 * Fallimento: Il vento si intensifica e fa comparire 1d4 **Ombre Inquiete**, creature d'ombra che attaccano gli intrusi.
 
+{{< pagebreak >}}
+
 ### Stanza Piccola (in basso a destra)
 
 Questa stanza quadrata, più piccola, sembra essere stata usata come deposito o sala di preghiera. Al centro si trova un piedistallo con sopra una ciotola in pietra vuota. Le pareti sono coperte da vecchie pergamene e disegni che raffigurano creature mitiche.
@@ -274,6 +282,8 @@ Una stanza circolare con una fossa centrale in cui si trova un tappeto di sabbia
 
 **Ricompensa:** Una spada intagliata con rune ancestrali giace tra i resti, ancora imbevuta di potere magico (offre bonus temporaneo contro le creature del Velo).
 
+{{< pagebreak >}}
+
 ### Stanza con Coperchio Rotondo (in basso a destra)
 
 Questa stanza circolare ha al centro un pozzo sigillato da un coperchio in pietra, decorato con immagini di djinn e creature del deserto. L'aria è pesante, come se qualcosa di antico e potente fosse stato intrappolato qui sotto.
@@ -289,6 +299,8 @@ Questa sala presenta un pavimento piastrellato con motivi geometrici che rappres
 **Incontro:** Gli avventurieri potrebbero incappare in **Vecchi Esploratori**, individui che sono sopravvissuti agli orrori del Velo e ora si nascondono qui, impazziti e sospettosi. Potrebbero chiedere aiuto o attaccare se provocati.
 
 **Trappola:** Alcuni dei resti sul pavimento sono collegati a rune magiche che si attivano al minimo tocco, lanciando dardi di sabbia e vento contro gli avventurieri (prova di Percezione per notarle, prova di Destrezza per evitarle).
+
+{{< pagebreak >}}
 
 ### Corridoio Laterale (che collega la grande stanza centrale con la stanza circolare in alto a sinistra)
 
@@ -308,6 +320,8 @@ Questa sala imponente è chiaramente un antico luogo di culto. Al centro, otto p
 
 <!-- illustrazione: image10 -->
 
+{{< pagebreak >}}
+
 ### Scala di Accesso (in basso al centro)
 
 La scala di pietra che conduce al terzo livello è più antica e usurata rispetto alle precedenti. Le pareti sembrano grondare una leggera umidità, e il suono dell'eco dei passi sembra distorto, come se lo spazio intorno fosse alterato da una magia dimenticata.
@@ -322,6 +336,8 @@ Una grande sala circolare con un pavimento lastricato di pietre nere e grigie ch
 
 **Ricompensa:** Dentro la cassa si trova una delle chiavi mistiche necessarie per aprire la camera finale del Velo. La chiave è un antico artefatto di pietra luminescente.
 
+{{< pagebreak >}}
+
 ### Stanza Circolare Piccola (a destra, collegata alla stanza grande)
 
 Questa piccola stanza è interamente ricoperta da specchi spezzati che riflettono l'immagine degli avventurieri in maniera distorta. La stanza emana una strana sensazione di disorientamento.
@@ -335,6 +351,8 @@ Una sala massiccia con cinque colonne che sorreggono il soffitto alto, ognuna de
 **Incontro:** Due **Custodi delle Rune**, spiriti antichi legati alle colonne, proteggono l'accesso alla stanza. Potrebbero attaccare, a meno che non venga pronunciata una parola d’ordine arcana trovata nel livello precedente.
 
 **Ricompensa:** Sulle colonne si trovano incise formule magiche dimenticate che permettono di potenziare temporaneamente le abilità magiche o di combattimento di chi le decifra correttamente (prova di Arcano o Intelligenza).
+
+{{< pagebreak >}}
 
 ### Corridoio Lungo (al centro della mappa)
 
@@ -354,6 +372,8 @@ Un'enorme sala con un soffitto ricurvo, il cui centro è dominato da una pietra 
 
 **Evento:** Se toccata, la pietra si illumina e una visione si manifesta, mostrando un frammento della storia perduta del Velo. Questa visione può rivelare indizi critici per aprire la stanza finale o può ingannare gli avventurieri, confondendo i loro sensi.
 
+{{< pagebreak >}}
+
 ### Corridoio (in alto al centro, collega due stanze principali)
 
 Questo lungo corridoio è particolarmente buio, illuminato solo da deboli rune che brillano lungo le pareti. L'aria qui è più fredda, come se il tempo stesso fosse rallentato.
@@ -366,6 +386,8 @@ Questa stanza rettangolare sembra essere una sala di controllo o un’antica cam
 
 **Enigma:** Gli avventurieri devono decifrare il funzionamento degli strumenti per controllare le energie magiche del Velo. Possono utilizzarli per alterare alcuni dei pericoli del dungeon, ma un errore potrebbe sovraccaricare gli strumenti, rilasciando un’ondata di energia che colpisce l’intera sala (prova di Arcano o Intelligenza).
 
+{{< pagebreak >}}
+
 ### Stanza Finale (in alto a sinistra, con un pozzo centrale)
 
 Questa stanza è l’epicentro del Velo, dominata da un pozzo circolare sigillato con un coperchio decorato. Intorno al pozzo si trovano quattro piedistalli che emanano un’aura luminosa. Sopra il pozzo, un soffitto a cupola raffigura una complessa mappa stellare che si muove lentamente, come se seguisse il vero movimento delle stelle.
@@ -376,6 +398,8 @@ Questa stanza è l’epicentro del Velo, dominata da un pozzo circolare sigillat
 * Se sbagliano, liberano un **Antico Elementale** o un’altra entità cosmica, che minaccia non solo gli avventurieri, ma l'intera regione.
 
 **Ricompensa:** Se il sigillo viene aperto correttamente, gli avventurieri ottengono la leggendaria *Essenza del Velo*, una reliquia che conferisce un potere immenso o la capacità di plasmare il tessuto della realtà stessa.
+
+{{< pagebreak >}}
 
 # Incontri nelle Lande
 
@@ -392,6 +416,8 @@ Questa stanza è l’epicentro del Velo, dominata da un pozzo circolare sigillat
 | 10 | **Alchimisti della Palude \-** Inventori di Pozioni Misteriose |
 | 11 | **Guardiani di Righkak \-** Creature Protettrici del Villaggio |
 | 12 | **Rocce Parlanti \-** Antichi Guardiani Animati |
+
+{{< pagebreak >}}
 
 # Creature
 
@@ -413,6 +439,8 @@ Spiriti legati agli elementi della natura, potenti guardiani che manipolano la m
 * **ATTACCA:** 4  
 * **Competenze Specializzate:** Manipolazione Elementale (4), Tempesta Potente (4)
 
+{{< pagebreak >}}
+
 ### Arcieri delle Oasi
 
  Abili cacciatori con arcani potenziati, difensori delle terre desertiche.
@@ -430,6 +458,8 @@ Spiriti legati agli elementi della natura, potenti guardiani che manipolano la m
 * **TENACIA:** 20  
 * **ATTACCA:** 3  
 * **Competenze Specializzate:** Manipolazione Sabbia (4), Resistenza Magica (3)
+
+{{< pagebreak >}}
 
 ### Custodi delle Rune
 
@@ -449,6 +479,8 @@ Guerrieri ombra veloci e agili, abili nel combattimento notturno.
 * **ATTACCA:** 3  
 * **Competenze Specializzate:** Duello Oscuro (3), Movimenti Furtivi (3)
 
+{{< pagebreak >}}
+
 ### Geni Dispettosi
 
 Creature scherzose con poteri illusori, capaci di confondere e ingannare.
@@ -466,6 +498,8 @@ Creature incaricate di proteggere ricchezze, difendono il dungeon con ferocia.
 * **TENACIA:** 20  
 * **ATTACCA:** 3  
 * **Competenze Specializzate:** Difesa del Tesoro (4), Combattimento Ferreo (4)
+
+{{< pagebreak >}}
 
 ### Lame Oscure
 
@@ -485,6 +519,8 @@ Esseri provenienti da altre dimensioni, abili negoziatori con oggetti proibiti.
 * **ATTACCA:** 1  
 * **Competenze Specializzate:** Commercio Interdimensionale (4), Arti Proibite (2)
 
+{{< pagebreak >}}
+
 ### Negoziatori dei Ventiluoghi
 
 Creature pacifiche con conoscenze antiche, consigliere e guida per i viaggiatori.
@@ -502,6 +538,8 @@ Creature oscure che confondono i sensi, attaccano dall'oscurità con astuzia.
 * **TENACIA:** 16  
 * **ATTACCA:** 2  
 * **Competenze Specializzate:** Oscurità Avvolgente (3), Illusione Tenebrosa (4)
+
+{{< pagebreak >}}
 
 ### Ragni d'Ombra
 
@@ -521,6 +559,8 @@ Antichi guardiani animati, possiedono conoscenze millenarie e poteri elementali.
 * **ATTACCA:** 4  
 * **Competenze Specializzate:** Scultura Vivente (2), Manipolazione Elementale (3)
 
+{{< pagebreak >}}
+
 ### Sabbie Viventi
 
 Creature del deserto animate, capaci di manipolare sabbia e ingannare i viandanti.
@@ -539,6 +579,8 @@ Mostri velenosi nascosti nelle ombre del dungeon, attaccano con rapidità e leta
 * **ATTACCA:** 1  
 * **Competenze Specializzate:** Veleno Mortale (3), Agilità Furtiva (4)
 
+{{< pagebreak >}}
+
 ### Spettri delle Segrete
 
 Velate Anime inquiete di antichi custodi, che proteggono segreti nascosti nelle rovine.
@@ -556,6 +598,8 @@ Anima di avventuriero intrappolata, cerca redenzione attraverso incontri con esp
 * **TENACIA:** 12  
 * **ATTACCA:** 1  
 * **Competenze Specializzate:** Manifestazione Eterea (2), Comunicazione d’Anima (3)
+
+{{< pagebreak >}}
 
 ### Visionari del Passato
 

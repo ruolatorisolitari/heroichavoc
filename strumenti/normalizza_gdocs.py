@@ -12,7 +12,9 @@ Modifica i file sul posto. Non tocca il testo dei capitoli:
    dal file libro in `impaginazione/libri/`.
 2. Il sommario manuale (righe "Sommario" e voci con numero di pagina) è
    tolto: l'indice lo genera l'impaginazione.
-3. I titoli vuoti (`# ` senza testo) sono tolti.
+3. I titoli vuoti (`# ` senza testo) sono i salti pagina di Google Docs:
+   diventano `{{< pagebreak >}}` (quelli prima del primo capitolo sono
+   tolti).
 4. Il grassetto attorno a un titolo intero (`## **Titolo**`) è tolto.
 5. Gli ancoraggi automatici di Google Docs in coda ai titoli
    (`{#titolo-del-capitolo}`) sono tolti: pandoc genera da sé gli id, e
@@ -35,6 +37,7 @@ TOC_ENTRY = re.compile(r"^\[(\*\*)?.*\t\s*\d+(\*\*)?\]\(#.*\)\s*$")
 TOC_TITLE = re.compile(r"^(#\s+)?\**Sommario\**\s*$")
 IMAGE_DEF = re.compile(r"^\[image\d+\]:\s*<data:")
 IMAGE_REF = re.compile(r"!\[[^\]]*\]\[(image\d+)\]")
+PAGEBREAK = "{{< pagebreak >}}"
 CHAPTER = re.compile(r"^#\s+\S")
 LICENSE = re.compile(r"^Quest.opera è stata rilasciata con licenza")
 
@@ -52,6 +55,7 @@ def normalize(text: str) -> str:
         if TOC_TITLE.match(line) or TOC_ENTRY.match(line):
             continue
         if EMPTY_HEADING.match(line):
+            out.append(PAGEBREAK)
             continue
         m = ANCHOR.match(line)
         if m:
@@ -67,7 +71,7 @@ def normalize(text: str) -> str:
     if len(chapters) >= 2 and not already:
         first, second = chapters[0], chapters[1]
         title = re.sub(r"\s*\{#[^}]*\}$", "", out[first][1:].strip()).replace("**", "")
-        front = out[first + 1:second]
+        front = [l for l in out[first + 1:second] if l != PAGEBREAK]
         # il frontespizio finisce con la licenza: il testo che la segue
         # (un'introduzione senza titolo) resta nel corpo
         lic = [i for i, l in enumerate(front) if LICENSE.match(l)]
@@ -84,10 +88,12 @@ def normalize(text: str) -> str:
             header.append("frontespizio: |")
             header += [("  " + l) if l.strip() else "" for l in front]
         header += ["---", ""]
-        out = out[:first] + header + rest + out[second:]
+        rest = [l for l in rest if l != PAGEBREAK]
+        out = [l for l in out[:first] if l != PAGEBREAK] + header + rest + out[second:]
 
-    # righe vuote multiple -> una
+    # salti pagina consecutivi -> uno; righe vuote multiple -> una
     text = "\n".join(out)
+    text = re.sub(r"(\{\{< pagebreak >\}\}\n(\s*\n)*)+", PAGEBREAK + "\n\n", text)
     text = re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
     return text
 

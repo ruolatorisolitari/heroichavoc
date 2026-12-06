@@ -87,6 +87,8 @@ Tira un d66 (un d6 rappresenta le decine, l’altro le unità) per scoprire il t
 | 65 | **Fabbro Ambulante:** Ripara attrezzi ovunque lo chiamino. |
 | 66 | **Mercante di Antichità:** Trova e vende reliquie antiche. |
 
+{{< pagebreak >}}
+
 # Attributi
 
 Determina i valori di ABILITÀ, TENACIA e FORTUNA nel seguente modo:
@@ -100,6 +102,8 @@ Questi punteggi iniziali sono cruciali. Sebbene possano fluttuare, di solito aum
 * **ABILITÀ** rappresenta il valore in combattimento, la destrezza e l'agilità.  
 * **TENACIA** riflette la tua salute e la forma fisica; se raggiunge lo zero, il tuo Eroe muore.  
 * **FORTUNA** indica la buona sorte dell’Eroe.
+
+{{< pagebreak >}}
 
 # Competenze Specializzate
 
@@ -134,6 +138,8 @@ Le *Competenze Specializzate* rappresentano campi di competenza specifici degli 
 |  | **5** | **Sopravvivenza** | Sapersi orientare, adattarsi ad ambienti selvaggi o pericolosi, foraggiare cibo, trovare rifugi sicuri, evitare pericoli naturali e rintracciare creature o individui in natura |
 |  | **6** | **Sotterfugio** | Ingannare il prossimo, imbastire truffe, saper vivere nei bassifondi |
 
+{{< pagebreak >}}
+
 # Magia
 
 Un eroe che possiede almeno un punto nella Competenza Specializzata **Magia** può lanciare incantesimi e magie.
@@ -143,6 +149,8 @@ Per ogni punto speso in *Magia*, altrettanti sono permanentemente sottratti al t
 Inoltre, lanciare incantesimi richiede fatica mentale e fisica. Ogni incantesimo lanciato, indipendentemente dal risultato, costerà un totale di punti di **TENACIA** pari a quanto indicato accanto all'incantesimo (da 1 a 4).
 
 L’Eroe ha un totale di Punti Magia pari al punteggio della competenza *Magia* x 3\. Questi punti possono essere spesi per selezionare incantesimi dalla lista di seguito. **La somma dei costi degli incantesimi scelti non può eccedere il totale di Punti Magia in possesso all’Eroe**.
+
+{{< pagebreak >}}
 
 ## Lista degli Incantesimi
 
@@ -185,6 +193,8 @@ L’Eroe ha un totale di Punti Magia pari al punteggio della competenza *Magia* 
 | **65** | **Vincolo d'Anima (4):** Vincola temporaneamente l'anima di un individuo a un oggetto o a un luogo specifico. |
 | **66** | **Visione del Futuro (3):** Permette al lanciatore di vedere eventi futuri per una breve durata. |
 
+{{< pagebreak >}}
+
 # Azioni
 
 In Heroic Havoc ci sono due modi possibili per determinare il successo di un'azione:
@@ -209,6 +219,8 @@ Il combattimento è un aspetto centrale del gioco. Ecco come funziona:
 
 Potresti avere l'opzione di fuggire da una battaglia se le cose si mettono male o sceglierla volontariamente. Tuttavia, la fuga comporta sempre una ferita automatica inflitta dal tuo avversario mentre scappi. Sottrai 2 punti di TENACIA dal tuo totale.
 
+{{< pagebreak >}}
+
 # Combattimento Multiplo
 
 In alcune situazioni, potresti doverti confrontare con più nemici contemporaneamente. Puoi scegliere quale nemico attaccare all'inizio di ciascun Round d'Attacco. Il combattimento procede come descritto in precedenza, ma puoi infliggere danni solo al bersaglio che hai scelto.
@@ -224,11 +236,15 @@ Puoi **Testare la tua FORTUNA** per influenzare il numero di punti di TENACIA so
 
 Tutte le modifiche ai danni sono da considerarsi arrotondate per **difetto**.
 
+{{< pagebreak >}}
+
 # Guarigione
 
 * **ABILITÀ:** di solito non verrà influenzata negativamente; nel caso accadesse, puoi utilizzare una pozione di ABILITÀ o il Tocco Curativo per ripristinarne una parte. Si recupera completamente dopo una notte intera di riposo.  
 * **TENACIA**: si recupera parzialmente (4 punti) con il Tocco Curativo, con una notte di sonno indisturbato o mangiando una razione. Si recupera completamente con una settimana intera di riposo.  
 * **FORTUNA:** si recupera completamente con una pozione di FORTUNA (che aumenta anche il suo totale di 1 punto).
+
+{{< pagebreak >}}
 
 # Esperienza e Avanzamento
 
@@ -362,6 +378,8 @@ Se utilizzi Heroic Havoc per giocare in solitario, puoi seguire la seguente proc
 6. Se incontri un Dungeon, potresti decidere di entrarvi ed esplorarlo. Segui la procedura di generazione del Dungeon per stabilire cosa contiene.  
 7. Quando sei in dubbio, usa gli strumenti dell’Oracolo per determinare le risposte che normalmente porresti a un Game Master.  
 
+{{< pagebreak >}}
+
 ## Esplorare le Lande
 
 Per creare una regione di lande inesplorate, tira una manciata di d6 su un foglio. Segna dove cade il dado.  Il valore sulla faccia visibile corrisponde alla *Tipologia* di Luogo appena tirato. Tira ulteriori d6 per determinare altre caratteristiche, se necessarie.
@@ -410,6 +428,8 @@ Inoltre, per determinare la caratteristica del percorso, consulta la seguente ta
 | 2-3 | 4-5 | 6-8 | 9-10 | 11-12 |
 | :---: | :---: | :---: | :---: | :---: |
 | Niente | Mulattiera | Tratturo | Strada battuta | Strada Lastricata |
+
+{{< pagebreak >}}
 
 ## Esplorare i Dungeon
 
@@ -635,6 +655,8 @@ La scintilla così tirata va interpretata a livello intuitivo rispetto al contes
 | **5** | Diadema | Tenda | Sigillo | Coltello | Runa | Cappa |
 | **6** | Bracciale | Vestito | Aquila | Roccia | Clessidra | Fuso |
 
+{{< pagebreak >}}
+
 ### Tabella 3
 
 | d66 | 1 | 2 | 3 | 4 | 5 | 6 |
@@ -656,6 +678,8 @@ La scintilla così tirata va interpretata a livello intuitivo rispetto al contes
 | **4** | Globo | Statua | Calamaio | Abitazione | Bicchiere | Drago |
 | **5** | Libro | Collana | Serratura | Onda | Trappola | Bandito |
 | **6** | Ruota | Taverna | Sfera | Orso | Pugnale da lancio | Cane |
+
+{{< pagebreak >}}
 
 ### Tabella 5
 
@@ -719,6 +743,8 @@ I nemici controllano il morale quando si dimezza la TENACIA o il loro numero.
 | 4-5 | Ritirata Cauta |
 | 6 | Rinnovato vigore, riacquista 1d6 TENACIA. |
 
+{{< pagebreak >}}
+
 # Tesori
 
 Per determinare la consistenza di un tesoro, tira 1d6 sulla tabella seguente e consulta la colonna corrispondente al punteggio di TENACIA della creatura a sua guardia.
@@ -731,6 +757,8 @@ Per determinare la consistenza di un tesoro, tira 1d6 sulla tabella seguente e c
 | **4** | 3d6 MO | 4d6 MO | Oggetto speciale |
 | **5** | Oggetto speciale | Oggetto speciale | Oggetto speciale |
 | **6** | 1d6 MO \+ Oggetto speciale | 2d6 MO \+ Oggetto speciale | 3d6 MO \+ Oggetto speciale |
+
+{{< pagebreak >}}
 
 ## Oggetti speciali
 
@@ -749,6 +777,8 @@ Quando richiesto dalla tabella dei tesori tira 2d6 sulla tabella sottostante per
 | **10** | **Pergamena magica** (contiene un incantesimo casuale) |
 | **11** | **Occhio di Drago** (ottieni scurovisione fino a 30 m) |
 | **12** | **Arma incantata** ( \+2 ABILITÀ) |
+
+{{< pagebreak >}}
 
 # Creature
 
@@ -806,6 +836,8 @@ Creatura con sguardo letale e corpo di cristallo.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Sguardo Petrificante (4)
 
+{{< pagebreak >}}
+
 ### Brachiosaurus
 
 Un gigante pacifico dal collo lungo.
@@ -824,6 +856,8 @@ Enorme e solitario con un singolo occhio.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Lancio Massi (4), Resistente (3)
 
+{{< pagebreak >}}
+
 ### Chimera
 
 Creatura con corpo di leone, testa di capra e serpente.
@@ -841,6 +875,8 @@ Corpo ibrido di leone, capra e serpente, abilità uniche.
 * **TENACIA** 16  
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Corpo Ibrido (2), Abilità Uniche (4)
+
+{{< pagebreak >}}
 
 ### Cnidaria Astrale
 
@@ -878,6 +914,8 @@ Predatore con raffica di fuoco nero.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Fuoco Nero (2)
 
+{{< pagebreak >}}
+
 ### Drago di Cristallo
 
 Creatura con scaglie di cristallo e respiro congelante.
@@ -895,6 +933,8 @@ Antico drago con respiro di energia positiva.
 * **TENACIA** 22  
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Respiro di Energia Positiva (4), Volare (3)
+
+{{< pagebreak >}}
 
 ### Drago Meccanico
 
@@ -914,6 +954,8 @@ Antico drago con respiro acido corrosivo.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Respiro Acido (4), Volare (3)
 
+{{< pagebreak >}}
+
 ### Drago Ombra
 
 Un gigantesco drago avvolto in una nebbia oscura.
@@ -931,6 +973,8 @@ Antico drago con respiro infuocato.
 * **TENACIA** 22  
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Respiro di Fuoco (4), Volare (3)
+
+{{< pagebreak >}}
 
 ### Elementale d'Acqua
 
@@ -950,6 +994,8 @@ Entità di fuoco incandescente con attacchi ardenti.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Aura Infuocata (4), Sfera di Fuoco (3)
 
+{{< pagebreak >}}
+
 ### Faucerasoio
 
 Predatore con artigli affilati e attacchi multipli.
@@ -967,6 +1013,8 @@ Essere con legame speciale con la natura.
 * **TENACIA** 10  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Guarigione delle Piante (3), Legame con la Natura (2)
+
+{{< pagebreak >}}
 
 ### Fenice d'Ombra
 
@@ -986,6 +1034,8 @@ Fenice con rinascita ed esplosione fiammeggiante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Rinascita (4), Esplosione Solare (3)
 
+{{< pagebreak >}}
+
 ### Fungo Incantato
 
 Fungo con spore magiche e controllo mentale.
@@ -1003,6 +1053,8 @@ Non morti cannibali e spaventosi.
 * **TENACIA** 8  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Morso Paralizzante (3), Occhi Spettrali (2)
+
+{{< pagebreak >}}
 
 ### Ghoul Sottosabbia
 
@@ -1022,6 +1074,8 @@ Creatura con abbraccio nebbioso e controllo atmosferico.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Abbraccio Nebbioso (2), Controllo Atmosferico (4)
 
+{{< pagebreak >}}
+
 ### Gigante di Pietra
 
 Gigante massiccio con forza sovrumana.
@@ -1039,6 +1093,8 @@ Enorme verme con scosse di terra e scavatrice sotterranea.
 * **TENACIA** 14  
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Scosse di Terra (4), Scavatrice Sotterranea (1)
+
+{{< pagebreak >}}
 
 ### Goblin Boss
 
@@ -1058,6 +1114,8 @@ Goblin agile con pugnale avvelenato.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Furtività (4), Veleno Letale (3)
 
+{{< pagebreak >}}
+
 ### Goblin Sciamano
 
 Goblin con poteri magici e incantesimi.
@@ -1075,6 +1133,8 @@ Costrutto massiccio con resistenza metallica.
 * **TENACIA** 22  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Corpo di Ferro (3), Colpo Demolitore (2)
+
+{{< pagebreak >}}
 
 ### Golem di Lava
 
@@ -1094,6 +1154,8 @@ Creatura con illusioni e paralisi oculare.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Illusioni (3), Paralisi Oculare (2)
 
+{{< pagebreak >}}
+
 ### Grifone
 
 Creatura con corpo di leone e testa d'aquila.
@@ -1111,6 +1173,8 @@ Creatura con ali grandi e l'abilità di volare.
 * **TENACIA** 12  
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Volo (3)
+
+{{< pagebreak >}}
 
 ### Gruul del Crepuscolo
 
@@ -1130,6 +1194,8 @@ Mostro marino con portali dimensionali.
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Portali Dimensionali (3), Trascinamento Interdimensionale (4)
 
+{{< pagebreak >}}
+
 ### Licantronebbia
 
 Creatura mannara con controllo della nebbia.
@@ -1147,6 +1213,8 @@ Uomo-lupo con artigli e morsi letali.
 * **TENACIA** 10  
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Trasformazione (3), Frenesia (2)
+
+{{< pagebreak >}}
 
 ### Lich
 
@@ -1166,6 +1234,8 @@ Insetto bioluminescente con luce accecante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Bioluminescenza (3), Luce Accecante (2)
 
+{{< pagebreak >}}
+
 ### Lupo da Guerra
 
 Lupi addestrati per la guerra che lavorano in branco.
@@ -1183,6 +1253,8 @@ Lupo misterioso capace di diventare invisibile.
 * **TENACIA** 9  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Invisibilità (2), Attacco a Sorpresa (3)
+
+{{< pagebreak >}}
 
 ### Lupo Mannaro
 
@@ -1202,6 +1274,8 @@ Creatura che spara spine velenose dalla coda.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Spine Velenose (2)
 
+{{< pagebreak >}}
+
 ### Manticora di Vetro
 
 Manticora con artigli taglienti e respiro vetroso.
@@ -1219,6 +1293,8 @@ Essere umanoide con serpenti al posto dei capelli e sguardo pietrificante.
 * **TENACIA** 12  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Sguardo Pietrificante (3), Serpenti Mortali (2)
+
+{{< pagebreak >}}
 
 ### Minotauro
 
@@ -1238,6 +1314,8 @@ Creatura umanoide con corpo di serpente e magia arcana.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Magia Arcana (3), Sguardo Ipnotizzante(2)
 
+{{< pagebreak >}}
+
 ### Ogre
 
 Gigante brutale con clava massiccia.
@@ -1255,6 +1333,8 @@ Creatura gigante con impulsi energetici distruttivi.
 * **TENACIA** 20  
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Impulsi Energetici (3), Devastazione Totale (4)
+
+{{< pagebreak >}}
 
 ### Orco Guerriero
 
@@ -1274,6 +1354,8 @@ Orco con poteri tribali e malefici.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Lancio Malefici (3), Invocazione Spiriti (2)
 
+{{< pagebreak >}}
+
 ### Orrore Cibernetico
 
 Creatura meccanica con armi energetiche.
@@ -1291,6 +1373,8 @@ Predatore massiccio con forza e artigli letali.
 * **TENACIA** 16  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Artigli Letali (3), Carica Potente (2)
+
+{{< pagebreak >}}
 
 ### Osservatore
 
@@ -1310,6 +1394,8 @@ Creatura con abilità di volo e calcio potente.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Volo (2), Calcio Potente (3)
 
+{{< pagebreak >}}
+
 ### Pteranodonte
 
 Un rettile volante del Mesozoico.
@@ -1327,6 +1413,8 @@ Enorme cefalopode marino con tentacoli e ventosa.
 * **TENACIA** 16  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Tentacoli Stritolanti (3), Inchiostro Oscurante (2)
+
+{{< pagebreak >}}
 
 ### Quorilani
 
@@ -1346,6 +1434,8 @@ Aracnide predatore con ragnatele e veleno paralizzante.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Tessitura di Ragnatele (3), Morso Velenoso (2)
 
+{{< pagebreak >}}
+
 ### Raptor dei Venti
 
 Predatori alati che creano tempeste durante il volo.
@@ -1363,6 +1453,8 @@ Imponente uccello rapace con abilità di volo straordinarie.
 * **TENACIA** 14  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Sgancio Roccia (3), Visione Acuta (2)
+
+{{< pagebreak >}}
 
 ### Satiro
 
@@ -1382,6 +1474,8 @@ Esseri non morti con ossa spettrali.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Resistenza Negromantica (3), Colpo Osseo (2)
 
+{{< pagebreak >}}
+
 ### Scheletro Arciere
 
 Scheletro con arco e frecce.
@@ -1399,6 +1493,8 @@ Dinosauro antico con pungiglioni velenosi.
 * **TENACIA** 20  
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Pungiglioni Velenosi (4), Agilità Sottomarina (3)
+
+{{< pagebreak >}}
 
 ### Scoloserpente
 
@@ -1418,6 +1514,8 @@ Serpente cosmico con raggi energetici.
 * **ATTACCA** 3  
 * **Competenze Specializzate:** Raggi Energetici (4), Scivolamento Spaziale (2)
 
+{{< pagebreak >}}
+
 ### Sfinge delle Stelle
 
 Creatura celeste che risponde a enigmi e concede desideri.
@@ -1435,6 +1533,8 @@ Essere metà donna, metà pesce, con canto affascinante.
 * **TENACIA** 12  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Canto Affascinante (3), Nuotare Agilmente (2)
+
+{{< pagebreak >}}
 
 ### Sirena delle Profondità
 
@@ -1454,6 +1554,8 @@ Creatura con carica feroce e soffio fiammeggiante.
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Carica Feroce (3), Soffio Fiammeggiante (2)
 
+{{< pagebreak >}}
+
 ### Spettro
 
 Essere spettrale con tocco spaventoso.
@@ -1471,6 +1573,8 @@ Entità dimensionale con traversata e terrore invisibile.
 * **TENACIA** 20  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Traversata Dimensionale (4), Terrore Invisibile (3)
+
+{{< pagebreak >}}
 
 ### Spettro Malvagio
 
@@ -1508,6 +1612,8 @@ Parassita alato che succhia il sangue delle prede.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Succhia Sangue (3), Volo Aggressivo (2)
 
+{{< pagebreak >}}
+
 ### Sylthari
 
 Alieni dall'aspetto felino con artigli affilati.
@@ -1525,6 +1631,8 @@ Il leggendario predatore del Cretaceo.
 * **TENACIA** 18  
 * **ATTACCA** 1  
 * Competenze Specializzate: Morso Potente (3), Predatore Solitario (2)
+
+{{< pagebreak >}}
 
 ### Triceratopo
 
@@ -1544,6 +1652,8 @@ Tritone con idrovortice e canto degli abissi.
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Idrovortice (4), Canto degli Abissi (1)
 
+{{< pagebreak >}}
+
 ### Troll delle Caverne
 
 Enorme troll rigenerante con clava.
@@ -1562,6 +1672,8 @@ Predatore alato con morso devastante e ruggito paralizzante.
 * **ATTACCA** 4  
 * **Competenze Specializzate:** Morso Devastante (3), Ruggito Paralizzante (4)
 
+{{< pagebreak >}}
+
 ### Uomo Lucertola
 
 Razza umanoide rettiliana con abilità di adattamento.
@@ -1579,6 +1691,8 @@ Razza umanoide anfibia con abilità di nuoto.
 * **TENACIA** 10  
 * **ATTACCA** 1  
 * **Competenze Specializzate:** Lingua Appiccicosa (3), Nuotare Agilmente (2)
+
+{{< pagebreak >}}
 
 ### Vampira Mantide
 
@@ -1615,6 +1729,8 @@ Creatura simile a un uomo delle nevi, con forza sovrumana.
 * **TENACIA** 19  
 * **ATTACCA** 2  
 * **Competenze Specializzate:** Brina Artica (3), Urla Gelide (2)
+
+{{< pagebreak >}}
 
 ## Generare casualmente creature
 
@@ -1844,3 +1960,5 @@ Unisciti al gruppo **Ruolatori Solitari**\!
 [t.me/ruolatorisolitari](http://t.me/ruolatorisolitari)
 
 Visita anche il portale [ruolatorisolitari.it](http://ruolatorisolitari.it) dove potrai trovare articoli di approfondimento e una lista di risorse per iniziare le tue partite\!
+
+{{< pagebreak >}}

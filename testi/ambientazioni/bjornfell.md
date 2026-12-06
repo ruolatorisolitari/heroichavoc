@@ -116,6 +116,8 @@ In **Bjornfell**, il gelo eterno e le Fratture Dimensionali hanno plasmato una p
 
 ***Grotte di Jorthgard***: Nei pressi dei ghiacciai più remoti si trovano le **Grotte di Jorthgard**, i resti di una delle più grandi città sotterranee Thranir. Le sue sale, coperte di cristalli luminescenti e simboli dimenticati, sono pericolosamente instabili e spesso infestate dai Draugar Glaciali. Tuttavia, si dice che qui si trovi il "Cuore del Gelo", una reliquia che potrebbe controllare le Fratture.
 
+{{< pagebreak >}}
+
 ## Foreste e Tundre Selvagge
 
 ***Foresta di Eryndral***: Una taiga oscura e silenziosa, dove il gelo si accumula sui rami degli alberi creando uno scenario spettrale. La Foresta di Eryndral è popolata da Lupi Runici e occasionalmente visitata dagli Elfi delle Nebbie. Alcuni raccontano che antiche reliquie Thranir siano nascoste sotto il manto nevoso, protette da spiriti ostili.
@@ -185,6 +187,8 @@ Khorrval si distingue per l’uso innovativo dei Cristalli di Aurora e dei manuf
 * **Cercatori di Reliquie**: Esplorano le rovine Thranir per scoprire artefatti utili alla città.  
 * **Congrega della Lama Bianca**: Un gruppo spirituale che venera Heldran e cerca di mantenere la stabilità morale della città.
 
+{{< pagebreak >}}
+
 ## Minacce e Problemi Attuali
 
 Khorrval affronta numerose sfide interne ed esterne:
@@ -224,6 +228,8 @@ Il vivace centro commerciale della città.
 * **Banchi del Freddo**: Vendono manufatti Thranir e risorse locali.  
 * **Locanda del Viaggiatore**: Punto di ritrovo per mercenari e avventurieri.
 
+{{< pagebreak >}}
+
 ### 3\. Santuario del Gelo
 
 Un luogo sacro dedicato a Heldran, il Guardiano del Gelo.
@@ -242,6 +248,8 @@ Zona riservata a studiosi e artigiani che lavorano sui manufatti Thranir e sulle
 * **Laboratorio delle Rune**: Centro di studio e decifrazione delle rune Thranir.  
 * **Forgia del Freddo Eterno**: Officina dove i cristalli vengono lavorati per creare armi e strumenti.  
 * **Archivio dei Sussurri**: Una biblioteca con antichi scritti e documenti relativi alle Fratture.
+
+{{< pagebreak >}}
 
 ### 5\. Distretto dei Rifugiati
 
@@ -262,6 +270,8 @@ Zona riservata agli eserciti locali e alle pattuglie che difendono Khorrval.
 * **Accademia del Gelo**: Centro di addestramento per guerrieri e guardiani.  
 * **Armeria del Nord**: Deposito di armi e equipaggiamenti, molti potenziati con tecnologie Thranir.  
 * **Stalla del Branco Gelido**: Dove vengono allevati e addestrati i lupi da battaglia della città.
+
+{{< pagebreak >}}
 
 # Varngrim, il Porto del Gelo
 
@@ -308,6 +318,8 @@ Varngrim si distingue per l’uso innovativo delle tecnologie marine Thranir e l
 * **Custodi della Frattura Marina**: Un gruppo di studiosi e maghi che studiano le Fratture presenti lungo la costa.  
 * **Guardia del Gelo**: Milizia locale incaricata di difendere la città dagli assalti di predoni e creature marine.
 
+{{< pagebreak >}}
+
 ## Minacce e Problemi Attuali
 
 Varngrim affronta numerose sfide interne ed esterne:
@@ -325,6 +337,8 @@ Gli abitanti di Varngrim organizzano frequentemente spedizioni nelle acque glaci
 * **Caccia alla Creatura delle Nebbie**: Trovare e affrontare la bestia che minaccia il porto.  
 * **Esplorazione delle Fratture**: Raccogliere informazioni e manufatti dalle Fratture marine.  
 * **Pesca Dimensionale**: Utilizzare reti magiche per catturare creature rare e preziose.
+
+{{< pagebreak >}}
 
 ## Distretti e Luoghi Notevoli
 
@@ -348,6 +362,8 @@ Zona dedicata alla manutenzione delle navi e alla formazione di marinai.
 * **Accademia delle Maree**: Istituto per l’addestramento di navigatori esperti.  
 * **Magazzini del Gelo**: Depositi per le risorse pescate o recuperate.
 
+{{< pagebreak >}}
+
 ### 3\. Distretto della Fede
 
 Luogo sacro dedicato alle tradizioni spirituali e alle divinità marine di Bjornfell.
@@ -367,6 +383,8 @@ Zona in cui si concentrano le attività legate alla lavorazione dei manufatti Th
 * **Forgia delle Lame Glaciali**: Officina dove vengono create e riparate armi speciali.  
 * **Sala delle Rune**: Laboratorio dove vengono incise rune magiche su strumenti e armi.  
 * **Botteghe della Luce Gelida**: Serie di negozi specializzati nella vendita di attrezzi migliorati con magia.
+
+{{< pagebreak >}}
 
 ### 5\. Distretto dei Rifugiati
 
@@ -400,6 +418,8 @@ Le rovine della civiltà Thranir sono una delle principali attrazioni per avvent
 * **Macchine del Gelo**: Dispositivi di origine sconosciuta che manipolano il ghiaccio e il freddo. Alcuni creano scudi protettivi, altri producono acqua potabile dal gelo circostante.  
 * **Armi Incantate**: Lame e archi incisi con rune che si dice attingano al potere delle Fratture, rendendo i colpi più letali o conferendo proprietà elementali come il gelo o l’ombra.
 
+{{< pagebreak >}}
+
 ## Magia Tecnologica e Sopravvivenza
 
 Gli abitanti di Bjornfell, specialmente nelle città come **Korrvhal** e **Varngrim**, hanno imparato a sfruttare ciò che resta della tecnologia Thranir per sopravvivere al clima estremo e affrontare le minacce delle Fratture. Gli adattamenti più comuni includono:
@@ -424,6 +444,8 @@ Mentre gli insediamenti principali beneficiano delle reliquie Thranir e delle sc
 * **Utensili da Sopravvivenza**: Coltelli e seghe alimentati da piccole quantità di energia magica, in grado di tagliare ghiaccio e legno con facilità.  
 * **Barriere Protettive**: Installate in punti strategici nei villaggi, respingono creature provenienti dalle Fratture grazie a incantesimi semplici ma efficaci.
 
+{{< pagebreak >}}
+
 # Creature di Bjornfell
 
 Le terre gelide di Bjornfell ospitano una varietà unica di creature, molte delle quali ispirate alla mitologia nordica e slava, intrecciate con le influenze delle Fratture Dimensionali. Questi esseri, spesso letali, rappresentano sfide e opportunità per gli avventurieri che osano esplorare la regione.
@@ -435,6 +457,8 @@ Le terre gelide di Bjornfell ospitano una varietà unica di creature, molte dell
 ***Colossi di Ghiaccio***: Giganteschi esseri interdimensionali con corpi fatti di ghiaccio e neve compattata. Lenti ma inarrestabili, i Colossi di Ghiaccio proteggono i frammenti di dimensioni aliene, attaccando chiunque osi avvicinarsi.
 
 ***Serpenti Runici***: Creature serpentiformi con squame incise da rune luminescenti. Si dice che i Serpenti Runici possano incanalare energia magica, rendendoli temuti e desiderati per la loro potenziale utilità come catalizzatori magici.
+
+{{< pagebreak >}}
 
 ## Creature Mitologiche
 
@@ -462,6 +486,8 @@ Le terre gelide di Bjornfell ospitano una varietà unica di creature, molte dell
 
 ***Fenrir il Riconfinato***: Una figura mitica che alcuni credono essere il lupo gigante sigillato sotto le pianure di Bjornfell. Alcuni esploratori giurano di aver udito i suoi ruggiti sotto il gelo, accompagnati da tremori nella terra.
 
+{{< pagebreak >}}
+
 # Fazioni e Politica
 
 Nel territorio aspro e spietato di Bjornfell, le fazioni giocano un ruolo cruciale nel determinare il destino degli insediamenti e dei loro abitanti. Le poche organizzazioni che prosperano in questa terra gelida devono bilanciare la lotta per la sopravvivenza con ambizioni più grandi, intrecciando intrighi e rivalità con un ambiente già ostile. Le Fratture Dimensionali, con i loro misteri e pericoli, sono spesso al centro delle loro lotte e alleanze.
@@ -473,6 +499,8 @@ I **Custodi del Gelo** sono una confederazione di clan che si sono uniti per pro
 ## Cercatori di Jorthgard
 
 Questa fazione di studiosi e avventurieri dedica la propria vita all’esplorazione delle rovine Thranir, in particolare delle Grotte di Jorthgard. I Cercatori credono che i segreti delle antiche tecnologie Thranir possano essere la chiave per svelare il futuro di Bjornfell. Sebbene siano ammirati per il loro coraggio, molti li accusano di attirare creature delle Fratture con le loro esplorazioni imprudenti.
+
+{{< pagebreak >}}
 
 ## Clan del Gelo Insanguinato
 
@@ -486,6 +514,8 @@ Un culto segreto che venera le Fratture come manifestazioni divine. I membri del
 
 La **Fratellanza del Sole Gelido** è un ordine monastico che custodisce il Tempio del Sole Gelido e i suoi segreti. Questi monaci credono che il tempio contenga la chiave per sigillare le Fratture e riportare equilibrio a Bjornfell. Sono profondamente rispettati dagli abitanti della regione, ma la loro influenza è limitata dalla riluttanza a lasciare il loro santuario.
 
+{{< pagebreak >}}
+
 <!-- illustrazione: image2 -->
 
 ## Mercanti di Varngrim
@@ -495,6 +525,8 @@ Questa corporazione mercantile gestisce il traffico di manufatti, pellicce e ris
 ## Custodi dei Cristalli di Aurora
 
 Un piccolo ma influente gruppo di mistici e studiosi che studia i Cristalli di Aurora per comprenderne i segreti. I Custodi credono che i cristalli siano più di semplici fonti di calore e luce: potrebbero essere il collegamento diretto tra Bjornfell e il suo passato Thranir. Le loro ricerche, tuttavia, attirano spesso l’attenzione della Congrega delle Ombre Luminose e delle creature delle Fratture.
+
+{{< pagebreak >}}
 
 # Religione e Mitologia
 
@@ -522,6 +554,8 @@ In **Bjornfell**, la religione e la mitologia sono intrecciate al gelo eterno e 
 
 ***La Caccia del Sole Gelido***: Un racconto epico in cui Vorna guidò gli eroi di Bjornfell nella caccia a un colosso delle Fratture, salvando il Tempio del Sole Gelido dalla distruzione. Si dice che le sue rune siano ancora visibili sulla superficie del tempio.
 
+{{< pagebreak >}}
+
 # Artefatti
 
 Bjornfell è una terra intrisa di mistero, dove le rovine Thranir e le Fratture Dimensionali offrono una vasta gamma di artefatti straordinari. Questi oggetti, forgiati con tecnologia antica e magia, sono ricercati da avventurieri, studiosi e mercenari, e rappresentano sia un'opportunità che un pericolo per chi osa reclamarli.
@@ -537,6 +571,8 @@ Bjornfell è una terra intrisa di mistero, dove le rovine Thranir e le Fratture 
 ***Tipo***: Manufatto magico.
 
 ***Descrizione***: Una spada corta incisa con rune luminescenti, capace di generare raffiche di vento gelido che respingono i nemici. Si dice che la lama sia stata forgiata per combattere le creature delle Fratture, ma le rune consumano gradualmente l’energia vitale di chi la utilizza.
+
+{{< pagebreak >}}
 
 ## Anello di Vorna
 
@@ -555,6 +591,8 @@ Bjornfell è una terra intrisa di mistero, dove le rovine Thranir e le Fratture 
 ***Tipo***: Manufatto magico.
 
 ***Descrizione***: Un raro frammento di cristallo Thranir che emette una luce calda e vibrante. Può essere usato per guarire ferite o illuminare profondità glaciali, ma la sua luce sembra attirare Draugar Glaciali e altre creature delle rovine.
+
+{{< pagebreak >}}
 
 ## Scudo di Skarn
 
@@ -672,6 +710,8 @@ Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, 
 | **65** | Veldan | Idra |
 | **66** | Torin | Linnea |
 
+{{< pagebreak >}}
+
 ## Tratti
 
 | d66 | Background | Aspetto Fisico |
@@ -754,6 +794,8 @@ Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, 
 | **65** | Solenne | Muove il capo lentamente |
 | **66** | Sprezzante | Sorride con disprezzo |
 
+{{< pagebreak >}}
+
 # Avventurarsi
 
 ## Esplorare le Lande di Bjornfell
@@ -786,6 +828,8 @@ Colloca sempre un dado con il valore **1** al centro della mappa per rappresenta
 | **Grotte** | Antro di Lupi | Grotta Runica | Deposito Minerario | Rifugio Nascosto | Passaggio Segreto | Santuario di Ghiaccio |
 | **Altare** | Altare Rotto | Sacrario dei Cristalli | Altare del Vuoto | Stele Gelida | Totem del Gelo | Altare Etereo |
 
+{{< pagebreak >}}
+
 | Evento | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Incontro** | Gruppo di Nomadi | Solitario Esploratore | Mercanti del Nord | Clan in Esilio | Straniero Armato | Elfi delle Nebbie |
@@ -815,6 +859,8 @@ Per creare un dungeon nel freddo e misterioso mondo di Bjornfell, tira una manci
 | **5** | Sala | Altare | 3 | Luminosa | Indizio su un Manufatto |
 | **6** | Giunzione | Incantesimo | 4 | Sinistra | Scoperta di un Passaggio |
 
+{{< pagebreak >}}
+
 | Tipologia Ambiente | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Corridoio** | Cunicolo Gelido | Galleria Runica | Tunnel Abbandonato | Passaggio Scavato | Corridoio di Ghiaccio | Incontro |
@@ -823,6 +869,8 @@ Per creare un dungeon nel freddo e misterioso mondo di Bjornfell, tira una manci
 | **Cambio Livello** | Scale di Ghiaccio | Scaletta Fradicia | Botola Infranta | Scala a Chiocciola | Passaggio Verticale | Cambio Condizioni |
 | **Sala** | Sala delle Statue | Sala del Trono | Sala del Consiglio | Sala per Banchetti | Sala delle Armi | Indizio |
 | **Giunzione** | Incrocio a T | Bivio | Crocevia Magico | Svolta a Sinistra | Svolta a Destra | Esplorazione Libera |
+
+{{< pagebreak >}}
 
 | Peculiarità | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -833,6 +881,8 @@ Per creare un dungeon nel freddo e misterioso mondo di Bjornfell, tira una manci
 | **Altare** | Altare di Ghiaccio | Altare Dorato | Altare dei Cristalli | Altare con Rune | Altare Sacro | Altare Cerimoniale |
 | **Incantesimo** | Luce Eterna | Campo Antimagia | Sigillo Protettivo | Illusione Sostenuta | Teletrasporto | Barriera Invisibile |
 
+{{< pagebreak >}}
+
 | Atmosfera | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Misteriosa** | Nebbia Leggera | Sussurri Oscuri | Ombre Danza sul Ghiaccio | Porte Che Si Chiudono | Scricchiolii Distanti | Eco Inquietante |
@@ -841,6 +891,8 @@ Per creare un dungeon nel freddo e misterioso mondo di Bjornfell, tira una manci
 | **Desolata** | Silenzio Assoluto | Resti Antichi | Nessuna Traccia di Vita | Polvere e Rovine | Aria Stantia | Vegetazione Morta |
 | **Luminosa** | Bagliori dai Cristalli | Riflessi Luccicanti | Luce Naturale | Rune Brillanti | Torce Perpetue | Luci Magiche |
 | **Sinistra** | Zolfo Nascosto | Ombre Minacciose | Scritte Oscure | Oscurità Tangibile | Freddo Tagliente | Ombre Animate |
+
+{{< pagebreak >}}
 
 | Evento | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -864,6 +916,8 @@ Quando l’Eroe raggiunge un insediamento nelle gelide terre di Bjornfell, segui
 
 Per creare un insediamento, tira una manciata di d6 su un foglio per segnare i punti di interesse all'interno della città o del villaggio. Il valore sulla faccia visibile corrisponde alla *Tipologia* di luogo. Usa ulteriori tiri per determinare altre caratteristiche. Colloca sempre un dado di valore **1** al centro della mappa per rappresentare la piazza principale o l'elemento chiave dell'insediamento.
 
+{{< pagebreak >}}
+
 | d6 | Tipologia Luogo | Punto di Riferimento | Risorse Principali | Rischio | Evento |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1** | Piazza o Mercato | Pilastro Runico | Cristalli di Aurora, Cibo | Basso | Incontro |
@@ -872,6 +926,8 @@ Per creare un insediamento, tira una manciata di d6 su un foglio per segnare i p
 | **4** | Tempio o Santuario | Ponte di Ghiaccio | Oggetti Sacri | Medio | Scoperta |
 | **5** | Caserma o Avamposto | Antiche Catacombe | Sicurezza, Protezioni | Elevato | Esplorazione Libera |
 | **6** | Biblioteca o Archivio | Vecchia Torre Runica | Conoscenze Perdute | Elevato | Incontro |
+
+{{< pagebreak >}}
 
 | Categoria | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -882,6 +938,8 @@ Per creare un insediamento, tira una manciata di d6 su un foglio per segnare i p
 | **Caserma o Avamposto** | Torre di Guardia | Sala d’Addestramento | Rifugio Militare | Sala delle Armi | Caserma Fortificata | Sala degli Interrogatori |
 | **Biblioteca o Archivio** | Archivio Runico | Biblioteca Storica | Scriptorium Magico | Archivio Segreto | Sala delle Mappe | Biblioteca Privata |
 
+{{< pagebreak >}}
+
 | Categoria | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Pilastro Runico** | Decorato da Simboli | Crepato e Pericolante | Magicamente Carico | Sigillato da Rovine | Antico e Maestoso | Avvolto da Leggende |
@@ -890,6 +948,8 @@ Per creare un insediamento, tira una manciata di d6 su un foglio per segnare i p
 | **Ponte di Ghiaccio** | Sospeso e Fragile | Decorato con Rune | Creato da Magia | Ricoperto di Muschio | Costruito su Rovine | Custodito da Guardiani |
 | **Antiche Catacombe** | Infestate da Spiriti | Ricche di Reliquie | Con Passaggi Segreti | Piene di Trappole | Custodite da Draugar | Abbandonate e Inospitali |
 | **Vecchia Torre Runica** | Sigillata Magicamente | Fonte di Energia | Con Biblioteca Segreta | Decorata con Cristalli | Danneggiata dal Tempo | Avvolta da Nebbia |
+
+{{< pagebreak >}}
 
 | Evento | 1 | 2 | 3 | 4 | 5 | 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -978,6 +1038,8 @@ Un rapace con artigli magici che congelano le sue prede.
 * **ATTACCA** 2  
 * **Competenze Specializzate** Caccia (3), Gelo Magico (3)
 
+{{< pagebreak >}}
+
 ### Bestia dell’Abisso
 
 Un essere mostruoso che si dice emerga dall’Abisso di Skjoldur.
@@ -995,6 +1057,8 @@ Un’entità che si nutre di suoni e li manipola per ingannare.
 * **TENACIA** 12  
 * **ATTACCA** 2  
 * **Competenze Specializzate** Distorsione Sonora (4), Furtività (3)
+
+{{< pagebreak >}}
 
 ### Cacciatore del Vuoto
 
@@ -1014,6 +1078,8 @@ Creatura delle Fratture attratta dai Cristalli di Aurora.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Localizzazione Magica (3), Assorbimento Energetico (2)
 
+{{< pagebreak >}}
+
 ### Cacciatore di Ombre
 
 Una bestia notturna con zanne affilate e movimenti furtivi.
@@ -1031,6 +1097,8 @@ Una creatura marina che si nasconde tra i naufragi nei ghiacci.
 * **TENACIA** 14  
 * **ATTACCA** 2  
 * **Competenze Specializzate** Combattimento Subacqueo (3), Predazione (2)
+
+{{< pagebreak >}}
 
 ### Carnefice delle Nebbie
 
@@ -1050,6 +1118,8 @@ Un guerriero magico intrappolato in un’armatura di ghiaccio.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Spada (3), Difesa Magica (4)
 
+{{< pagebreak >}}
+
 ### Cervo d’Aurora
 
 Un essere etereo con corna fatte di luce cristallizzata.
@@ -1067,6 +1137,8 @@ Creatura interdimensionale fatta di ghiaccio vivo.
 * **TENACIA** 22  
 * **ATTACCA** 4  
 * **Competenze Specializzate** Assorbimento Energetico (3), Durabilità (4)
+
+{{< pagebreak >}}
 
 ### Custode della Rovina
 
@@ -1086,6 +1158,8 @@ Creatura animata che protegge i Cristalli di Aurora.
 * **ATTACCA** 2  
 * **Competenze Specializzate** Protezione (4), Magia Ghiacciata (3)
 
+{{< pagebreak >}}
+
 ### Custode del Sole Gelido
 
 Un’entità magica che veglia sul Tempio del Sole Gelido.
@@ -1103,6 +1177,8 @@ Guardiano spettrale delle foreste ghiacciate.
 * **TENACIA** 10  
 * **ATTACCA** 1  
 * **Competenze Specializzate** Protezione Naturale (3), Magia Oscura (4)
+
+{{< pagebreak >}}
 
 ### Demone del Crepuscolo
 
@@ -1122,6 +1198,8 @@ Un piccolo drago che emette una nebbia accecante per nascondersi.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Illusione (3), Volo (2)
 
+{{< pagebreak >}}
+
 ### Drago del Gelo Eterno
 
 Creatura maestosa che domina i cieli di Bjornfell.
@@ -1139,6 +1217,8 @@ Non morto guerriero intrappolato tra i ghiacci eterni.
 * **TENACIA** 18  
 * **ATTACCA** 1  
 * **Competenze Specializzate** Spada (3), Resistenza al Freddo (4)
+
+{{< pagebreak >}}
 
 ### Elfo delle Nebbie
 
@@ -1158,6 +1238,8 @@ Spiriti inquieti che infestano le città Thranir abbandonate.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Magia Spettrale (3), Inganno (2)
 
+{{< pagebreak >}}
+
 ### Fenice Gelata
 
 Una creatura mitica che si dice risorga dal gelo.
@@ -1175,6 +1257,8 @@ Creatura delle tundre, coperta da una nebbia magica.
 * **TENACIA** 12  
 * **ATTACCA** 2  
 * **Competenze Specializzate** Illusione (4), Predazione (3)
+
+{{< pagebreak >}}
 
 ### Fiammante del Gelo
 
@@ -1194,6 +1278,8 @@ Colosso di pietra e ghiaccio, custode delle montagne.
 * **ATTACCA** 3  
 * **Competenze Specializzate** Forza Bruta (4), Difesa (3)
 
+{{< pagebreak >}}
+
 ### Golem del Gelo
 
 Un costrutto fatto interamente di neve e ghiaccio compattato.
@@ -1211,6 +1297,8 @@ Un automa creato dai Thranir per proteggere i loro segreti.
 * **TENACIA** 24  
 * **ATTACCA** 2  
 * **Competenze Specializzate** Protezione (4), Resistenza Magica (3)
+
+{{< pagebreak >}}
 
 ### Guardiano del Crepaccio
 
@@ -1230,6 +1318,8 @@ Entità fatta di ghiaccio vivente che vaga nei ghiacciai.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Fusione Ghiaccio (4), Predazione (2)
 
+{{< pagebreak >}}
+
 ### Ladro di Ghiaccio
 
 Una creatura furtiva che ruba calore e risorse dai viaggiatori.
@@ -1247,6 +1337,8 @@ Un serpente marino leggendario che abita le coste gelide.
 * **TENACIA** 24  
 * **ATTACCA** 3  
 * **Competenze Specializzate** Combattimento Subacqueo (3), Resistenza (4)
+
+{{< pagebreak >}}
 
 ### Lich del Ghiaccio
 
@@ -1266,6 +1358,8 @@ Un predatore spettrale che attacca senza fare rumore.
 * **ATTACCA** 2  
 * **Competenze Specializzate** Furtività (3), Velocità (3)
 
+{{< pagebreak >}}
+
 ### Lupo Runico
 
 Un lupo enorme con pelliccia intarsiata da rune luminose.
@@ -1283,6 +1377,8 @@ Un ibrido leggendario con coda pungente e forza sovrumana.
 * **TENACIA** 20  
 * **ATTACCA** 3  
 * **Competenze Specializzate** Forza (4), Predazione (3)
+
+{{< pagebreak >}}
 
 ### Mormoratore delle Grotte
 
@@ -1302,6 +1398,8 @@ Un’entità che si nutre della nebbia magica di Bjornfell.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Assorbimento Magia (3), Mobilità (2)
 
+{{< pagebreak >}}
+
 ### Ombra di Bjornfell
 
 Un’entità fatta di pura oscurità che si manifesta durante le tempeste.
@@ -1319,6 +1417,8 @@ Piccole creature simili a gremlin che attaccano in gruppi.
 * **TENACIA** 18  
 * **ATTACCA** 4  
 * **Competenze Specializzate** Cooperazione (4), Velocità (3)
+
+{{< pagebreak >}}
 
 ### Orso del Vento Artico
 
@@ -1338,6 +1438,8 @@ Una creatura che si nutre di energia proveniente dalle Fratture.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Assorbimento Magico (4), Velocità (2)
 
+{{< pagebreak >}}
+
 ### Ragno del Gelo Profondo
 
 Un ragno gigante che si mimetizza nei ghiacciai.
@@ -1355,6 +1457,8 @@ Spirito vendicativo che si nasconde nelle acque gelide.
 * **TENACIA** 12  
 * **ATTACCA** 1  
 * **Competenze Specializzate** Illusione (4), Inganno (3)
+
+{{< pagebreak >}}
 
 ### Sentinella delle Fratture
 
@@ -1374,6 +1478,8 @@ Golem di pietra che protegge le rovine Thranir.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Protezione (4), Resistenza (3)
 
+{{< pagebreak >}}
+
 ### Serafino di Neve
 
 Un’entità angelica che appare durante tempeste magiche.
@@ -1391,6 +1497,8 @@ Una creatura flessibile che si muove tra il mondo reale e le Fratture.
 * **TENACIA** 10  
 * **ATTACCA** 1  
 * **Competenze Specializzate** Mobilità (3), Magia Dimensionale (4)
+
+{{< pagebreak >}}
 
 ### Serpente Runico
 
@@ -1410,6 +1518,8 @@ Un’ombra eterea che confonde i viaggiatori nelle foreste.
 * **ATTACCA** 1  
 * **Competenze Specializzate** Illusione (4), Furtività (3)
 
+{{< pagebreak >}}
+
 ### Spettro delle Fratture
 
 Un'ombra instabile che infetta il tessuto della realtà.
@@ -1427,6 +1537,8 @@ Entità dimensionale che sembra plasmare il paesaggio circostante.
 * **TENACIA** 8  
 * **ATTACCA** 1  
 * **Competenze Specializzate** Manipolazione Spaziale (4), Inganno (3)
+
+{{< pagebreak >}}
 
 ### Strega della Tundra
 
@@ -1446,6 +1558,8 @@ Gigante brutale e solitario che abita le valli ghiacciate.
 * **ATTACCA** 2  
 * **Competenze Specializzate** Rigenerazione (3), Forza Bruta (4)
 
+{{< pagebreak >}}
+
 ### Ululatore del Nord
 
 Un predatore notturno il cui ululato terrorizza le prede.
@@ -1463,6 +1577,8 @@ Una figura mistica che giudica i mortali durante le tempeste.
 * **TENACIA** 8  
 * **ATTACCA** 1  
 * **Competenze Specializzate** Magia di Giudizio (4), Volo (3)
+
+{{< pagebreak >}}
 
 ### Veggente delle Ombre
 

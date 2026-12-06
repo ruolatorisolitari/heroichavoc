@@ -21,6 +21,8 @@ frontespizio: |
 
 *L'Insediamento delle Lanterne, situato a nord, rappresenta l'unico rifugio sicuro. Qui, le lanterne alchemiche, alimentate da strani cristalli trovati sotto le paludi, illuminano le strade e proteggono gli abitanti dalle nebbie radioattive. A sud si ergono le Rovine delle Ombre Eterne, antichi complessi tecnologico-magici in cui si crede che i segreti del multiverso siano sigillati. Tuttavia, le Paludi nascondono molto di più: dalle leggende dei Negromanti delle Paludi, una setta che esplora l'arte della resurrezione e la scienza oscura dei non-morti, alle misteriose macchine senzienti che ancora vagano tra le torri distrutte delle civiltà dimenticate.*
 
+{{< pagebreak >}}
+
 # Le Fazioni delle Paludi Maledette
 
 ## Negromanti delle Paludi
@@ -40,6 +42,8 @@ I **Negromanti delle Paludi** non sono solo studiosi delle arti oscure, ma anche
 * **Culto dell'Eterna Profezia**: Il Culto è affascinato dai Negromanti, credendo che la loro capacità di manipolare la morte possa fornire indizi sulle profezie oscure delle rovine. I Negromanti, a loro volta, cercano di sfruttare le visioni del Culto per ottenere vantaggi nel loro campo.  
 * **Dominio dei Draghi**: I Draghi disprezzano i Negromanti e la loro mancanza di rispetto per il ciclo naturale della vita e della morte. I Negromanti, tuttavia, sono intrigati dalla longevità dei draghi e cercano di studiarne i segreti, sebbene con grande cautela.
 
+{{< pagebreak >}}
+
 ## Guardiani delle Ombre Eterne
 
 *Fazione Arcana*
@@ -56,6 +60,8 @@ Questa fazione di stregoni è dedita alla protezione delle Rovine delle Ombre Et
 * **Legione dei Cacciatori di Reliquie**: Il rapporto è teso. Sebbene la Legione cerchi artefatti per preservarli, i Guardiani temono che anche un uso benevolo possa causare catastrofi se i manufatti cadono nelle mani sbagliate.  
 * **Culto dell'Eterna Profezia**: I Guardiani trattano il Culto con cautela, sapendo che le profezie del Culto si intrecciano spesso con i segreti che proteggono. Tuttavia, collaborano quando i fini del Culto coincidono con la loro missione di preservare l’equilibrio.  
 * **Dominio dei Draghi**: I Guardiani rispettano il Dominio per la loro saggezza e il loro ruolo di custodi del mondo naturale. Sebbene abbiano poco contatto diretto, si ritrovano occasionalmente a collaborare per proteggere il mondo da minacce che emergono dalle antiche rovine.
+
+{{< pagebreak >}}
 
 ## Briganti del Fango
 
@@ -82,11 +88,15 @@ Situato nel centro delle Paludi, l'**Insediamento delle Lanterne** è l’ultima
 
 I mercati dell’insediamento vendono strane tecnologie recuperate dalle rovine e rare erbe che crescono solo nelle acque tossiche. È un luogo vibrante ma pericoloso, dove i cacciatori di tesori si mescolano con gli esploratori di scienze proibite.
 
+{{< pagebreak >}}
+
 ## Rovine delle Ombre Eterne
 
 A sud, le **Rovine delle Ombre Eterne** sono un antico complesso di strutture tecnologiche corrotte dal tempo e dalle nebbie. Una volta sede di una civiltà avanzata, queste rovine ospitano macchine semi-senzienti e portali dimensionali sigillati. I **Guardiani delle Ombre Eterne** vegliano su questi luoghi per evitare che le tecnologie lì contenute vengano risvegliate, ma i Negromanti e i briganti cercano costantemente di infrangere le loro difese.
 
 La leggenda narra che nel cuore delle rovine si trovino le **Sale degli Oracoli**, una struttura sotterranea che custodisce macchine capaci di predire il futuro o forse di manipolare la realtà stessa.
+
+{{< pagebreak >}}
 
 ## Nebbie Maledette
 
@@ -105,6 +115,8 @@ L'**Insediamento delle Lanterne** è un centro vivace e pericoloso, situato nel 
 L'**Insediamento delle Lanterne** ha una storia relativamente recente, fondato da esploratori e studiosi in cerca di risorse uniche nelle paludi. Le leggende locali narrano che il primo gruppo di coloni trovò un antico artefatto sepolto nelle acque stagnanti: una lanterna magica che non si spegneva mai. Questa lanterna divenne il simbolo della speranza e della protezione contro le insidie delle paludi, e diede origine al nome dell'insediamento.
 
 Nel corso del tempo, l'**Insediamento delle Lanterne** si è trasformato da semplice avamposto a un centro fiorente per l’alchimia e la magia, grazie alle risorse naturali delle paludi e ai continui ritrovamenti tecnologici. Tuttavia, la presenza costante di creature mutanti, fenomeni magici e il pericolo dei **Negromanti delle Paludi** hanno reso la vita qui una lotta quotidiana per la sopravvivenza.
+
+{{< pagebreak >}}
 
 ## Struttura di Governo
 
@@ -125,6 +137,8 @@ La vita nell'**Insediamento delle Lanterne** è dura e pericolosa, ma anche intr
 * **Cultura**: La popolazione dell'insediamento ha sviluppato una serie di credenze legate alle lanterne e alla protezione della luce. Feste e cerimonie vengono celebrate regolarmente per onorare le fonti di luce, tra cui il **Festival delle Lanterne Perpetue**, che segna il giorno della fondazione dell’insediamento.  
 * **Superstizioni**: La palude è un luogo pericoloso e misterioso, e gli abitanti credono che le creature che la popolano siano guidate da antichi spiriti delle tenebre. Molti credono che se una lanterna si spegne durante la notte, uno spirito delle paludi entrerà nell'insediamento.
 
+{{< pagebreak >}}
+
 ## Tecnologie e Manufatti Unici
 
 L'insediamento è un punto cruciale per la scoperta e lo studio di antiche tecnologie pre-catastrofe. Gli esploratori che ritornano dalle paludi portano con sé frammenti di macchine perdute, che vengono studiate dagli alchimisti e tecnomanti locali.
@@ -134,6 +148,8 @@ L'insediamento è un punto cruciale per la scoperta e lo studio di antiche tecno
 * **Lanterne Infuse**: Le lanterne magiche non sono solo fonti di luce, ma potenti strumenti di protezione contro le creature mutanti. Alcune versioni avanzate sono in grado di respingere spiriti e influssi magici oscuri.  
 * **Macchine Riparatrici**: Alcune macchine recuperate dalle paludi hanno la capacità di autoripararsi grazie a un processo di rigenerazione biomeccanica. Gli abitanti studiano questi dispositivi per capire come replicare tali abilità.  
 * **Cristalli Elettromagnetici**: Trovati spesso vicino alle Rovine delle Ombre Eterne, questi cristalli sono una fonte di energia quasi infinita, ma instabili. Gli alchimisti dell'insediamento li usano per creare dispositivi energetici, anche se con cautela.
+
+{{< pagebreak >}}
 
 ## Fazioni dell'Insediamento
 
@@ -145,6 +161,8 @@ Diverse fazioni influenzano la vita dell'insediamento, ognuna con i propri inter
 * **I Cercatori della Luce Perduta**: Una fazione di esploratori e studiosi che cercano antiche tecnologie e segreti nelle paludi. Sono convinti che esista un grande artefatto capace di illuminare permanentemente l'intera palude, rendendola sicura.  
 * **Le Ombre della Lanterna**: Un gruppo segreto che agisce nell'ombra, cercando di manipolare la politica dell'insediamento per ottenere potere. Si dice che abbiano legami con i **Negromanti delle Paludi**, ma nessuno ha prove concrete.
 
+{{< pagebreak >}}
+
 ## Minacce e problemi attuali
 
 Nonostante la sua importanza, l’**Insediamento delle Lanterne** affronta numerose minacce e problemi, sia interni che esterni.
@@ -152,6 +170,8 @@ Nonostante la sua importanza, l’**Insediamento delle Lanterne** affronta numer
 * **Creature mutanti**: Le paludi brulicano di creature pericolose, mutanti deformi che attaccano senza preavviso. Recentemente, alcune di queste creature hanno mostrato segni di un'intelligenza nascosta, organizzandosi in piccoli gruppi per attaccare le zattere e le barche dell'insediamento.  
 * **Influenze oscure**: Le nebbie delle paludi sembrano essersi addensate negli ultimi tempi, e si dice che le energie magiche che circondano le Rovine delle Ombre Eterne stiano influenzando negativamente i maghi locali.  
 * **Conflitti tra fazioni**: Le varie fazioni all'interno dell’insediamento hanno obiettivi divergenti. I **Cercatori della Luce Perduta** vogliono espandere le loro spedizioni sempre più a fondo nelle paludi, mentre i **Guardiani delle Ombre Eterne** preferiscono un approccio più cauto, temendo che l'apertura di nuove zone possa risvegliare poteri pericolosi.
+
+{{< pagebreak >}}
 
 ## Spedizioni nella Palude
 
@@ -175,6 +195,8 @@ Al centro dell'insediamento si trova il **Cuore delle Lanterne**, il fulcro dell
 * **Torre dei Veggenti:** Un'antica torre usata per studiare le nebbie e le energie arcane che circondano le paludi. Da qui, maghi e scienziati monitorano l'attività magica e gli eventi anomali.  
 * **Archivio dei Veleni:** Una biblioteca dedicata allo studio delle piante tossiche e delle erbe mutanti delle paludi, accessibile solo agli studiosi.
 
+{{< pagebreak >}}
+
 ### Quartiere del Mercato (Sud-Ovest)
 
 Quest'area, situata nel sud-ovest dell'insediamento, è il centro economico dove si tengono scambi commerciali di beni essenziali per la sopravvivenza nelle paludi. Qui si vendono pozioni alchemiche, parti di creature mutanti e manufatti ritrovati nei recessi paludosi.
@@ -195,6 +217,8 @@ Il **Quartiere dei Lavoratori** è dove si concentrano le botteghe degli artigia
 * **Deposito delle Lanterne:** Un magazzino dove vengono custodite le lanterne magiche che illuminano l'insediamento e proteggono gli abitanti dall'oscurità infestata.  
 * **Laboratorio di Smistamento**: Qui vengono catalogati e studiati i materiali trovati nelle paludi, prima che vengano venduti al mercato o usati per esperimenti.
 
+{{< pagebreak >}}
+
 ### Quartiere degli Alchimisti (Nord-Est)
 
 Il **Quartiere degli Alchimisti** è un'area più tranquilla e riservata, dove gli studiosi e gli alchimisti più ricchi risiedono e conducono ricerche. Qui si trovano i laboratori specializzati e le case di chi manipola tecnologie antiche e pericolose.
@@ -204,6 +228,8 @@ Il **Quartiere degli Alchimisti** è un'area più tranquilla e riservata, dove g
 * **Palazzo del Maestro delle Erbe:** La residenza di un'autorità locale, esperta in erbe mutanti e velenose. Qui vengono organizzate spedizioni per raccogliere ingredienti rari nelle paludi.  
 * **Accademia delle Lanterne Magiche:** Un'accademia dove giovani maghi vengono addestrati nell'uso delle lanterne magiche per difendere l'insediamento e per esplorare in sicurezza le terre paludose.  
 * **Villa della Guardiana Temporale:** La dimora di **Lora**, leader dei **Guardiani delle Ombre Eterne**, situata ai margini della zona sicura, da dove controlla le anomalie temporali della regione.
+
+{{< pagebreak >}}
 
 ### Vecchio Borgo (Sud-Est)
 
@@ -224,6 +250,8 @@ Poiché la palude non permette un’agricoltura tradizionale, le zone periferich
 * **Campi di Erbe Fluttuanti:** Un complesso di piattaforme galleggianti dove gli abitanti coltivano erbe medicinali e tossiche, sfruttando le caratteristiche uniche delle acque paludose.  
 * **Zattere della Nebbia:** Piattaforme mobili che si spostano lungo il confine delle paludi, utilizzate per osservare l’attività delle creature paludose e per raccogliere vapori magici che condensano sopra la superficie.  
 * **Piattaforme di Caccia:** Zone galleggianti da cui partono battute di caccia alle creature che infestano le paludi circostanti, spesso dotate di armi alchemiche per difendersi.
+
+{{< pagebreak >}}
 
 ### Strade del Fango e Moli (Varie aree)
 
@@ -312,12 +340,16 @@ Nel terzo e ultimo livello si trovano le **Sale degli Oracoli**, il centro delle
 
 <!-- illustrazione: image4 -->
 
+{{< pagebreak >}}
+
 ### Caratteristiche Principali:
 
 * **Strutture Circolari Intatte**: Le ampie stanze circolari indicano che erano un tempo centri nevralgici per la predizione e manipolazione del futuro. Il design simmetrico e l'integrità strutturale delle sale suggeriscono che siano protette da una qualche forza arcana o tecnologica, prevenendo il decadimento che ha corrotto le altre parti delle rovine.  
 * **Macchine Oracolari e Cristalli Temporali**: Alcune delle stanze circolari contengono macchine oracolari antiche, circondate da cristalli pulsanti di energia arcana. Questi dispositivi potrebbero essere utilizzati per vedere visioni del futuro, ma il prezzo per attivarle è alto: frammenti della vita, del tempo o persino dei ricordi dell’utilizzatore.  
 * **Portali Dimensionali Dormienti**: Nelle sale rettangolari, alcuni portali dimensionali, ora inattivi, si ergono come archi metallici circondati da rune scolpite. Si dice che questi portali conducano a dimensioni parallele o a epoche lontane, ma riattivarli potrebbe avere conseguenze catastrofiche. Alcuni sono difettosi, distorcendo la realtà intorno a loro.  
 * **Correnti Temporali**: A intervalli irregolari, l'energia temporale che scorre in queste sale distorce la percezione del tempo stesso. Gli avventurieri potrebbero trovarsi improvvisamente in un loop temporale o rivivere lo stesso momento più volte prima di riuscire ad avanzare.
+
+{{< pagebreak >}}
 
 ### Incontri Possibili
 
@@ -338,6 +370,8 @@ Nel terzo e ultimo livello si trovano le **Sale degli Oracoli**, il centro delle
 * **Simbolismo Circolare**: Il tema del cerchio è predominante. Le stanze circolari rappresentano cicli temporali, connessioni tra epoche e la ripetizione dell’eterno ritorno. Ogni ciclo potrebbe influenzare le scelte e le azioni dei personaggi.  
 * **Rituali Temporali**: Per accedere alle parti più profonde del livello o sbloccare il potere delle macchine oracolari, gli avventurieri potrebbero dover eseguire rituali intricati che coinvolgono la sincronizzazione temporale, la raccolta di artefatti o la manipolazione delle correnti temporali che attraversano le rovine.
 
+{{< pagebreak >}}
+
 # Esplorare le Paludi Maledette
 
 Per creare una regione delle Paludi Maledette, tira una manciata di d6 su un foglio. Segna dove cade il dado. Il valore sulla faccia visibile corrisponde alla Tipologia di luogo appena tirato. Tira ulteriori d6 per determinare altre caratteristiche, se necessarie.
@@ -352,6 +386,8 @@ Ricordati di porre anche un dado di valore 1 al centro della mappa per rappresen
 | **4** | Radura | Vuoto | Manufatti Bio-meccanici | Medio | Cambio Clima |
 | **5** | Palude | Vuoto | Manoscritto Tecnologico | Elevato | Indizio |
 | **6** | Fiume | Vuoto | Reliquie Interdimensionali | Elevato | Esplorazione Libera |
+
+{{< pagebreak >}}
 
 ## Esplorare i Sentieri delle Paludi
 
@@ -389,6 +425,8 @@ Per creare un dungeon nelle paludi, tira una manciata di d6. Il valore sulla fac
 * **Cripta Radionica**: Un'antica sala funebre, illuminata da cristalli radioattivi che proiettano una luce verdastra. L'energia accumulata nel tempo crea distorsioni magiche che possono essere interpretate come messaggi o indizi.  
 * **Crocevia Necrotech**: Un crocevia in cui convergono passaggi oscuri. Il luogo è impregnato di magia necrotica e tecnologia dimenticata, e la presenza di esperimenti incompleti rende l'atmosfera opprimente.
 
+{{< pagebreak >}}
+
 # Personaggi Non Giocanti
 
 ## 1\. **Morton, il Tecno-Negromante**
@@ -424,6 +462,8 @@ Per creare un dungeon nelle paludi, tira una manciata di d6. Il valore sulla fac
 * **Personalità:** Pragmatica e cinica, Iskra è spinta da un'intensa curiosità scientifica e una certa noncuranza per le vite altrui, se necessario per il progresso. Lavora senza sosta per estrarre nuovi composti dalle piante velenose e dalle acque delle paludi.  
 * **Abilità:** Esperta nella creazione di veleni e pozioni curative avanzate. Le sue conoscenze alchemiche le permettono di creare miscele che alterano la biologia, curando o mutando chi ne fa uso. Ha una connessione profonda con le piante mutanti della palude.
 
+{{< pagebreak >}}
+
 ## 5\. **Xornak, il Guardiano dei Cristalli**
 
 **Ruolo:** Custode delle energie arcane nelle Rovine delle Ombre Eterne
@@ -431,6 +471,8 @@ Per creare un dungeon nelle paludi, tira una manciata di d6. Il valore sulla fac
 * **Aspetto:** Xornak è un uomo robusto, con la pelle che sembra fusa con cristalli verdognoli che spuntano dal suo corpo. Ha occhi luminescenti e indossa un’armatura fatta di frammenti recuperati dalle macchine distrutte delle rovine.  
 * **Personalità:** Silenzioso e riservato, Xornak è profondamente legato alle energie arcane che circolano nelle Rovine. Vede se stesso come il difensore ultimo dei segreti racchiusi nelle Sale degli Oracoli, e la sua lealtà verso i Guardiani è incrollabile.  
 * **Abilità:** Può manipolare i cristalli arcani per creare barriere magiche o lanciare attacchi energetici. Xornak è anche in grado di sentire le fluttuazioni di energia nelle rovine, permettendogli di rilevare intrusioni o cambiamenti magici.
+
+{{< pagebreak >}}
 
 ## 6\. **Sylka, l'Esploratrice dell'Ombra**
 

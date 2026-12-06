@@ -20,6 +20,8 @@ Pensato principalmente per il gioco solitario, *Sovereign Havoc* ti permette di 
 
 *Sovereign Havoc* non è solo una serie di numeri e risorse: è un'estensione della tua storia, una rappresentazione delle scelte e delle conquiste del tuo Eroe. Ogni decisione che prendi può influenzare il futuro del dominio, portandolo alla gloria o alla rovina. Sei pronto a diventare un signore di terre e a guidare il tuo popolo verso un nuovo destino?
 
+{{< pagebreak >}}
+
 ## Precondizioni per accedere al domain play
 
 Per intraprendere la gestione di un dominio in *Heroic Havoc*, il tuo Eroe dovrà prima soddisfare alcune precondizioni. Queste condizioni assicurano che l'accesso al *domain play* sia un risultato significativo, frutto di conquiste, accumulo di risorse o eventi narrativi importanti. Ecco come puoi accedere a questa nuova fase del gioco:
@@ -90,6 +92,8 @@ Questa impostazione iniziale è solo il punto di partenza. Man mano che il tuo d
 
 Per far prosperare il tuo dominio in *Sovereign Havoc*, dovrai gestire con attenzione una serie di risorse chiave. Queste risorse rappresentano la spina dorsale del tuo territorio e sono fondamentali per costruire strutture, mantenere la popolazione e difendere il dominio. Una gestione oculata delle risorse ti permetterà di far crescere il tuo dominio, mentre la carenza o lo spreco di risorse potrebbe portare a gravi problemi.
 
+{{< pagebreak >}}
+
 ### Tipi di Risorse
 
 Il tuo dominio richiede la gestione di diverse risorse principali. Ognuna di queste risorse ha un ruolo specifico e può essere utilizzata in modi diversi per migliorare e proteggere il tuo territorio.
@@ -123,6 +127,8 @@ La gestione delle risorse è il cuore di *Sovereign Havoc*. Bilanciare produzion
 ## Strutture e Miglioramenti
 
 Le strutture costituiscono la base su cui si sviluppa il tuo dominio in *Sovereign Havoc*. Costruire e migliorare edifici non solo rafforza la tua posizione, ma apre anche nuove opportunità per espandere e proteggere il tuo territorio. La gestione delle strutture è fondamentale per garantire la crescita e la prosperità del dominio.
+
+{{< pagebreak >}}
 
 ### Edifici di Base
 
@@ -164,6 +170,8 @@ Oltre a costruire nuovi edifici, puoi investire risorse per migliorare le strutt
   - **Costo del Miglioramento**: 30 unità di Legname, 20 unità di Manodopera, 50 monete d’oro.
 
 Migliorare le strutture del dominio è un investimento strategico che può portare a una maggiore prosperità e a una difesa più solida. Pianifica attentamente quali edifici potenziare in base alle esigenze del tuo dominio e alle sfide che ti attendono.
+
+{{< pagebreak >}}
 
 ## Espandere ed evolvere il Dominio
 
@@ -223,6 +231,8 @@ Quando una minaccia esterna si manifesta, come un esercito invasore o una banda 
 * **Difesa Fallita**: Se le difese cedono, il dominio potrebbe subire danni significativi. Risorse vitali potrebbero essere saccheggiate e la popolazione potrebbe ribellarsi, richiedendo tempo e risorse per ricostruire.
 
 L'espansione e l'evoluzione del dominio in *Sovereign Havoc* sono un riflesso diretto delle tue scelte e azioni. Ogni nuovo territorio conquistato, ogni alleanza forgiata e ogni minaccia respinta contribuisce a scrivere la storia del tuo dominio, rendendolo un luogo di potere e di opportunità—o un campo di battaglia per sopravvivere.
+
+{{< pagebreak >}}
 
 # Gestione del Dominio in Solitario
 
@@ -451,6 +461,8 @@ Quando si verificano problemi interni, puoi utilizzare le seguenti tabelle d66 p
 | **65** | **Rivolta su Larga Scala** | Una rivolta massiccia minaccia di abbattere il tuo governo. Usa una Prova di Combattimento Ravvicinato con penalità di \-4 per reprimere. Se fallisci, il dominio è scosso da violenze e perdite enormi. |
 | **66** | **Scisma Religioso** | Un conflitto religioso divide il dominio, portando a scontri violenti. Usa una Prova di Diplomazia con penalità di \-4 per risolvere. Se fallisci, perdi 2d6 unità di Manodopera e subisci una riduzione delle risorse. |
 
+{{< pagebreak >}}
+
 # Eserciti e Battaglie in Solitario
 
 Una parte cruciale della gestione di un dominio in *Sovereign Havoc* è la capacità di difenderlo e di espandere i suoi confini attraverso la forza militare. La creazione e il mantenimento di un esercito non solo proteggono il territorio dalle minacce esterne, ma consentono anche di esercitare pressione sui nemici, conquistare nuovi territori e risolvere conflitti con la forza. In questa sezione, esploreremo come reclutare e mantenere truppe, nonché le diverse tipologie di unità militari disponibili.
@@ -510,6 +522,8 @@ Diverse tipologie di truppe offrono vantaggi unici in battaglia. La scelta delle
   * **Ruolo**: I mercenari sono combattenti professionisti che offrono i loro servizi in cambio di oro. Sono utili per rinforzare rapidamente le tue fila senza impegnare la manodopera del dominio.  
   * **Vantaggi**: Non consumano risorse come cibo; reclutamento rapido e flessibile.  
   * **Svantaggi**: Costi di mantenimento più alti; fedeltà limitata al pagamento regolare.
+
+{{< pagebreak >}}
 
 ## Risoluzione delle Battaglie
 
@@ -584,6 +598,8 @@ Le seguenti tabelle d66 ti aiuteranno a determinare gli esiti specifici delle ba
 | **64** | **Difesa Sostenuta** | Le tue truppe resistono con fermezza alle ondate nemiche. Aumenta la tua TENACIA di 1d6 punti per la durata della battaglia. |
 | **65** | **Accerchiamento** | Riesci ad accerchiare il nemico, tagliando ogni via di fuga. Aumenta la tua Forza d'Attacco di 4 punti e guadagna risorse extra in caso di vittoria. |
 | **66** | **Fuga Caotica** | Il nemico è in rotta totale. Aumenta il morale delle tue truppe di 2 punti e recupera 1d6 unità di risorse dal bottino lasciato indietro. |
+
+{{< pagebreak >}}
 
 ## Gestione delle Perdite e delle Vittorie
 
@@ -791,6 +807,8 @@ Le azioni e le scelte dell'Eroe non si limitano a impatti immediati; esse posson
 ### Evoluzione del Dominio
 
 Ogni decisione presa dall'Eroe, dalle battaglie combattute alle missioni completate, contribuisce all'evoluzione del dominio. Questi cambiamenti si riflettono nelle risorse disponibili, nella popolazione, e nelle alleanze formate o distrutte.
+
+{{< pagebreak >}}
 
 #### Sviluppo delle Risorse
 
@@ -1066,6 +1084,8 @@ Questo strumento permette di generare nuovi domini che l'Eroe può incontrare, c
 | **65** | **Oasi del Deserto** | Un piccolo dominio situato intorno a un'oasi. Essenziale per il commercio nel deserto, ma vulnerabile a incursioni e siccità. |
 | **66** | **Biblioteca dei Sogni** | Un luogo sacro dove i sogni prendono forma. Offre risorse magiche uniche, ma richiede sacrifici o cerimonie per essere utilizzata. |
 
+{{< pagebreak >}}
+
 ### Generazione di PNG e Situazioni
 
 Oltre ai domini, è importante popolare il mondo con personaggi non giocanti (PNG) interessanti e situazioni che arricchiscono la narrativa. Questo generatore aiuta a creare PNG con motivazioni, abilità, e sfide uniche che l'Eroe può incontrare.
@@ -1121,6 +1141,8 @@ Ogni giocatore ha le proprie preferenze narrative e stilistiche.
 * **Ambiente Gotico**: Personalizza il gioco con temi oscuri e inquietanti, dove il dominio potrebbe essere una fortezza gotica, l'Eroe potrebbe affrontare creature della notte, e gli eventi potrebbero includere maledizioni antiche o spiriti vendicativi.  
 * **Terra Selvaggia**: Un'ambientazione primitiva dove il dominio è una tribù nomade, l'Eroe è un cacciatore, e gli eventi includono lotte per la sopravvivenza contro bestie feroci o tribù rivali.  
 * **High Fantasy**: Espandi il mondo con domini magici, dove l'Eroe può essere un mago potente e gli eventi includono battaglie contro draghi o la scoperta di artefatti leggendari.
+
+{{< pagebreak >}}
 
 # Esempi di Dominio per il Gioco Solitario
 
@@ -1308,6 +1330,8 @@ Utilizza le schede di gestione del dominio per tenere traccia delle risorse, del
 * **Adatta il Livello di Difficoltà**: Se trovi il gioco troppo facile o troppo difficile, adatta il livello di difficoltà. Puoi aumentare la frequenza degli eventi negativi, rendere le battaglie più impegnative, o limitare le risorse disponibili. Al contrario, se vuoi un'esperienza più rilassata, puoi ridurre la difficoltà per concentrarti sulla narrazione e lo sviluppo del dominio.  
 * **Usa il Diario dell'Eroe**: Mantieni un diario dell'Eroe per annotare le sue avventure, le decisioni importanti, e l'evoluzione del dominio. Questo non solo ti aiuterà a ricordare gli eventi passati, ma arricchirà la narrazione del tuo gioco e ti offrirà spunti per future avventure.  
 * **Esplora i Limiti del Tuo Dominio**: Non aver paura di spingere i confini del tuo dominio. Esplora territori inesplorati, affronta minacce imponenti, e prendi decisioni rischiose. Le migliori storie nascono spesso da momenti di crisi e di coraggio, quindi osa sperimentare.
+
+{{< pagebreak >}}
 
 ## Regole Opzionali
 
