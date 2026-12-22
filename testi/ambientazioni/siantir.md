@@ -1,5 +1,6 @@
 ---
 title: "Síantír, le Isole di Nebbia"
+due_colonne: [Creature di Síantír]
 frontespizio: |
   ## Un'ambientazione per
 
@@ -327,6 +328,7 @@ Un'antica sentinella degli Aos Sí, legata al Grande Sí da un patto stipulato p
 ## Nota per l'Uso
 
 Il Grande Sí funziona meglio come destinazione di una singola sessione intensa, non come dungeon da svuotare stanza per stanza. Il vero premio non è il bottino, ma la scelta finale: prendere il calderone significa violare un patto antico quanto Síantír stesso, con conseguenze che possono alimentare intere campagne successive (il velo che si assottiglia ulteriormente, il Buon Vicinato che ritira la propria tolleranza verso i Tuath, la Caccia Selvaggia che si fa più frequente).
+
 # Tecnologia e Usi
 
 Síantír non conosce macchine né civiltà perdute da riscoprire: la sua "tecnologia" è fatta di saperi tramandati oralmente, incisioni rituali e un solo materiale che il Buon Vicinato non può ignorare. Non è progresso nel senso in cui lo intenderebbe Arcanastrum: è un equilibrio negoziato ogni giorno tra i Tuath e ciò che vive oltre il Velo.
@@ -366,6 +368,7 @@ Non tutta la "tecnologia" di Síantír richiede un fabbro o un druido. La maggio
 ## Nota per l'Uso
 
 Nessuna di queste pratiche è garantita: funzionano quasi sempre, il che a Síantír vuol dire che funzionano abbastanza da essere prese sul serio, e abbastanza raramente da lasciare sempre un margine di dubbio. È in quel margine che nascono le avventure.
+
 # Fazioni e Politica
 
 Oltre alle fazioni locali già descritte per ciascun insediamento, due forze attraversano tutto il continente e ne influenzano gli equilibri.
@@ -445,6 +448,7 @@ L'economia di Síantír è piccola e concentrata, ben diversa dalla rete di citt
 ***Scorta di Carovane***: Il trasporto di lana, ferro freddo e pellicce tra Dúnbrigh, Cráglinn e Ard Ciar attraversa brughiere non sempre sicure, offrendo lavoro costante a chi sa maneggiare un'arma.
 
 ***Commercianti di Doni dell'Altrove***: Un mestiere ambiguo, potenzialmente lucroso, che espone chi lo pratica sia alla legge incerta del Concilio sia all'attenzione, ben più concreta, del Buon Vicinato.
+
 # Artefatti
 
 Síantír non produce artefatti come li intende Arcanastrum: non ci sono forge Thranir né tecnologie perdute da riscoprire. Ciò che qui viene chiamato "manufatto" nasce quasi sempre da un contatto diretto con l'Altrove, un patto, un furto, o un dono mai del tutto disinteressato del Buon Vicinato. Possederne uno significa quasi sempre restare in debito con qualcosa che non dimentica.
@@ -548,6 +552,7 @@ Oltre ai tre insediamenti e al Grande Sí, Síantír nasconde luoghi che nessuna
 ## Nota per l'Uso
 
 Nessuna di queste aree ha bisogno di essere risolta o "ripulita": sono pensate per restare pericolose anche dopo una visita, pronte per essere riutilizzate in avventure successive.
+
 # Generatore di Personaggi
 
 Questo generatore permette di creare PNG o ispirazioni per i propri personaggi, adattati all'ambientazione gaelica di Síantír. Le tabelle sottostanti includono razze, nomi, tratti e comportamenti coerenti con il mondo descritto nei capitoli precedenti.
@@ -860,6 +865,7 @@ Il Cacciatore appare a cavallo, avvolto in un mantello che sembra fatto della st
 ## Nota per l'Uso
 
 Queste tre creature (il Custode del Cuore, Fintan, il Cacciatore) non vanno pensate come nemici da bilanciare in un combattimento equo: sono presenze che superano la scala delle creature ordinarie di Síantír, pensate per essere incontrate poche volte in una campagna, e per lasciare un segno quando accade. Sei incoraggiato ad adattarne stile e conseguenze alle tue esigenze narrative più che a trattarle come semplici blocchi di statistiche da sconfiggere.
+
 # Incontri
 
 Le tabelle di Dúnbrigh, Cráglinn e Ard Ciar, nei rispettivi capitoli, coprono gli incontri urbani. Quella che segue copre le terre selvagge di Síantír, segmentata per zona geografica.
@@ -883,6 +889,7 @@ Tira 2d6 e consulta la colonna corrispondente alla zona in cui si trova il tuo g
 ## Nota per l'Uso
 
 Le voci di questa tabella danno per scontato che tu conosca i capitoli *Creature Rare e Leggendarie*, *Il Grande Sí* e *Aree Inesplorate*: molte di esse funzionano meglio come indizio o presagio che come scontro immediato, specialmente ai due estremi della tabella.
+
 # Creature di Síantír
 
 *Le creature uniche e leggendarie (il Custode del Cuore, Fintan, il Cacciatore) hanno le proprie schede nel capitolo* Creature Rare e Leggendarie*, e non sono ripetute qui.*

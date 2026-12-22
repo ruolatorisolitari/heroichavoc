@@ -71,10 +71,14 @@ Markdown di pandoc. Convenzioni:
   tabelle normali.
 - `{{< pagebreak >}}` su una riga sola: salto pagina. `::: {.keep}` ... `:::`:
   contenuto tenuto sulla stessa pagina.
-- Immagini: `![didascalia](../../impaginazione/arte/<id>/file.png)`, oppure
-  meglio come tavole nel file libro (`plates`), così il Markdown resta pulito.
+- Illustrazioni: `![](../../impaginazione/arte/<id>/file.png){.formato}`, da
+  sole in un paragrafo. Il formato decide la composizione (sezione 6,
+  "Illustrazioni"). Un'immagine senza formato resta com'è, adattata alla
+  colonna.
 - Dove un'illustrazione dell'edizione originale manca, il segnaposto è
   `<!-- illustrazione: imageN -->`.
+- Una riga vuota prima di ogni titolo `#`: senza, pandoc lo legge come testo
+  del paragrafo sopra (in Síantír sei capitoli sparivano così).
 
 Un testo che arriva da Google Docs (File > Scarica > Markdown) si ripulisce
 con:
@@ -105,6 +109,18 @@ md-typst-book build --print impaginazione/libri/arcanastrum.yml
 # -> edizione di stampa: 6.125 x 9.25 in, abbondanza, pagine pari, controllo margini KDP
 md-typst-book build impaginazione/libri/arcanastrum.yml -o /tmp/arcanastrum.pdf
 ```
+
+Prima di consegnare un provino, compila con:
+
+```sh
+python3 strumenti/rifinisci.py impaginazione/libri/siantir.yml
+```
+
+Compila come `md-typst-book build` e in più cerca nel PDF i paragrafi
+spezzati tra due pagine con meno di 3 righe da una delle due parti; li
+segna in `impaginazione/libri/<id>.interi` (va nel commit) e ricompila
+finché non ne resta nessuno. Dopo una modifica al testo, `--da-capo`
+riparte da un elenco vuoto.
 
 Riferimento completo delle chiavi del file libro:
 [docs/book-file.md](https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md).
@@ -152,7 +168,8 @@ Font, tutti OFL, in `temi/havoc/fonts/`: Alegreya (istanze statiche
 ricavate dal font variabile di Google Fonts), Jolly Lodger, Almendra SC.
 
 Opzioni da usare nel file libro (`options:`): `version`, `date` (sul
-frontespizio), `title_line`, `title_fit` (titolo e sottotitolo larghi uguali,
+frontespizio), `title_line`, `title_lines` (titolo lungo su due righe, come
+Síantír), `title_fit` (titolo e sottotitolo larghi uguali,
 come Heroic Havoc 1.6), `chapter_break: false` quando i salti pagina sono
 nel sorgente (testi venuti da Google Docs), `credits: none`,
 `table_small_from` (da quante colonne le tabelle scendono a 8 pt). Le altre
@@ -167,11 +184,43 @@ Convenzioni del Markdown che il tema riconosce (`temi/havoc/filter.lua`):
 - L'allineamento delle colonne delle tabelle viene dal sorgente (`:---:`
   centrato, il resto a sinistra).
 
+### Regole di impaginazione
+
+Valgono per tutti i titoli, senza interventi a mano:
+
+- Il sommario sta su una pagina sola con crediti e licenza: se le voci sono
+  troppe si stringono, prima l'interlinea e poi il corpo.
+- Niente righe isolate né pezzi di paragrafo di meno di 3 righe in fondo o
+  in cima alla pagina (righe isolate: Typst; pezzi di due righe:
+  `strumenti/rifinisci.py`).
+- Una voce di elenco non si spezza mai; un elenco fino a 6 voci
+  (`list_keep_items`), come la scheda di una creatura, sta tutto sulla
+  stessa pagina.
+- Bestiario su due colonne: 2 voci per colonna, 4 per pagina
+  (`voci_per_colonna` nel blocco YAML del sorgente per cambiarlo).
+
+### Illustrazioni
+
+Le misure vengono da Bjornfell 1.0. Ogni formato è una classe
+sull'immagine nel sorgente:
+
+| Formato | Composizione | Pixel del file |
+| --- | --- | --- |
+| `.banner` | scena a tutta colonna, 339 x 194 pt (7:4), tra i paragrafi | 1792 x 1024 |
+| `.vignetta` | tondo centrato da 185 pt (`vignetta_size`), sfondo bianco | 1024 x 1024 |
+| `.tavola` | quadrato a tutta colonna su una pagina sua, col numero di pagina | 1536 x 1536 o più |
+| `.mappa` | pagina intera al vivo, senza numero | 1875 x 2775 (6,25 x 9,25 in a 300 dpi) |
+
+Le mappe al vivo toccano il margine interno: nell'edizione di stampa il
+controllo dei margini KDP le segnala, ed è atteso (l'arte al vivo può
+arrivare alla piega, il testo no). Le illustrazioni si aggiungono quando
+il testo è impaginato e definitivo, nei vuoti che restano.
+
 Un supplemento nuovo: `theme: havoc` con `subtitle` e `title_line: true`
 (ambientazione), oppure `theme: havoc-gazetteer` con
 `subtitle: "Un gazetteer per"`.
 
-Non ancora riprodotti: illustrazioni e mappe (sono nel Drive), la pagina
+Non ancora riprodotti: le illustrazioni e le mappe dei titoli pubblicati (sono nel Drive), la pagina
 con la mappa dopo il frontespizio dei gazetteer (si fa con `plates`), le
 copertine (`cover`).
 
@@ -184,11 +233,12 @@ copertine (`cover`).
   dell'edizione digitale, senza illustrazioni, e tra parentesi quelle del
   PDF pubblicato con le illustrazioni: Heroic Havoc 83 (88), Sovereign
   Havoc 99, Marches Havoc 36, Arcanastrum 46 (77), Bjornfell 83 (89),
-  Síantír 71, Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
+  Síantír 76, Paludi Maledette 59 (67), Foresta Incantata 40 (51), Oasi di
   Nalshaghrik 40 (41). Il testo di Bjornfell cade sulle stesse linee di
   base dell'originale.
 - La Foresta Incantata viene dall'edizione 1.0 (cartella `markdown/` del
   Drive, dicembre 2024), più recente della bozza di marzo 2024.
+- Síantír ha il primo provino con la veste di Bjornfell, senza illustrazioni.
 - Le illustrazioni, le mappe e le copertine sono ancora nel Drive
   (`Arcanastrum/`), non nel repo.
 

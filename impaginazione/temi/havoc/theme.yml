@@ -31,6 +31,8 @@ options:
   table_small_from: 99        # da quante colonne scendere a 8 pt (Heroic Havoc 1.6: 5)
   table_small_size: 8pt
   table_shade: "#efefef"
+  list_keep_items: 6          # elenchi fino a 6 voci tutti sulla stessa pagina
+  vignetta_size: 185pt        # diametro dei tondi delle illustrazioni (Bjornfell: 170-185)
   title_style: core           # frontespizio: core o gazetteer
   title_line: false           # riga "Heroic Havoc" in Jolly Lodger 40 sotto il sottotitolo
   title_font: Jolly Lodger

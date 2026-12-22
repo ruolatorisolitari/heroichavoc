@@ -61,9 +61,19 @@
     _at(203pt, _fit(meta.title, tf, fit, stroke: 1.2pt))
     if meta.subtitle != none { _at(236pt, _fit(meta.subtitle, sf, fit, base: 22pt, stroke: 0.5pt)) }
   } else {
-    _at(203pt, text(font: tf, size: opt(o, "title_size", 72pt), meta.title))
-    if meta.subtitle != none { _at(259pt, text(font: sf, size: 22pt, meta.subtitle)) }
-    if opt(o, "title_line", false) { _at(307pt, text(font: tf, size: 40pt, "Heroic Havoc")) }
+    // `title_lines` (Síantír): titolo su due righe, la seconda in Jolly
+    // Lodger più piccolo; sottotitolo e "Heroic Havoc" scendono di conseguenza.
+    let lines = opt(o, "title_lines", none)
+    let dy = 0pt
+    if lines != none {
+      _at(203pt, text(font: tf, size: opt(o, "title_size", 72pt), lines.at(0)))
+      dy = opt(o, "title_second_gap", 50pt)
+      _at(203pt + dy, text(font: tf, size: opt(o, "title_second_size", 44pt), lines.at(1)))
+    } else {
+      _at(203pt, text(font: tf, size: opt(o, "title_size", 72pt), meta.title))
+    }
+    if meta.subtitle != none { _at(259pt + dy, text(font: sf, size: 22pt, meta.subtitle)) }
+    if opt(o, "title_line", false) { _at(307pt + dy, text(font: tf, size: 40pt, "Heroic Havoc")) }
   }
   let v = opt(o, "version", none)
   set text(size: 10pt)
@@ -100,13 +110,15 @@
 
 // Sommario: titolo come un capitolo, voci Alegreya Bold 10 ogni 16.6 pt
 // con i puntini; sotto, crediti e licenza (`credits: contents`), come in
-// Bjornfell e nei gazetteer. Ha il numero di pagina.
-#let contents-page(meta, o) = page({
+// Bjornfell e nei gazetteer. Ha il numero di pagina. Sta sempre su una
+// pagina sola: se le voci sono troppe, si stringono (prima l'interlinea,
+// poi il corpo) finché crediti e licenza non entrano.
+#let _contents-body(meta, o, spacing, size) = {
   if opt(o, "contents", true) {
     block(below: opt(o, "chapter_below", 15.4pt), text(weight: 900, size: opt(o, "chapter_size", 16pt),
       opt(o, "contents_title", "Sommario")))
-    show outline.entry: set text(weight: 700)
-    show outline.entry: set block(spacing: opt(o, "contents_spacing", 2.99pt))
+    show outline.entry: set text(weight: 700, size: size)
+    show outline.entry: set block(spacing: spacing)
     set outline.entry(fill: repeat([.], gap: 0.5pt))
     outline(title: none, depth: opt(o, "contents_depth", 1))
   }
@@ -116,7 +128,45 @@
     credits-block(meta)
     v(opt(o, "credits_foot", 4pt))
   }
-})
+}
+
+#let contents-page(meta, o) = page(layout(region => {
+  let sp = opt(o, "contents_spacing", 2.99pt)
+  let steps = ((sp, 10pt), (2pt, 10pt), (1pt, 10pt), (0pt, 10pt), (0pt, 9pt), (-1pt, 9pt), (-1pt, 8pt))
+  let pick = steps.last()
+  for (s, z) in steps {
+    if measure(block(width: region.width, _contents-body(meta, o, s, z))).height <= region.height {
+      pick = (s, z)
+      break
+    }
+  }
+  _contents-body(meta, o, pick.at(0), pick.at(1))
+}))
+
+// Paragrafo da non spezzare (filter.lua, file .interi).
+#let par-intero(body) = context block(breakable: false, above: par.spacing, below: par.spacing, body)
+
+// Illustrazioni (classi sulle immagini del sorgente, vedi filter.lua),
+// con le misure di Bjornfell 1.0: scena a tutta colonna (339 x 194 pt),
+// tondo da 175-185 pt, tavola quadrata a tutta colonna su una pagina sua,
+// mappa a pagina intera al vivo.
+#let ill-banner(path) = block(above: 14pt, below: 14pt, breakable: false, width: 100%,
+  image(path, width: 100%))
+
+#let ill-vignetta(path) = context block(above: 14pt, below: 14pt, breakable: false, width: 100%,
+  align(center, image(path, width: _opt.get().at("vignetta_size", default: 185pt))))
+
+#let ill-tavola(path) = {
+  pagebreak(weak: true)
+  block(width: 100%, height: 100%, breakable: false, align(center + horizon, image(path, width: 100%)))
+  pagebreak(weak: true)
+}
+
+#let ill-mappa(path) = {
+  pagebreak(weak: true)
+  page(header: none, footer: none, margin: 0pt,
+    image(path, width: 100%, height: 100%, fit: "cover"))
+}
 
 #let book(meta, body) = {
   setup(meta)
@@ -144,6 +194,23 @@
   set par(justify: opt(o, "justify", false), leading: opt(o, "leading", 2.04pt),
     spacing: opt(o, "paragraph_spacing", 14.09pt))
   set strong(delta: 200)
+  // Niente righe isolate in cima o in fondo alla pagina; una voce di
+  // elenco non si spezza tra due pagine (sono brevi: un pezzo di due righe
+  // in cima alla pagina sembra una riga orfana). I pezzi di due righe dei
+  // paragrafi lunghi li trova strumenti/controlla_pdf.py; si sistemano con
+  // ::: {.keep} nel sorgente.
+  set text(costs: (widow: 1000%, orphan: 1000%))
+  // Elenchi brevi (fino a `list_keep_items` voci, come le schede delle
+  // creature) tutti sulla stessa pagina; in quelli lunghi ogni voce resta
+  // intera.
+  show list: it => if it.children.len() <= opt(o, "list_keep_items", 6) {
+    block(breakable: false, it)
+  } else {
+    context {
+      let gap = if it.tight { par.leading } else { par.spacing }
+      for c in it.children { block(breakable: false, above: gap, below: gap, list(tight: it.tight, c)) }
+    }
+  }
 
   set list(marker: _bullet(o), indent: opt(o, "list_indent", 15pt), body-indent: opt(o, "list_body_indent", 16.1pt),
     spacing: opt(o, "list_spacing", auto))
