@@ -1,0 +1,20 @@
+# Numeri di Arcane Almanac. Stesse chiavi di titoli-ufficiali.yml.
+- title: Vol. 1
+  genere: Arcane Almanac
+  copertina: arcane-almanac-1.jpg
+  testo: >-
+    Pozioni misteriose dai poteri incantati, incontri straordinari con creature
+    oscure e pericolose, mappe di dungeon generate casualmente, incantesimi
+    magici da apprendere e molto altro ancora!
+  pdf: https://ruolatorisolitari.itch.io/arcane-almanac
+  carta: https://www.amazon.it/dp/B0CP4DH8Q4
+
+- title: Vol. 2
+  genere: Arcane Almanac
+  copertina: arcane-almanac-2.jpg
+  testo: >-
+    Sistema magico con reagenti, regole per i compagni animali, regole espanse
+    per la generazione di creature, sistema di mappa alternativo per esplorare
+    le Lande, tabelle per la gestione degli incontri cittadini.
+  pdf: https://ruolatorisolitari.itch.io/arcane-almanac/devlog/762356/arcane-almanac-vol-2
+  carta: https://www.amazon.it/dp/B0D94MWMST

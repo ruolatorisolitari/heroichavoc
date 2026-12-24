@@ -1,0 +1,21 @@
+```{=html}
+<div class="titoli list">
+<% for (const t of items) { %>
+<article class="titolo" <%= metadataAttrs(t) %>>
+  <% if (t.copertina) { %>
+  <img class="copertina" src="assets/copertine/<%= t.copertina %>" alt="Copertina di <%= t.title %>" loading="lazy">
+  <% } else { %>
+  <div class="copertina copertina-testo" aria-hidden="true"><%= t.title %></div>
+  <% } %>
+  <div>
+    <h3><%= t.title %></h3>
+    <p class="genere"><%= t.genere %><% if (t.autore) { %>, di <%= t.autore %><% } %></p>
+    <p><%= t.testo %></p>
+    <% if (t.pdf) { %><a class="btn btn-havoc" href="<%= t.pdf %>">PDF</a><% } %>
+    <% if (t.carta) { %><a class="btn btn-havoc-vuoto" href="<%= t.carta %>">Cartaceo</a><% } %>
+    <% if (t.pagina) { %><a class="btn btn-havoc" href="<%= t.pagina %>">Scopri la zine</a><% } %>
+  </div>
+</article>
+<% } %>
+</div>
+```

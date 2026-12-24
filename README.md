@@ -31,6 +31,11 @@ md-typst-book build --print impaginazione/libri/arcanastrum.yml   # PDF di stamp
 Stati dei titoli, convenzioni del Markdown, tema e rilasci:
 [PIPELINE.md](PIPELINE.md).
 
+## Sito e SRD
+
+La vetrina e l'SRD sono in `sito/`, compilati con Quarto; l'SRD si genera dal
+sorgente del regolamento. Istruzioni: [sito/README.md](sito/README.md).
+
 ## Licenza
 
 I testi sono rilasciati con licenza Creative Commons Attribuzione -

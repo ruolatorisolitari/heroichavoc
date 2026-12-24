@@ -1,0 +1,8 @@
+<script>
+// Porta i link agli altri formati in cima alla colonna dell'indice.
+document.addEventListener("DOMContentLoaded", function () {
+  var colonna = document.getElementById("quarto-margin-sidebar");
+  var formati = document.querySelector(".quarto-alternate-formats");
+  if (colonna && formati) colonna.insertBefore(formati, colonna.firstChild);
+});
+</script>

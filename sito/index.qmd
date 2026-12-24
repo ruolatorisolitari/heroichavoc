@@ -1,0 +1,40 @@
+---
+pagetitle: "Heroic Havoc: gioco di ruolo fantasy in solitario"
+page-layout: full
+toc: false
+aliases: [home-page.html]
+listing:
+  - id: ufficiali
+    contents: titoli-ufficiali.yml
+    template: assets/titoli.ejs
+    sort: false
+  - id: terzi
+    contents: titoli-terzi.yml
+    template: assets/titoli.ejs
+    sort: false
+---
+
+::: {.apertura}
+# ![Heroic Havoc, GDR solitario fantasy](assets/img/logo-giallo.png) {.unnumbered .unlisted}
+
+Ricordi quell'emozione e quell'incredibile senso di avventura quando hai affrontato il tuo primo librogame? E se ti dicessimo che ora puoi rivivere quell'esperienza senza una trama predefinita?
+
+[Gioca subito con l'SRD](srd/index.qmd){.btn .btn-havoc}
+[Scarica il gioco](https://ruolatorisolitari.itch.io/heroic-havoc){.btn .btn-havoc-vuoto}
+:::
+
+::: {.presentazione}
+Questo regolamento si basa sulla più famosa serie di librogame degli anni '80, aggiungendo solo ciò che serve per aggiungere un tocco di profondità e qualche strumento per consentirti di giocare da solo. La creazione del tuo personaggio richiederà solo pochi minuti. E potrai immergerti nell'avventura!
+
+Heroic Havoc è un progetto di Ruolatori Solitari, il portale dei giocatori di ruolo solisti. [Visita la nostra pagina](https://www.ruolatorisolitari.it/)!
+:::
+
+## Uscite ufficiali
+
+::: {#ufficiali}
+:::
+
+## Materiali di terze parti
+
+::: {#terzi}
+:::

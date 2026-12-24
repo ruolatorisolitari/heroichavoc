@@ -36,9 +36,10 @@ impaginazione/
   temi/havoc-gazetteer/   tema dei gazetteer (estende havoc)
   copertine/<id>.pdf      copertina dell'edizione digitale (una pagina, 6 x 9 in)
   arte/<id>/              illustrazioni e mappe usate come tavole
-strumenti/                script di servizio (normalizza_gdocs.py)
+sito/                     vetrina e SRD con Quarto (vedi sito/README.md)
+strumenti/                script di servizio (normalizza_gdocs.py, rifinisci.py, genera_srd.py)
 catalogo.yml              stato redazionale dei titoli
-.github/workflows/        compila.yml (controllo), rilascio-libro.yml (release)
+.github/workflows/        compila.yml (controllo), rilascio-libro.yml (release), sito.yml (sito)
 ```
 
 ## 3. Stati di un titolo
@@ -223,6 +224,17 @@ Un supplemento nuovo: `theme: havoc` con `subtitle` e `title_line: true`
 Non ancora riprodotti: le illustrazioni e le mappe dei titoli pubblicati (sono nel Drive), la pagina
 con la mappa dopo il frontespizio dei gazetteer (si fa con `plates`), le
 copertine (`cover`).
+
+### Sul web
+
+Il sito (`sito/`) riprende la stessa veste: Alegreya, Jolly Lodger per i
+titoli di pagina, Almendra SC per i sottotitoli, tabelle a righe alterne
+#efefef, bestiario su due colonne; in più il giallo del logo (#ffe600) su
+nero. L'SRD non è un testo a parte: si genera da
+`testi/regolamento/heroic-havoc.md`, quindi una correzione al regolamento
+aggiorna libro e SRD insieme. Se cambiano i capitoli del regolamento,
+aggiorna `PAGINE` in `strumenti/genera_srd.py`. Istruzioni in
+[sito/README.md](sito/README.md).
 
 ## 7. Stato (2026-12-06)
 

@@ -1,0 +1,34 @@
+---
+title: "Licenza"
+---
+
+Heroic Havoc è rilasciato con licenza [Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale](https://creativecommons.org/licenses/by-sa/4.0/deed.it).
+
+![](assets/img/cc-by-sa.png){width=150px fig-alt="CC BY-SA"}
+
+## Tu sei libero di
+
+- **Condividere:** riprodurre, distribuire, comunicare al pubblico, esporre in pubblico, rappresentare, eseguire e recitare questo materiale con qualsiasi mezzo e formato per qualsiasi fine, anche commerciale.
+- **Modificare:** remixare, trasformare il materiale e basarti su di esso per le tue opere per qualsiasi fine, anche commerciale.
+
+Il licenziante non può revocare questi diritti fintanto che tu rispetti i termini della licenza.
+
+## Alle seguenti condizioni
+
+- **Attribuzione:** devi riconoscere una menzione di paternità adeguata, fornire un link alla licenza e indicare se sono state effettuate delle modifiche. Puoi fare ciò in qualsiasi maniera ragionevole possibile, ma non con modalità tali da suggerire che il licenziante avalli te o il tuo utilizzo del materiale.
+- **StessaLicenza:** se remixi, trasformi il materiale o ti basi su di esso, devi distribuire i tuoi contributi con la stessa licenza del materiale originario.
+- **Divieto di restrizioni aggiuntive:** non puoi applicare termini legali o misure tecnologiche che impongano ad altri soggetti dei vincoli giuridici su quanto la licenza consente loro di fare.
+
+## Note
+
+Non sei tenuto a rispettare i termini della licenza per quelle componenti del materiale che siano in pubblico dominio o nei casi in cui il tuo utilizzo sia consentito da una eccezione o limitazione prevista dalla legge.
+
+Non sono fornite garanzie. La licenza può non conferirti tutte le autorizzazioni necessarie per l'utilizzo che ti prefiggi. Ad esempio, diritti di terzi come i diritti all'immagine, alla riservatezza e i diritti morali potrebbero restringere gli usi che ti prefiggi sul materiale.
+
+## Logo di compatibilità
+
+Se rispetti le condizioni di cui sopra puoi produrre modifiche, espansioni, materiale aggiuntivo, perfino tue edizioni di Heroic Havoc, anche a scopo commerciale.
+
+Puoi utilizzare il logo di compatibilità, disponibile [in PNG](assets/img/compatibile.png) e, negli altri formati, [in questa cartella](https://drive.google.com/drive/folders/1F_G7xrFPoeP7TbE56POdyw02mxR0Y-l7?usp=sharing). Il logo utilizza [un'icona](https://game-icons.net/1x1/skoll/gladius.html) di [Lorc](https://lorcblog.blogspot.com/) rilasciata sotto licenza CC-BY 3.0.
+
+![](assets/img/compatibile.png){.logo-compatibile fig-alt="Logo: Compatibile con Heroic Havoc"}

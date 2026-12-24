@@ -1,0 +1,9 @@
+/* Font della linea Heroic Havoc (OFL), gli stessi del tema di stampa in
+   impaginazione/temi/havoc/fonts/, serviti dal sito senza Google Fonts. */
+@font-face { font-family: "Alegreya"; font-weight: 400 500; font-style: normal; font-display: swap; src: url("fonts/Alegreya-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya"; font-weight: 400 500; font-style: italic; font-display: swap; src: url("fonts/Alegreya-MediumItalic.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya"; font-weight: 600 700; font-style: normal; font-display: swap; src: url("fonts/Alegreya-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya"; font-weight: 600 700; font-style: italic; font-display: swap; src: url("fonts/Alegreya-BoldItalic.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya"; font-weight: 800 900; font-style: normal; font-display: swap; src: url("fonts/Alegreya-Black.woff2") format("woff2"); }
+@font-face { font-family: "Jolly Lodger"; font-display: swap; src: url("fonts/JollyLodger-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Almendra SC"; font-display: swap; src: url("fonts/AlmendraSC-Regular.woff2") format("woff2"); }
