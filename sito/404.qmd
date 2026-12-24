@@ -1,0 +1,7 @@
+---
+title: "Pagina non trovata"
+toc: false
+search: false
+---
+
+Questo sentiero non porta da nessuna parte. Torna [alla pagina iniziale](/index.qmd) oppure apri [l'SRD](/srd/index.qmd).

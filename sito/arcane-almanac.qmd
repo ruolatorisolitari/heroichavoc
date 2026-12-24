@@ -1,0 +1,47 @@
+---
+title: "Arcane Almanac"
+subtitle: "La zine ufficiale di Heroic Havoc"
+listing:
+  id: numeri
+  contents: numeri-almanac.yml
+  template: assets/titoli.ejs
+  sort: false
+---
+
+Arcane Almanac è una zine dedicata a esplorare il mondo di Heroic Havoc attraverso contenuti originali e creativi. Desideriamo arricchire il mondo di gioco con storie, regole, mappe, strisce a fumetti e molto altro.
+
+Arcane Almanac sarà pubblicato con una cadenza irregolare e ogni numero avrà un numero di pagine compreso tra 40 e 50 circa, a seconda dei contributi e dell'ispirazione dei creatori.
+
+## I numeri
+
+::: {#numeri}
+:::
+
+## Voglio partecipare!
+
+Ne siamo lieti!
+
+Ogni contributo deve essere in formato docx/odt per i testi e png ad alta risoluzione per le immagini. Non accettiamo lavori già impaginati (al netto degli OPD), dato che verranno formattati secondo le linee guida grafiche della zine.
+
+I contributi selezionati saranno inclusi nel prossimo numero previsto di Arcane Almanac e i creatori saranno debitamente accreditati.
+
+Non vediamo l'ora di vedere le vostre idee creative e il vostro impegno per espandere il mondo di Heroic Havoc. Grazie per essere parte di questa avventura!
+
+[Invia il tuo contributo!](https://forms.gle/aqTBY2aZvmqZqoVV8){.btn .btn-havoc}
+
+## Contenuti accettati
+
+Ecco una lista delle categorie di contenuti che accettiamo:
+
+- **Lore:** espandi il nostro mondo di gioco con storie, miti e informazioni sulla storia.
+- **Actual Play:** condividi le avventure dei tuoi personaggi o suggerisci sessioni di gioco testate.
+- **Mostri:** crea creature uniche e minacciose per sfidare gli eroi.
+- **Regole Opzionali:** introduci nuove regole o meccaniche per arricchire l'esperienza di gioco.
+- **Mappe:** disegna mappe dettagliate di luoghi intriganti e pericolosi.
+- **Strisce:** racconta storie in modo visivo con fumetti originali.
+- **Micro Ambientazioni:** crea città, villaggi o punti di interesse per esplorare.
+- **Tabelle Casuali:** offri strumenti per generare avventure e incontri casuali.
+- **Incantesimi:** introduci nuovi incantesimi per i maghi e i lanciatori di incantesimi del tuo mondo.
+- **One Page Dungeon:** disegna dungeon completi in una sola pagina per l'esplorazione solitaria.
+
+Ma se avete altri contenuti che possono rientrare sotto questa linea editoriale, sono comunque ben accetti!

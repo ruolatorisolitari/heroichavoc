@@ -1,0 +1,95 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: python3 ../strumenti/genera_srd.py
+  render:
+    - index.qmd
+    - arcane-almanac.qmd
+    - licenza.qmd
+    - 404.qmd
+    - "srd/*.qmd"
+  resources:
+    - assets/fonts
+    - assets/copertine
+    - srd/heroic-havoc-srd.pdf
+
+lang: it
+
+website:
+  title: "Heroic Havoc"
+  description: "Gioco di ruolo fantasy in solitario di Ruolatori Solitari, con licenza aperta."
+  site-url: "https://heroichavoc.ruolatorisolitari.it"
+  repo-url: "https://github.com/ruolatorisolitari/heroichavoc"
+  favicon: assets/img/minotauro.svg
+  open-graph:
+    locale: it_IT
+    image: assets/img/anteprima.png
+  twitter-card: true
+  search:
+    location: navbar
+    type: overlay
+
+  navbar:
+    title: false
+    logo: assets/img/logo-giallo.png
+    logo-alt: "Heroic Havoc"
+    left:
+      - text: "I libri"
+        href: index.qmd
+      - text: "SRD"
+        href: srd/index.qmd
+      - text: "Arcane Almanac"
+        href: arcane-almanac.qmd
+      - text: "Licenza"
+        href: licenza.qmd
+    right:
+      - text: "Ruolatori Solitari"
+        href: https://www.ruolatorisolitari.it/
+      - icon: github
+        href: https://github.com/ruolatorisolitari/heroichavoc
+        aria-label: "Sorgenti su GitHub"
+
+  # Pagine dell'SRD: le scrive strumenti/genera_srd.py (elenco PAGINE).
+  sidebar:
+    - id: srd
+      title: "SRD"
+      style: floating
+      contents:
+        - srd/index.qmd
+        - section: "Le regole"
+          contents:
+            - srd/eroe.qmd
+            - srd/magia.qmd
+            - srd/combattimento.qmd
+            - srd/esperienza.qmd
+            - srd/emporio.qmd
+        - section: "L'avventura"
+          contents:
+            - srd/avventurarsi.qmd
+            - srd/tesori.qmd
+            - srd/creature.qmd
+        - section: "Appendici"
+          contents:
+            - srd/giocare-in-gruppo.qmd
+            - srd/domande-frequenti.qmd
+            - srd/ecosistema.qmd
+            - srd/modifiche.qmd
+            - srd/licenza.qmd
+        - text: "Tutto in una pagina"
+          href: srd/completo.qmd
+
+  page-navigation: true
+  page-footer:
+    left: "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it) [Ruolatori Solitari](https://www.ruolatorisolitari.it/)"
+
+format:
+  html:
+    theme:
+      light: [materia, assets/havoc.scss, assets/chiaro.scss]
+      dark: [darkly, assets/havoc.scss, assets/scuro.scss]
+    css: assets/fonts.css
+    toc: true
+    toc-depth: 3
+    include-after-body: assets/format-links-top.html
+    format-links: false
+    html-math-method: plain

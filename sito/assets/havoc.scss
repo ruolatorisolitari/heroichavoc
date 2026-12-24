@@ -1,0 +1,191 @@
+/*-- scss:defaults --*/
+
+// Veste grafica di Heroic Havoc per il web, dalla veste dei libri
+// (PIPELINE.md, sezione 6): Alegreya per testo e titoli, Jolly Lodger per i
+// titoli grandi, Almendra SC per i sottotitoli, nero su bianco, righe delle
+// tabelle #efefef, testo a bandiera. Il giallo è quello del logo.
+// I colori che cambiano tra chiaro e scuro stanno in chiaro.scss e scuro.scss.
+$giallo: #ffe600;
+
+$font-family-sans-serif: "Alegreya", Georgia, serif;
+$font-family-base: "Alegreya", Georgia, serif;
+$font-size-root: 19px;
+$font-weight-base: 500;
+$line-height-base: 1.55;
+$headings-font-family: "Alegreya", Georgia, serif;
+$headings-font-weight: 900;
+$h1-font-size: 2rem;
+$h2-font-size: 1.55rem;
+$h3-font-size: 1.2rem;
+
+$navbar-bg: #000000;
+$navbar-fg: #ffffff;
+$navbar-hl: $giallo;
+$footer-bg: #000000;
+$footer-fg: #ffffff;
+$enable-shadows: false;
+$border-radius: 0;
+
+/*-- scss:rules --*/
+
+body { letter-spacing: 0; }
+
+h1, h2, h3, h4 { letter-spacing: 0; color: $havoc-inchiostro; }
+h2, .h2 { border-bottom: 0; margin-top: 2.2rem; }
+h3, .h3 { font-weight: 700; opacity: 1; }
+
+// ---- Barra e piè di pagina ----
+.navbar {
+  box-shadow: none;
+  background-image: none;
+  border-bottom: 4px solid $giallo;
+  font-size: 1rem;
+
+  .navbar-logo, .navbar-brand img { max-height: 46px; height: 46px; width: auto; }
+  .nav-link { font-weight: 700; text-transform: none; }
+  .nav-link.active { color: $giallo !important; }
+}
+.nav-footer {
+  background-color: #000000;
+  color: #ffffff;
+  border-top: 0;
+  font-size: .9rem;
+  a { color: #ffffff; text-decoration: underline; &:hover { color: $giallo; } }
+}
+.quarto-secondary-nav { background-color: $havoc-riga; }
+
+// ---- Titolo di pagina ----
+.quarto-title h1.title, h1.titolo-havoc {
+  font-family: "Jolly Lodger", "Alegreya", serif;
+  font-weight: 400;
+  font-size: clamp(3rem, 7vw, 4.4rem);
+  line-height: 1;
+}
+.quarto-title .subtitle { font-family: "Almendra SC", serif; font-size: 1.4rem; }
+
+// ---- Testo ----
+main a:not(.btn) {
+  color: $link-color;
+  text-decoration: underline;
+  text-decoration-color: $havoc-link-filo;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  &:hover { background-color: $giallo; color: #000000; }
+}
+:focus-visible { outline: 3px solid $giallo; outline-offset: 2px; box-shadow: 0 0 0 5px #000000; }
+
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
+  border-left-color: $havoc-link-filo;
+  color: $havoc-inchiostro !important;
+  font-weight: 700;
+}
+.sidebar-navigation .sidebar-item a { color: $havoc-inchiostro; }
+.sidebar-navigation .sidebar-item a.active { font-weight: 700; box-shadow: inset 0 -2px 0 $havoc-link-filo; }
+
+// ---- Tabelle: come nei libri, senza filetti e a righe alterne ----
+main table.table, main .table {
+  border: 0;
+  font-size: .95rem;
+  --bs-table-striped-bg: #{$havoc-riga};
+  > :not(caption) > * > * { border: 0; box-shadow: none; padding: .45rem .6rem; }
+  thead th { font-weight: 700; background: transparent; vertical-align: bottom; }
+  tbody { border-top: 0; }
+  tbody > tr > * { background: transparent; }
+  tbody > tr:nth-child(odd) > * { background: $havoc-riga; }
+  p { margin: 0; }
+  // Le larghezze ricavate dai trattini del Markdown allargano troppo la
+  // colonna dei dadi: decide il contenuto.
+  col { width: auto !important; }
+}
+@media (max-width: 767.98px) {
+  main table.table { display: block; overflow-x: auto; max-width: 100%; }
+}
+
+// ---- Bestiario su due colonne, come nei libri ----
+@media (min-width: 1200px) {
+  .bestiario { columns: 2; column-gap: 2.2rem; }
+}
+.bestiario {
+  section.level3 { break-inside: avoid; padding-bottom: .8rem; }
+  section.level3 h3 { margin-top: 0; padding-top: .4rem; border-top: 3px solid $havoc-inchiostro; }
+  ul { padding-left: 1.1rem; margin-bottom: 0; }
+  li p { margin: 0; }
+}
+
+// ---- Pulsanti ----
+.btn-havoc, .btn-havoc-vuoto {
+  font-weight: 700;
+  font-size: .95rem;
+  text-transform: none;
+  letter-spacing: 0;
+  padding: .4rem .9rem;
+  margin: 0 .3rem .5rem 0;
+  border: 2px solid $havoc-inchiostro;
+  box-shadow: none !important;
+}
+.btn-havoc { background: $giallo; color: #000000; border-color: #000000; &:hover { background: #000000; color: $giallo; border-color: $giallo; } }
+.btn-havoc-vuoto { background: transparent; color: $havoc-inchiostro; &:hover { background: $havoc-inchiostro; color: $havoc-carta; } }
+
+// ---- Vetrina ----
+.presentazione { max-width: 46rem; margin: 2rem auto; font-size: 1.1rem; }
+.apertura {
+  background: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 1.5rem 1.8rem;
+
+  h1, h1 p { margin: 0 auto; line-height: 1; }
+  .quarto-figure, figure { margin: 0; }
+  img { width: min(680px, 100%); height: auto; }
+  p { max-width: 38rem; margin: 1.2rem auto; font-size: 1.15rem; }
+  .btn-havoc-vuoto { color: #ffffff; border-color: #ffffff; &:hover { background: #ffffff; color: #000000; } }
+}
+.titoli {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr));
+  gap: 2.4rem 2rem;
+  margin: 1.5rem 0 3rem;
+}
+.titolo {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 1.2rem;
+  align-items: start;
+
+  h3 { margin: 0; font-weight: 900; font-size: 1.35rem; }
+  .genere { font-family: "Almendra SC", serif; color: $havoc-tenue; margin: 0 0 .4rem; }
+  .copertina { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid $havoc-filo; display: block; }
+  .copertina-testo {
+    display: flex; align-items: center; justify-content: center;
+    background: #000000; color: $giallo; text-align: center; padding: .6rem;
+    font-family: "Jolly Lodger", serif; font-size: 2.1rem; line-height: 1;
+  }
+  p { margin-bottom: .7rem; }
+}
+@media (max-width: 480px) {
+  .titolo { grid-template-columns: 6.5rem 1fr; gap: .9rem; .copertina-testo { font-size: 1.5rem; } }
+}
+.logo-compatibile { background: #ffffff; padding: 1.2rem; max-width: 30rem; }
+
+// ---- Altri formati sopra il testo sugli schermi stretti ----
+// La colonna dell'indice precede <main> nel DOM: tolta la griglia, i link si
+// impilano da soli sopra l'articolo.
+@media (max-width: 991.98px) {
+  #quarto-content.page-columns:has(.quarto-alternate-formats) {
+    display: block !important;
+    padding: 0 1.4rem;
+
+    #quarto-margin-sidebar {
+      display: block !important;
+      position: static !important;
+      width: 100% !important;
+      height: auto !important;
+      max-height: none !important;
+      padding: 1rem 0 0;
+
+      > *:not(.quarto-alternate-formats) { display: none !important; }
+    }
+  }
+  .quarto-alternate-formats ul { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; padding-left: 0; list-style: none; }
+}

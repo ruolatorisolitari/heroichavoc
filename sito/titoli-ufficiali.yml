@@ -1,0 +1,102 @@
+# Uscite ufficiali in vetrina, nell'ordine in cui compaiono.
+# title, genere, testo; autore (se diverso da Ruolatori Solitari);
+# copertina: file in assets/copertine/ (480 px di larghezza; senza, il sito
+# ne compone una con il titolo); pdf, carta, pagina: i link dei pulsanti.
+- title: Heroic Havoc
+  genere: Gioco di ruolo
+  copertina: heroic-havoc.jpg
+  testo: >-
+    Il sistema di gioco solitario perfetto per i nostalgici del fantasy. Crea
+    il tuo eroe e lancia i dadi in rapidi ed entusiasmanti scontri, mettendo
+    alla prova la tua abilità e fortuna. Esplora terre selvagge, avventurati in
+    sotterranei polverosi e sfida creature leggendarie in questo emozionante
+    gioco di ruolo senza master.
+  pdf: https://ruolatorisolitari.itch.io/heroic-havoc
+  carta: https://www.amazon.it/dp/B0CPP9PR12
+
+- title: Arcanastrum
+  genere: Ambientazione
+  copertina: arcanastrum.jpg
+  testo: >-
+    L'ambientazione ufficiale di Heroic Havoc: un mondo ricco di arcani segreti
+    e meraviglie sullo sfondo di una civiltà decadente. Esplora una terra
+    devastata dalla catastrofica Frattura e ricca di rovine e creature
+    preistoriche e aliene.
+  pdf: https://ruolatorisolitari.itch.io/arcanastrum
+  carta: https://www.amazon.it/dp/B0CP9G7YZ6
+
+- title: Arcane Almanac
+  genere: Zine
+  copertina: arcane-almanac-2.jpg
+  testo: >-
+    La zine ufficiale di Heroic Havoc. Materiali aggiuntivi, regole opzionali,
+    micro-ambientazioni, incantesimi, mostri e molto altro per arricchire la
+    tua esperienza solitaria (e non)!
+  pagina: arcane-almanac.html
+
+- title: Galactic Havoc
+  genere: Gioco di ruolo
+  copertina: galactic-havoc.jpg
+  testo: >-
+    Lancia la tua astronave nelle avventure senza tempo di Galactic Havoc, il
+    sistema di gioco solitario ideale per gli appassionati della fantascienza
+    avventurosa alla Flash Gordon e Buck Rogers. Preparati per duelli spaziali
+    mozzafiato, naviga tra stelle sconosciute, esplora pianeti alieni e
+    confrontati con entità cosmiche.
+  pdf: https://ruolatorisolitari.itch.io/galactic-havoc
+  carta: https://www.amazon.it/dp/B0CXF4LCJH
+
+- title: Battlefield Havoc
+  genere: Regole skirmish
+  copertina: battlefield-havoc.jpg
+  testo: >-
+    Il nostro regolamento skirmish narrativo, progettato per trasformare i
+    vostri giocattoli d'infanzia in eroi di battaglie epiche! Si integra nelle
+    vostre avventure di Heroic Havoc e porta il combattimento tattico nelle
+    vostre narrazioni, sia in solitario che di gruppo.
+  pdf: https://ruolatorisolitari.itch.io/battlefield-havoc
+  carta: https://www.amazon.it/dp/B0CYW764NL
+
+- title: Sovereign Havoc
+  genere: Espansione gestionale
+  copertina: sovereign-havoc.jpg
+  testo: >-
+    Diventa il sovrano delle tue terre e guida il tuo popolo verso la gloria.
+    Accumula risorse, erigi maestose strutture, recluta truppe e difendi il tuo
+    regno da nuove minacce, tutto mentre continui a vivere le incredibili
+    avventure del tuo Eroe.
+  pdf: https://ruolatorisolitari.itch.io/sovereign-havoc
+  carta: https://www.amazon.it/dp/B0DJKQSJFJ
+
+- title: La Foresta Incantata
+  genere: Gazetteer
+  copertina: foresta-incantata.jpg
+  testo: >-
+    Un territorio intricato, forgiato dall'antica Frattura, un cataclisma che
+    ha unito mondi perduti in un'unica, arcana foresta. Le sue radure
+    incantate, fiumi magici e rovine nascoste sono protette dagli Elfi delle
+    Foreste, custodi di segreti millenari e guerrieri silenziosi.
+  pdf: https://ruolatorisolitari.itch.io/la-foresta-incantata
+  carta: https://www.amazon.it/dp/B0DHW88BLL
+
+- title: Le Paludi Maledette
+  genere: Gazetteer
+  copertina: paludi-maledette.jpg
+  testo: >-
+    Una terra di nebbie tossiche e acque stagnanti, teatro di antichi
+    esperimenti e rovine arcane, sorvegliata da fazioni oscure come i
+    Negromanti delle Paludi, studiosi del necrotech e maestri di ibridi
+    meccanico-organici.
+  pdf: https://ruolatorisolitari.itch.io/le-paludi-maledette
+  carta: https://www.amazon.it/dp/B0DM897G26
+
+- title: Atomic Havoc
+  genere: Gioco di ruolo
+  copertina: atomic-havoc.jpg
+  testo: >-
+    Esplora deserti radioattivi, scova antiche reliquie e affronta creature
+    mutate dalla catastrofe. Avventurati tra città bunker e distese infinite,
+    affronta pirati delle lande e decifra i segreti del «mondo di prima». Ma
+    fai attenzione: se la tua TENACIA cede, sarà il tramonto del tuo viaggio.
+  pdf: https://ruolatorisolitari.itch.io/atomic-havoc
+  carta: https://www.amazon.it/dp/B0DMF8X7W5

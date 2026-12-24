@@ -3,3 +3,9 @@ build/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Sito: compilato e pagine generate da strumenti/genera_srd.py
+sito/.quarto/
+sito/_site/
+sito/srd/
+**/*.quarto_ipynb

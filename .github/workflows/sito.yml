@@ -1,0 +1,64 @@
+# Sito (vetrina e SRD): compila sito/ con Quarto e pubblica su GitHub Pages.
+# Sulle PR compila soltanto: il sito resta come artefatto del run.
+# In Settings > Pages la sorgente deve essere "GitHub Actions".
+name: Sito
+
+on:
+  push:
+    branches: [main]
+    paths: &percorsi
+      - "sito/**"
+      - "testi/regolamento/**"
+      - "impaginazione/libri/heroic-havoc.yml"
+      - "impaginazione/temi/havoc/**"
+      - "strumenti/genera_srd.py"
+      - ".github/workflows/sito.yml"
+  pull_request:
+    paths: *percorsi
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compila:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.8.27"
+      - name: Installa pandoc e md-typst-book
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q pandoc
+          pip install "git+https://github.com/zeruhur/md-typst-book"
+      - name: PDF dell'SRD
+        run: |
+          mkdir -p sito/srd
+          md-typst-book build impaginazione/libri/heroic-havoc.yml -o sito/srd/heroic-havoc-srd.pdf
+      - name: Compila il sito
+        run: |
+          quarto render sito
+          test -s sito/_site/srd/heroic-havoc-srd.pdf
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: sito/_site
+
+  pubblica:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: compila
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    concurrency:
+      group: pages
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4
