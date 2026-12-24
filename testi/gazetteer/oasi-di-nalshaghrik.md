@@ -627,4 +627,4 @@ Unisciti al gruppo **Ruolatori Solitari**\!
 
 [t.me/ruolatorisolitari](http://t.me/ruolatorisolitari)
 
-Visita anche il portale [ruolatorisolitari.it](http://ruolatorisolitari.it) dove potrai trovare articoli di approfondimento e una lista di risorse per iniziare le tue partite\!
+Visita anche il sito [ruolatorisolitari.it](http://ruolatorisolitari.it) dove potrai trovare articoli di approfondimento e una lista di risorse per iniziare le tue partite\!
