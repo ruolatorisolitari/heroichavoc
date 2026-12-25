@@ -20,11 +20,11 @@ quarto render sito     # compila in sito/_site/
 
 Le pagine in `srd/` sono generate a ogni compilazione e non vanno in git.
 Oltre al regolamento, l'SRD contiene ogni supplemento, ambientazione e
-gazetteer che in `catalogo.yml` ha un sorgente in `testi/` e un file libro:
-una pagina per capitolo in `srd/<id>/`. Per un titolo nuovo servono la sua
+gazetteer (e ogni altro regolamento) che in `catalogo.yml` ha un sorgente in
+`testi/` e un file libro: una pagina per capitolo in `srd/<id>/`. Per un titolo nuovo servono la sua
 barra laterale e le voci di menu in `_quarto.yml` (senza la barra la
-compilazione si ferma e lo dice). Un titolo in stato `bozza` è segnalato
-come tale nelle sue pagine.
+compilazione si ferma e lo dice). Un titolo in stato `bozza` resta fuori
+dall'SRD.
 
 I PDF da scaricare sono i libri impaginati con md-typst-book; in locale si
 creano con:

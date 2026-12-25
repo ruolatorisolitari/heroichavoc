@@ -38,14 +38,18 @@ website:
         href: index.qmd
       - text: "SRD"
         menu:
-          - text: "Regolamento"
+          - text: "Heroic Havoc"
             href: srd/index.qmd
+          - text: "---"
+          - text: "Altri regolamenti"
+          - text: "Galactic Havoc"
+            href: srd/galactic-havoc/index.qmd
           - text: "---"
           - text: "Supplementi"
           - text: "Sovereign Havoc"
             href: srd/sovereign-havoc/index.qmd
-          - text: "Marches Havoc (bozza)"
-            href: srd/marches-havoc/index.qmd
+          - text: "Battlefield Havoc"
+            href: srd/battlefield-havoc/index.qmd
           - text: "---"
           - text: "Ambientazioni"
           - text: "Arcanastrum"
@@ -101,12 +105,16 @@ website:
             - srd/licenza.qmd
         - text: "Tutto in una pagina"
           href: srd/completo.qmd
+        - section: "Altri regolamenti"
+          contents:
+            - text: "Galactic Havoc"
+              href: srd/galactic-havoc/index.qmd
         - section: "Supplementi"
           contents:
             - text: "Sovereign Havoc"
               href: srd/sovereign-havoc/index.qmd
-            - text: "Marches Havoc (bozza)"
-              href: srd/marches-havoc/index.qmd
+            - text: "Battlefield Havoc"
+              href: srd/battlefield-havoc/index.qmd
         - section: "Ambientazioni"
           contents:
             - text: "Arcanastrum"
@@ -124,6 +132,17 @@ website:
             - text: "L'Oasi di Nalshaghrik"
               href: srd/oasi-di-nalshaghrik/index.qmd
     # Un titolo per barra: i capitoli arrivano da soli, nell'ordine del libro.
+    - id: galactic-havoc
+      title: "Galactic Havoc"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/galactic-havoc/index.qmd
+        - auto: "srd/galactic-havoc/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/galactic-havoc/completo/galactic-havoc.qmd
     - id: sovereign-havoc
       title: "Sovereign Havoc"
       style: floating
@@ -135,17 +154,17 @@ website:
         - auto: "srd/sovereign-havoc/*.qmd"
         - text: "Tutto in una pagina"
           href: srd/sovereign-havoc/completo/sovereign-havoc.qmd
-    - id: marches-havoc
-      title: "Marches Havoc (bozza)"
+    - id: battlefield-havoc
+      title: "Battlefield Havoc"
       style: floating
       contents:
         - text: "← Tutto l'SRD"
           href: srd/index.qmd
         - text: "Introduzione"
-          href: srd/marches-havoc/index.qmd
-        - auto: "srd/marches-havoc/*.qmd"
+          href: srd/battlefield-havoc/index.qmd
+        - auto: "srd/battlefield-havoc/*.qmd"
         - text: "Tutto in una pagina"
-          href: srd/marches-havoc/completo/marches-havoc.qmd
+          href: srd/battlefield-havoc/completo/battlefield-havoc.qmd
     - id: arcanastrum
       title: "Arcanastrum"
       style: floating

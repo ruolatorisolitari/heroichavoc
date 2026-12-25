@@ -23,8 +23,8 @@ script interno. Aggiorna "Stato" e "Prossimi passi" quando il lavoro va avanti.
 
 ```
 testi/                    sorgenti dei titoli, uno per file
-  regolamento/            Heroic Havoc
-  supplementi/            Sovereign Havoc, Marches Havoc
+  regolamento/            Heroic Havoc, Galactic Havoc
+  supplementi/            Sovereign Havoc, Battlefield Havoc, Marches Havoc
   ambientazioni/          Arcanastrum, Bjornfell, Síantír
   gazetteer/              Paludi Maledette, Foresta Incantata, Oasi di Nalshaghrik
 bozze/                    supplementi nuovi in lavorazione
@@ -233,8 +233,9 @@ titoli di pagina, Almendra SC per i sottotitoli, tabelle a righe alterne
 nero. L'SRD non è un testo a parte: si genera dal
 regolamento e dai supplementi, dalle ambientazioni e dai gazetteer del
 catalogo che stanno in `testi/`, quindi una correzione a un testo aggiorna
-libro e SRD insieme. Un titolo che passa da `bozze/` a `testi/` entra
-nell'SRD: aggiungi la sua barra laterale in `sito/_quarto.yml`. Se cambiano i capitoli del regolamento,
+libro e SRD insieme. I titoli in stato `bozza` restano fuori. Quando
+un titolo esce dalla bozza, aggiungi la sua barra laterale in
+`sito/_quarto.yml`. Se cambiano i capitoli del regolamento,
 aggiorna `PAGINE` in `strumenti/genera_srd.py`. Istruzioni in
 [sito/README.md](sito/README.md).
 

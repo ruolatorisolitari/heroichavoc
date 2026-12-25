@@ -6,7 +6,8 @@ impaginano i libri. Questo script scrive:
 
 - in sito/srd/ il regolamento, diviso in pagine (vedi PAGINE);
 - in sito/srd/<id>/ ogni supplemento, ambientazione e gazetteer che
-  catalogo.yml elenca con un sorgente in testi/, una pagina per capitolo;
+  catalogo.yml elenca con un sorgente in testi/, una pagina per capitolo,
+  e così gli altri regolamenti; i titoli in stato `bozza` restano fuori;
 - per ogni titolo la versione in pagina unica (completo.qmd per il
   regolamento, <id>/completo/<id>.qmd per gli altri), da cui Quarto ricava
   EPUB, ODT e Markdown.
@@ -36,6 +37,7 @@ USCITA = RADICE / "sito/srd"
 # Tipi di titolo del catalogo che entrano nell'SRD oltre al regolamento,
 # nell'ordine in cui compaiono: (tipo, intestazione, nome al singolare).
 TIPI = [
+    ("regolamento", "Altri regolamenti", "Regolamento"),
     ("supplemento", "Supplementi", "Supplemento"),
     ("ambientazione", "Ambientazioni", "Ambientazione"),
     ("gazetteer", "Gazetteer", "Gazetteer"),
@@ -107,6 +109,8 @@ def pulisci(testo):
     # Un'illustrazione può stare da sola in un titolo o in un grassetto.
     testo = re.sub(r"^(#+ |\*\*)<!--[^\n]*?-->(\*\*)? *\n", "", testo, flags=re.M)
     testo = re.sub(r"<!--.*?-->\n?", "", testo, flags=re.S)
+    # Per pandoc «(CC) 2024» apre un elenco numerato: CC è 200 in romano.
+    testo = re.sub(r"^\(CC\)", r"\\(CC)", testo, flags=re.M)
     return re.sub(r"\n{3,}", "\n\n", testo).strip() + "\n"
 
 
@@ -167,7 +171,8 @@ def titoli_srd():
     """I titoli del catalogo che entrano nell'SRD oltre al regolamento."""
     catalogo = yaml.safe_load(CATALOGO.read_text(encoding="utf-8"))["titoli"]
     return [t for tipo, _, _ in TIPI for t in catalogo
-            if t["tipo"] == tipo and t.get("libro")
+            if t["tipo"] == tipo and t["id"] != "heroic-havoc"
+            and t["stato"] != "bozza" and t.get("libro")
             and (t.get("sorgente") or "").startswith("testi/")]
 
 
@@ -178,15 +183,11 @@ def nome_pagina(titolo):
     return re.sub(r"[^a-z0-9]+", "-", piano).strip("-")
 
 
-def in_bozza(titolo):
-    return titolo["stato"] == "bozza"
-
-
 def elenco_titoli(titoli):
     """L'elenco degli altri titoli per la prima pagina dell'SRD."""
     righe = []
     for tipo, intestazione, _ in TIPI:
-        voci = [f"[{t['titolo']}]({t['id']}/index.qmd)" + (" (bozza)" if in_bozza(t) else "")
+        voci = [f"[{t['titolo']}]({t['id']}/index.qmd)"
                 for t in titoli if t["tipo"] == tipo]
         if voci:
             righe.append(f"**{intestazione}:** " + ", ".join(voci))
@@ -237,7 +238,6 @@ def altro_titolo(titolo):
 
     singolare = next(nome for tipo, _, nome in TIPI if tipo == titolo["tipo"])
     versione = libro["options"]["version"]
-    bozza = ", bozza" if in_bozza(titolo) else ""
 
     # La prima pagina apre con il testo iniziale o, se manca, il primo capitolo.
     nomi = list(capitoli)
@@ -251,7 +251,7 @@ def altro_titolo(titolo):
     corpo = (f"{SCARICA.format(completo=f'completo/{ident}', pdf=f'completo/{ident}.pdf')}\n{apertura}\n\n"
              f"::: {{.colophon}}\n{colophon}\n:::\n")
     pagina(f"{ident}/index", titolo["titolo"], corpo, ident,
-           f'subtitle: "{singolare}, versione {versione}{bozza}"\norder: 1\n')
+           f'subtitle: "{singolare}, versione {versione}"\norder: 1\n')
 
     file = {}
     for ordine, nome in enumerate(nomi, 2):
@@ -262,7 +262,7 @@ def altro_titolo(titolo):
         pagina(f"{ident}/{slug}", nome, bestiario(capitoli[nome]) or capitoli[nome], ident,
                f"order: {ordine}\n")
     # In una cartella sua, così la barra laterale non la conta tra i capitoli.
-    pagina(f"{ident}/completo/{ident}", f"{titolo['titolo']} {versione}{bozza}", testo, ident,
+    pagina(f"{ident}/completo/{ident}", f"{titolo['titolo']} {versione}", testo, ident,
            FORMATI.format(pdf=f"{ident}.pdf"))
 
 

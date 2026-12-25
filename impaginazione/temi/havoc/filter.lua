@@ -18,6 +18,8 @@
 --    Una tabella fino a table_keep_rows righe non si spezza tra due pagine
 --    (gli originali le tengono intere). Lo stile (corpo, righe alterne,
 --    spaziatura) sta in theme.typ e nelle opzioni table_*.
+--    `colonne_larghe: true` nel blocco YAML: nessuna colonna più stretta
+--    della sua parola più lunga (serve se una parola esce dalla cella).
 --
 -- 3. Illustrazioni
 --    Un'immagine da sola in un paragrafo, con una classe di formato, è
@@ -30,6 +32,7 @@
 --    Senza classe l'immagine resta com'è (adattata alla colonna).
 
 local GUTTER = '18pt'
+local colonne_larghe = false
 
 local function is_typst()
   return FORMAT:match 'typst'
@@ -174,11 +177,22 @@ function Table(tbl)
       end
     end
   end
-  local cols = {}
+  local w, sum = {}, 0
   for i = 1, ncols do
     local avg = count[i] > 0 and total[i] / count[i] or 1
-    local w = math.max(weight[i], avg / 2, 2)
-    table.insert(cols, string.format('%.2ffr', w))
+    w[i] = math.max(weight[i], avg / 2, 2)
+    sum = sum + w[i]
+  end
+  -- Con `colonne_larghe`: se il testo lungo delle altre stringe una colonna sotto
+  -- la sua parola più lunga (circa 6 pt a lettera in grassetto, più i margini
+  -- della cella, su 339 pt), la parola esce sulla colonna accanto. Allargala.
+  local cols = {}
+  for i = 1, ncols do
+    local min = (weight[i] * 6 + 9) / 339
+    if colonne_larghe and ncols > 1 and min < 0.4 and w[i] / sum < min then
+      w[i] = min * (sum - w[i]) / (1 - min)
+    end
+    table.insert(cols, string.format('%.2ffr', w[i]))
   end
 
   local aligns = {}
@@ -297,6 +311,7 @@ end
 -- Ordine: prima le illustrazioni, le tabelle e i blocchi ::: {.due-colonne}, poi i capitoli
 -- su due colonne.
 return {
+  { Meta = function(m) colonne_larghe = m.colonne_larghe == true end },
   { Para = Para, Plain = Para, Figure = Figure },
   { Table = Table, Div = function(el) if is_typst() then return div_two_columns(el) end end },
   { Pandoc = function(doc) if is_typst() then return keep_whole(doc) end end },
