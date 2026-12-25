@@ -65,7 +65,7 @@ In ciascun turno l’opponente che ha vinto l’iniziativa attiva o fa agire **t
 
 Gli opponenti tirano 2d6 contrapposti senza modificatori. Chi tira più alto effettua per primo le altre azioni previste dal turno. Questo tiro viene effettuato nuovamente a ogni turno
 
-<!-- illustrazione: image2 -->
+![](../../impaginazione/arte/battlefield-havoc/iniziativa.jpg){fig-alt="Esempio di tiro iniziativa con 2d6 contrapposti: 4 contro 6, il Goblin Capo incomincia per primo" width=60%}
 
 {{< pagebreak >}}
 
@@ -132,11 +132,11 @@ L’attacco a distanza avviene come un normale combattimento ravvicinato. Entram
 
 {{< pagebreak >}}
 
-<!-- illustrazione: image3 -->
+![](../../impaginazione/arte/battlefield-havoc/gittata-corta.jpg){fig-alt="Esempio di gittata corta: meno di 6 misure" width=45%}
 
-<!-- illustrazione: image4 -->
+![](../../impaginazione/arte/battlefield-havoc/gittata-media.jpg){fig-alt="Esempio di gittata media: più di 6 e meno di 12 misure" width=45%}
 
-<!-- illustrazione: image5 -->
+![](../../impaginazione/arte/battlefield-havoc/attacco-ravvicinato-1.jpg){fig-alt="Esempio di attacco: 13 contro 19, il Capo Goblin infligge 6 danni" width=45%}
 
 ## Carica
 
@@ -161,7 +161,7 @@ Se due unità entrano nella fascia di contatto, ha luogo un combattimento ravvic
 
 *Dato che non è necessario utilizzare miniature con basetta, si intendono due unità in fascia di contatto se i loro centri sono a una distanza di almeno 1 misura.*
 
-<!-- illustrazione: image6 -->
+![](../../impaginazione/arte/battlefield-havoc/attacco-ravvicinato-2.jpg){fig-alt="Esempio di attacco ravvicinato: 13 contro 16, il Capo Goblin infligge 3 danni" width=60%}
 
 Le regole di combattimento ravvicinato seguono quelle del manuale base di Heroic Havoc:
 
@@ -384,15 +384,15 @@ In questo breve e semplice tutorial si illustra come usare e impostare in manier
 
 1. La versione gratuita di Owlbear Rodero  è limitata rispetto a quelle a pagamento, ma permette comunque un discreto livello di personalizzazione.  Prima di creare una nuova stanza aggiungi su Extensions due funzionalità gratuite: ***path-measure*** e ***character distance*** (non preoccuparti se te ne dimentichi, potrai eventualmente farlo anche in seguito). Queste due funzionalità andranno anche attivate quando creerai la stanza. Potrebbe risultare utile anche il visualizzatore PDF ma può causare appesantimenti alla visualizzazione, quindi valuta se ne vale la pena. 
 
-<!-- illustrazione: image7 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-estensioni.png){fig-alt="La pagina di Owlbear Rodeo con le stanze e le estensioni" width=75%}
 
 2. Nella schermata successiva dovrai aggiungere la mappa che intendi usare come terreno di battaglia. Lascia la finestra in visualizzazione su *SCENES* e clicca in alto a sinistra su *ADD \+*. Dalla schermata successiva potrai aggiungere un’eventuale mappa scaricata da internet o cliccando su *STARTER SETS* sceglierne una tra quelle presenti di default. 
 
 **IMPORTANTE:** Il *SIZE* deve essere impostato su 1 in entrambi i casi. Questo ti permetterà un corretto calcolo delle distanze quando giocherai a *BATTLEFIELD HAVOC*. 
 
-<!-- illustrazione: image8 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-scene.png){fig-alt="La finestra Scenes con il pulsante Add" width=90%}
 
-<!-- illustrazione: image9 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-nuova-scena.png){fig-alt="La finestra di una nuova scena, con le impostazioni della griglia" width=90%}
 
 3.  Se decidi di caricare una mappa dal tuo computer dovrai adeguare il sistema di misure. Owlbear Rodeo propone una griglia calcolata automaticamente che tuttavia può non corrispondere a quella effettiva della mappa da te usata. Per esempio, nell’immagine sottostante viene proposta una griglia di 32x32, mentre le misure corrette sono 24x24. È sufficiente quindi modificare i valori con quelli corretti.
 
@@ -402,27 +402,27 @@ In questo breve e semplice tutorial si illustra come usare e impostare in manier
 
 Una volta ultimata la preparazione clicca su *IMPORT*.
 
-<!-- illustrazione: image10 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-griglia.jpg){fig-alt="Una mappa caricata, con le dimensioni della griglia da correggere" width=90%}
 
 4. A questo punto in *SCENES* comparirà l’immagine scelta e selezionandola si aprirà finalmente il tuo campo di battaglia. Se è tutto corretto dovresti vedere sulla destra una colonna con dei comandi tra cui l’icona di una squadra (lo strumento che servirà per misurare) e una a forma di percorso a S ( che vi permetterà di calcolare il movimento della vostra miniatura). E, altrettanto importante, in basso a destra dovrà essere presente il n 1\.  
 
-<!-- illustrazione: image11 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-campo.jpg){fig-alt="Il campo di battaglia aperto, con gli strumenti a destra" width=90%}
 
 ### Caricare tokens di miniature personalizzate
 
 In basso troverai un menù dove sono presenti diverse icone e una è una spada. Cliccandoci troverai dei tokens che rappresentano eroi e mostri. Sono quelle che ti mette a disposizione di default Owlbear Rodeo. Cliccando invece sull’icona dei quattro quadrati avrai la possibilità di personalizzare qualsiasi token (e anche di rimuovere quelli di default).
 
-<!-- illustrazione: image12 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-token.png){fig-alt="La finestra dei token, divisi in cartelle" width=90%}
 
 Cliccando su *ADD+* si aprirà una finestra dove sarà possibile caricare immagini dal tuo PC. Owlbear Rodero creerà in automatico le dimensioni del token in maniera che stiano perfettamente dentro ad una cella della griglia, rispetto alle impostazioni precedenti. 
 
 Una volta caricati i tuoi tokens ti darà anche la possibilità di dividerli in cartelle così da avere una disposizione più ordinata.
 
-<!-- illustrazione: image13 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-token-cartella.png){fig-alt="I token personalizzati dentro una cartella" width=90%}
 
 **IMPORTANTE:** Se desideri che i tokens siano circolari, questi devono avere già la trasparenza impostata nell’immagine. A questo proposito si suggerisce di creare i vostri tokens personalizzati su  [https\://rolladvantage.com/tokenstamp/](https://rolladvantage.com/tokenstamp/) 
 
-<!-- illustrazione: image14 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-trascina-token.jpg){fig-alt="Un token trascinato sulla griglia dalla barra in basso" width=75%}
 
 A questo punto i tuoi  tokens saranno selezionabili cliccando sulla spada nella barra in basso e con un semplice trascinamento compariranno sul terreno di battaglia esattamente all’interno della griglia. 
 
@@ -430,27 +430,31 @@ A questo punto i tuoi  tokens saranno selezionabili cliccando sulla spada nella 
 
 Cliccando sul token appena inserito sul campo di battaglia hai la possibilità di scriverne il nome. Si consiglia anche di inserire il valore di TENACIA così da averlo sempre sotto controllo e poterlo modificare durante lo scontro. 
 
-<!-- illustrazione: image15 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-nomi.jpg){fig-alt="Due token con il nome e il valore di TENACIA" width=75%}
 
-| <!-- illustrazione: image16 --> | <!-- illustrazione: image17 --> |
-| :---- | :---- |
-| Usando l’icona strumento della squadra e trascinando da bordo a bordo Owlbear Rodeo calcolerà la distanza diretta tra due token, mentre usando il simbolo del “percorso ad s”, sarà possibile calcolare un percorso anche non diretto. **IMPORTANTE:** Se lo desideri è anche possibile impostare il valore del movimento in diagonale: se vale 1, se vale 2 (come se fosse uno spostamento a L) o se vale 1,5. A seconda delle tue preferenze.  |  |
+![](../../impaginazione/arte/battlefield-havoc/owlbear-distanza.jpg){fig-alt="La distanza diretta tra due token misurata con la squadra: 3" width=60%}
 
-<!-- illustrazione: image18 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-percorso.jpg){fig-alt="Un percorso non diretto misurato con lo strumento a S: 8" width=60%}
+
+Usando l’icona strumento della squadra e trascinando da bordo a bordo Owlbear Rodeo calcolerà la distanza diretta tra due token, mentre usando il simbolo del “percorso ad s”, sarà possibile calcolare un percorso anche non diretto.
+
+**IMPORTANTE:** Se lo desideri è anche possibile impostare il valore del movimento in diagonale: se vale 1, se vale 2 (come se fosse uno spostamento a L) o se vale 1,5. A seconda delle tue preferenze.
+
+![](../../impaginazione/arte/battlefield-havoc/owlbear-distanze-token.jpg){fig-alt="Le distanze di un personaggio da tutti gli altri" width=75%}
 
 **SUGGERIMENTO** **1:** in alto a sinistra è presente un ulteriore righello. Se dopo aver selezionato un token ci clicchi sopra, l’applicazione ti indicherà la distanza di quel personaggio da tutti gli altri. 
 
-<!-- illustrazione: image19 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-dadi.jpg){fig-alt="L’estensione dei dadi aperta accanto al campo di battaglia" width=75%}
 
 **SUGGERIMENTO 2:** E’ anche possibile inserire l’Extension dei dadi.
 
 Data la leggerezza di Heroic Havoc, sistema su cui si basa BATTLEFIELD HAVOC, è anche possibile riassumere le caratteristiche di ogni eroe in note ai bordi del campo di battaglia.
 
-<!-- illustrazione: image20 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-note.jpg){fig-alt="Le caratteristiche degli eroi in note ai bordi del campo" width=90%}
 
 Owlbear Rodero mette a disposizione anche dei tokens di stato che possono essere usati per tenere traccia di informazioni utili. Come di un eroe che ha già effettuato il suo movimento o di un altro che è in modalità Mantenimento. 
 
-<!-- illustrazione: image21 -->
+![](../../impaginazione/arte/battlefield-havoc/owlbear-stato.jpg){fig-alt="I token di stato applicati ai personaggi" width=75%}
 
 {{< pagebreak >}}
 

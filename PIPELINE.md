@@ -23,7 +23,7 @@ script interno. Aggiorna "Stato" e "Prossimi passi" quando il lavoro va avanti.
 
 ```
 testi/                    sorgenti dei titoli, uno per file
-  regolamento/            Heroic Havoc, Galactic Havoc
+  regolamento/            Heroic Havoc, Galactic Havoc, Atomic Havoc
   supplementi/            Sovereign Havoc, Battlefield Havoc, Marches Havoc
   ambientazioni/          Arcanastrum, Bjornfell, Síantír
   gazetteer/              Paludi Maledette, Foresta Incantata, Oasi di Nalshaghrik
@@ -75,7 +75,8 @@ Markdown di pandoc. Convenzioni:
 - Illustrazioni: `![](../../impaginazione/arte/<id>/file.png){.formato}`, da
   sole in un paragrafo. Il formato decide la composizione (sezione 6,
   "Illustrazioni"). Un'immagine senza formato resta com'è, adattata alla
-  colonna.
+  colonna; `{width=60% fig-alt="..."}` ne fissa la larghezza e la descrive a chi
+  non la vede. L'SRD online usa gli stessi file: li copia `genera_srd.py`.
 - Dove un'illustrazione dell'edizione originale manca, il segnaposto è
   `<!-- illustrazione: imageN -->`.
 - Una riga vuota prima di ogni titolo `#`: senza, pandoc lo legge come testo
@@ -254,7 +255,10 @@ aggiorna `PAGINE` in `strumenti/genera_srd.py`. Istruzioni in
 - La Foresta Incantata viene dall'edizione 1.0 (cartella `markdown/` del
   Drive, dicembre 2024), più recente della bozza di marzo 2024.
 - Síantír ha il primo provino con la veste di Bjornfell, senza illustrazioni.
-- Le illustrazioni, le mappe e le copertine sono ancora nel Drive
+- Atomic Havoc e Battlefield Havoc (2026-12-25) vengono dalle edizioni 1.0 del
+  Drive; Battlefield ha le foto e le schermate degli esempi
+  (`impaginazione/arte/battlefield-havoc/`).
+- Le altre illustrazioni, le mappe e le copertine sono ancora nel Drive
   (`Arcanastrum/`), non nel repo.
 
 ## 8. Prossimi passi

@@ -11,6 +11,7 @@ on:
       - "testi/**"
       - "catalogo.yml"
       - "impaginazione/libri/**"
+      - "impaginazione/arte/**"
       - "impaginazione/temi/**"
       - "strumenti/genera_srd.py"
       - ".github/workflows/sito.yml"
