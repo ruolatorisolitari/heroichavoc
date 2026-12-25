@@ -21,6 +21,14 @@ titoli:
     versione: "1.0"
     stato: pubblicato
 
+  - id: atomic-havoc
+    titolo: Atomic Havoc
+    tipo: regolamento
+    sorgente: testi/regolamento/atomic-havoc.md
+    libro: atomic-havoc
+    versione: "1.0"
+    stato: pubblicato
+
   - id: sovereign-havoc
     titolo: Sovereign Havoc
     tipo: supplemento

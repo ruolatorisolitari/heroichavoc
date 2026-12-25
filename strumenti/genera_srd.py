@@ -21,6 +21,7 @@ md-typst-book. Serve PyYAML (arriva con md-typst-book).
 import json
 import pathlib
 import re
+import shutil
 import subprocess
 import sys
 import unicodedata
@@ -30,6 +31,7 @@ import yaml
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 SORGENTE = RADICE / "testi/regolamento/heroic-havoc.md"
 LIBRI = RADICE / "impaginazione/libri"
+ARTE = RADICE / "impaginazione/arte"
 CATALOGO = RADICE / "catalogo.yml"
 QUARTO = RADICE / "sito/_quarto.yml"
 USCITA = RADICE / "sito/srd"
@@ -98,7 +100,8 @@ format-links:
 search: false
 """
 
-# File scritti in questo giro: gli altri .qmd in USCITA sono avanzi.
+# File scritti in questo giro: gli altri .qmd e le altre immagini in USCITA
+# sono avanzi.
 scritti = set()
 
 
@@ -129,6 +132,26 @@ def dividi(testo):
 def scendi(testo):
     """Abbassa di un livello tutti i titoli."""
     return re.sub(r"^(#{1,5}) ", r"#\1 ", testo, flags=re.M)
+
+
+def immagini(testo, ident):
+    """Copia in sito/srd/<id>/immagini/ le immagini di impaginazione/arte/.
+
+    Restituisce il testo con i percorsi relativi alle pagine dei capitoli.
+    """
+    def sposta(trovata):
+        file = ARTE / trovata[1]
+        if not file.is_file():
+            sys.exit(f"genera_srd: in {ident} manca l'immagine {file.relative_to(RADICE)}")
+        copia = USCITA / ident / "immagini" / file.name
+        if copia in scritti and copia.read_bytes() != file.read_bytes():
+            sys.exit(f"genera_srd: in {ident} due immagini si chiamano {file.name}")
+        copia.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(file, copia)
+        scritti.add(copia)
+        return f"](immagini/{file.name})"
+
+    return re.sub(r"\]\(\.\./\.\./impaginazione/arte/([^)\s]+)\)", sposta, testo)
 
 
 def bestiario(testo):
@@ -234,6 +257,7 @@ def altro_titolo(titolo):
     # L'invito al gruppo che chiude i libri: sul sito è già nel piè di pagina.
     testo = re.sub(r"^Cerchi altri appassionati con cui confrontarti\?.*\Z", "", testo,
                    flags=re.M | re.S).strip() + "\n"
+    testo = immagini(testo, ident)
     iniziale, capitoli = dividi(testo)
 
     singolare = next(nome for tipo, _, nome in TIPI if tipo == titolo["tipo"])
@@ -262,7 +286,8 @@ def altro_titolo(titolo):
         pagina(f"{ident}/{slug}", nome, bestiario(capitoli[nome]) or capitoli[nome], ident,
                f"order: {ordine}\n")
     # In una cartella sua, così la barra laterale non la conta tra i capitoli.
-    pagina(f"{ident}/completo/{ident}", f"{titolo['titolo']} {versione}", testo, ident,
+    pagina(f"{ident}/completo/{ident}", f"{titolo['titolo']} {versione}",
+           testo.replace("](immagini/", "](../immagini/"), ident,
            FORMATI.format(pdf=f"{ident}.pdf"))
 
 
@@ -293,7 +318,7 @@ def main():
     regolamento(titoli)
     for titolo in titoli:
         altro_titolo(titolo)
-    for file in USCITA.rglob("*.qmd"):
+    for file in [*USCITA.rglob("*.qmd"), *USCITA.glob("*/immagini/*")]:
         if file not in scritti:
             file.unlink()
 

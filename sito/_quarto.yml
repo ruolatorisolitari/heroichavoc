@@ -44,6 +44,8 @@ website:
           - text: "Altri regolamenti"
           - text: "Galactic Havoc"
             href: srd/galactic-havoc/index.qmd
+          - text: "Atomic Havoc"
+            href: srd/atomic-havoc/index.qmd
           - text: "---"
           - text: "Supplementi"
           - text: "Sovereign Havoc"
@@ -109,6 +111,8 @@ website:
           contents:
             - text: "Galactic Havoc"
               href: srd/galactic-havoc/index.qmd
+            - text: "Atomic Havoc"
+              href: srd/atomic-havoc/index.qmd
         - section: "Supplementi"
           contents:
             - text: "Sovereign Havoc"
@@ -143,6 +147,17 @@ website:
         - auto: "srd/galactic-havoc/*.qmd"
         - text: "Tutto in una pagina"
           href: srd/galactic-havoc/completo/galactic-havoc.qmd
+    - id: atomic-havoc
+      title: "Atomic Havoc"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/atomic-havoc/index.qmd
+        - auto: "srd/atomic-havoc/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/atomic-havoc/completo/atomic-havoc.qmd
     - id: sovereign-havoc
       title: "Sovereign Havoc"
       style: floating
