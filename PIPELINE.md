@@ -230,9 +230,11 @@ copertine (`cover`).
 Il sito (`sito/`) riprende la stessa veste: Alegreya, Jolly Lodger per i
 titoli di pagina, Almendra SC per i sottotitoli, tabelle a righe alterne
 #efefef, bestiario su due colonne; in più il giallo del logo (#ffe600) su
-nero. L'SRD non è un testo a parte: si genera da
-`testi/regolamento/heroic-havoc.md`, quindi una correzione al regolamento
-aggiorna libro e SRD insieme. Se cambiano i capitoli del regolamento,
+nero. L'SRD non è un testo a parte: si genera dal
+regolamento e dai supplementi, dalle ambientazioni e dai gazetteer del
+catalogo che stanno in `testi/`, quindi una correzione a un testo aggiorna
+libro e SRD insieme. Un titolo che passa da `bozze/` a `testi/` entra
+nell'SRD: aggiungi la sua barra laterale in `sito/_quarto.yml`. Se cambiano i capitoli del regolamento,
 aggiorna `PAGINE` in `strumenti/genera_srd.py`. Istruzioni in
 [sito/README.md](sito/README.md).
 

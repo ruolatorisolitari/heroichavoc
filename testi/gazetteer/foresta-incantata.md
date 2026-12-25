@@ -19,7 +19,7 @@ frontespizio: |
 
 *Questa terra, dove il velo tra le dimensioni sembra consumarsi fino a scomparire, è una sinfonia di bellezze ineffabili. Camminare sotto il suo firmamento è come viaggiare attraverso i confini dell'eternità, un pellegrinaggio tra le pieghe stesse dell'esistenza, dove ogni passo può rivelare gli arcani più oscuri o dischiudere panorami di una bellezza che sfida la mente. In questo angolo di Arcanastrum l'avventuriero può scoprire non solo i segreti celati sotto l'ombra di foglie immortali, ma anche la verità nascosta nel più profondo del proprio essere, una verità tanto vasta quanto il multiverso da cui questa foresta trae origine.*
 
-# Gli Elfi di delle Foreste
+# Gli Elfi delle Foreste
 
 Gli Elfi delle Foreste, guardiani silenziosi e misteriosi della Foresta Incantata di Arcanastrum, sono creature leggendarie avvolte da un'aura di magia antica e spiritualità selvaggia. Connessi profondamente alla natura che li circonda, essi si ergono come custodi dei segreti millenari dei boschi, incarnando la bellezza eterea e la maestosità degli alberi che li ospitano.
 

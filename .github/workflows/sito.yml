@@ -8,9 +8,10 @@ on:
     branches: [main]
     paths: &percorsi
       - "sito/**"
-      - "testi/regolamento/**"
-      - "impaginazione/libri/heroic-havoc.yml"
-      - "impaginazione/temi/havoc/**"
+      - "testi/**"
+      - "catalogo.yml"
+      - "impaginazione/libri/**"
+      - "impaginazione/temi/**"
       - "strumenti/genera_srd.py"
       - ".github/workflows/sito.yml"
   pull_request:
@@ -36,13 +37,12 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -y -q pandoc
           pip install "git+https://github.com/zeruhur/md-typst-book"
       - name: PDF dell'SRD
-        run: |
-          mkdir -p sito/srd
-          md-typst-book build impaginazione/libri/heroic-havoc.yml -o sito/srd/heroic-havoc-srd.pdf
+        run: python3 strumenti/genera_srd.py --pdf
       - name: Compila il sito
         run: |
           quarto render sito
-          test -s sito/_site/srd/heroic-havoc-srd.pdf
+          # Ogni PDF impaginato deve arrivare nel sito.
+          (cd sito && find srd -name '*.pdf') | while read -r f; do test -s "sito/_site/$f"; done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sito/_site
