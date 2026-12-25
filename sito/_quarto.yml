@@ -7,11 +7,11 @@ project:
     - arcane-almanac.qmd
     - licenza.qmd
     - 404.qmd
-    - "srd/*.qmd"
+    - "srd/**/*.qmd"
   resources:
     - assets/fonts
     - assets/copertine
-    - srd/heroic-havoc-srd.pdf
+    - "srd/**/*.pdf"
 
 lang: it
 
@@ -37,7 +37,35 @@ website:
       - text: "I libri"
         href: index.qmd
       - text: "SRD"
-        href: srd/index.qmd
+        menu:
+          - text: "Heroic Havoc"
+            href: srd/index.qmd
+          - text: "---"
+          - text: "Altri regolamenti"
+          - text: "Galactic Havoc"
+            href: srd/galactic-havoc/index.qmd
+          - text: "---"
+          - text: "Supplementi"
+          - text: "Sovereign Havoc"
+            href: srd/sovereign-havoc/index.qmd
+          - text: "Battlefield Havoc"
+            href: srd/battlefield-havoc/index.qmd
+          - text: "---"
+          - text: "Ambientazioni"
+          - text: "Arcanastrum"
+            href: srd/arcanastrum/index.qmd
+          - text: "Bjornfell"
+            href: srd/bjornfell/index.qmd
+          - text: "Síantír, le Isole di Nebbia"
+            href: srd/siantir/index.qmd
+          - text: "---"
+          - text: "Gazetteer"
+          - text: "Le Paludi Maledette"
+            href: srd/paludi-maledette/index.qmd
+          - text: "La Foresta Incantata"
+            href: srd/foresta-incantata/index.qmd
+          - text: "L'Oasi di Nalshaghrik"
+            href: srd/oasi-di-nalshaghrik/index.qmd
       - text: "Arcane Almanac"
         href: arcane-almanac.qmd
       - text: "Licenza"
@@ -77,6 +105,132 @@ website:
             - srd/licenza.qmd
         - text: "Tutto in una pagina"
           href: srd/completo.qmd
+        - section: "Altri regolamenti"
+          contents:
+            - text: "Galactic Havoc"
+              href: srd/galactic-havoc/index.qmd
+        - section: "Supplementi"
+          contents:
+            - text: "Sovereign Havoc"
+              href: srd/sovereign-havoc/index.qmd
+            - text: "Battlefield Havoc"
+              href: srd/battlefield-havoc/index.qmd
+        - section: "Ambientazioni"
+          contents:
+            - text: "Arcanastrum"
+              href: srd/arcanastrum/index.qmd
+            - text: "Bjornfell"
+              href: srd/bjornfell/index.qmd
+            - text: "Síantír, le Isole di Nebbia"
+              href: srd/siantir/index.qmd
+        - section: "Gazetteer"
+          contents:
+            - text: "Le Paludi Maledette"
+              href: srd/paludi-maledette/index.qmd
+            - text: "La Foresta Incantata"
+              href: srd/foresta-incantata/index.qmd
+            - text: "L'Oasi di Nalshaghrik"
+              href: srd/oasi-di-nalshaghrik/index.qmd
+    # Un titolo per barra: i capitoli arrivano da soli, nell'ordine del libro.
+    - id: galactic-havoc
+      title: "Galactic Havoc"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/galactic-havoc/index.qmd
+        - auto: "srd/galactic-havoc/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/galactic-havoc/completo/galactic-havoc.qmd
+    - id: sovereign-havoc
+      title: "Sovereign Havoc"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/sovereign-havoc/index.qmd
+        - auto: "srd/sovereign-havoc/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/sovereign-havoc/completo/sovereign-havoc.qmd
+    - id: battlefield-havoc
+      title: "Battlefield Havoc"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/battlefield-havoc/index.qmd
+        - auto: "srd/battlefield-havoc/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/battlefield-havoc/completo/battlefield-havoc.qmd
+    - id: arcanastrum
+      title: "Arcanastrum"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/arcanastrum/index.qmd
+        - auto: "srd/arcanastrum/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/arcanastrum/completo/arcanastrum.qmd
+    - id: bjornfell
+      title: "Bjornfell"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/bjornfell/index.qmd
+        - auto: "srd/bjornfell/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/bjornfell/completo/bjornfell.qmd
+    - id: siantir
+      title: "Síantír, le Isole di Nebbia"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/siantir/index.qmd
+        - auto: "srd/siantir/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/siantir/completo/siantir.qmd
+    - id: paludi-maledette
+      title: "Le Paludi Maledette"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/paludi-maledette/index.qmd
+        - auto: "srd/paludi-maledette/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/paludi-maledette/completo/paludi-maledette.qmd
+    - id: foresta-incantata
+      title: "La Foresta Incantata"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/foresta-incantata/index.qmd
+        - auto: "srd/foresta-incantata/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/foresta-incantata/completo/foresta-incantata.qmd
+    - id: oasi-di-nalshaghrik
+      title: "L'Oasi di Nalshaghrik"
+      style: floating
+      contents:
+        - text: "← Tutto l'SRD"
+          href: srd/index.qmd
+        - text: "Introduzione"
+          href: srd/oasi-di-nalshaghrik/index.qmd
+        - auto: "srd/oasi-di-nalshaghrik/*.qmd"
+        - text: "Tutto in una pagina"
+          href: srd/oasi-di-nalshaghrik/completo/oasi-di-nalshaghrik.qmd
 
   page-navigation: true
   page-footer:

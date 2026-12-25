@@ -1,0 +1,24 @@
+# File libro di md-typst-book: uno per titolo. Riferimento delle chiavi:
+# https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md
+title: Galactic Havoc
+subtitle: GDR Solitario di Avventura Spaziale
+author: Roberto Bisceglie e Nicola Meynardi
+year: 2023
+lang: it
+source: ../../testi/regolamento/galactic-havoc.md
+themes: [../temi]
+theme: havoc
+trim: [6in, 9in]
+bleed: 0.125in
+credits: |
+  Testi: Roberto Bisceglie e Nicola Meynardi.
+  FAQ: Alessandro Ferrarese.
+  Con la collaborazione dei membri di Ruolatori Solitari.
+license: |
+  Quest'opera è rilasciata con licenza Creative Commons Attribuzione -
+  Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).
+  Per leggere una copia della licenza visita
+  creativecommons.org/licenses/by-sa/4.0/.
+options:
+  version: "1.0"
+  chapter_break: false

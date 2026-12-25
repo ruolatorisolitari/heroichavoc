@@ -127,6 +127,16 @@ main table.table, main .table {
 .btn-havoc { background: $giallo; color: #000000; border-color: #000000; &:hover { background: #000000; color: $giallo; border-color: $giallo; } }
 .btn-havoc-vuoto { background: transparent; color: $havoc-inchiostro; &:hover { background: $havoc-inchiostro; color: $havoc-carta; } }
 
+// ---- SRD: altri titoli in prima pagina, crediti in fondo ----
+.altri-titoli {
+  border-left: 4px solid $giallo;
+  background: $havoc-riga;
+  padding: .8rem 1.1rem;
+  margin: 1rem 0 1.8rem;
+  p { margin: 0 0 .3rem; }
+}
+.colophon { margin-top: 3rem; padding-top: .8rem; border-top: 1px solid $havoc-filo; font-size: .85rem; color: $havoc-tenue; }
+
 // ---- Vetrina ----
 .presentazione { max-width: 46rem; margin: 2rem auto; font-size: 1.1rem; }
 .apertura {

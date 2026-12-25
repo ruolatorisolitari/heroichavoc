@@ -13,16 +13,24 @@ quarto render sito     # compila in sito/_site/
 | I libri in vetrina, i link, le descrizioni | `titoli-ufficiali.yml`, `titoli-terzi.yml` |
 | I numeri di Arcane Almanac | `numeri-almanac.yml` |
 | Le copertine (480 px di larghezza, 2:3) | `assets/copertine/` |
-| Il testo dell'SRD | `../testi/regolamento/heroic-havoc.md` |
-| Come l'SRD si divide in pagine | `PAGINE` in `../strumenti/genera_srd.py`, poi `sidebar` in `_quarto.yml` |
+| Il testo dell'SRD | i sorgenti in `../testi/` |
+| Quali titoli entrano nell'SRD | `../catalogo.yml`, poi `navbar` e `sidebar` in `_quarto.yml` |
+| Come il regolamento si divide in pagine | `PAGINE` in `../strumenti/genera_srd.py`, poi `sidebar` in `_quarto.yml` |
 | Font, colori, tabelle | `assets/havoc.scss`, `assets/chiaro.scss`, `assets/scuro.scss` |
 
-Le pagine in `srd/` sono generate a ogni compilazione e non vanno in git. Il
-PDF dell'SRD è il libro impaginato con md-typst-book; in locale si crea con:
+Le pagine in `srd/` sono generate a ogni compilazione e non vanno in git.
+Oltre al regolamento, l'SRD contiene ogni supplemento, ambientazione e
+gazetteer (e ogni altro regolamento) che in `catalogo.yml` ha un sorgente in
+`testi/` e un file libro: una pagina per capitolo in `srd/<id>/`. Per un titolo nuovo servono la sua
+barra laterale e le voci di menu in `_quarto.yml` (senza la barra la
+compilazione si ferma e lo dice). Un titolo in stato `bozza` resta fuori
+dall'SRD.
+
+I PDF da scaricare sono i libri impaginati con md-typst-book; in locale si
+creano con:
 
 ```sh
-mkdir -p sito/srd
-md-typst-book build impaginazione/libri/heroic-havoc.yml -o sito/srd/heroic-havoc-srd.pdf
+python3 strumenti/genera_srd.py --pdf
 ```
 
 `.github/workflows/sito.yml` compila il sito sulle PR e lo pubblica su GitHub

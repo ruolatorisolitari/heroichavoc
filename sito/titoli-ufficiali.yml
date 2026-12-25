@@ -1,7 +1,7 @@
 # Uscite ufficiali in vetrina, nell'ordine in cui compaiono.
 # title, genere, testo; autore (se diverso da Ruolatori Solitari);
 # copertina: file in assets/copertine/ (480 px di larghezza; senza, il sito
-# ne compone una con il titolo); pdf, carta, pagina: i link dei pulsanti.
+# ne compone una con il titolo); pdf, carta, srd, pagina: i link dei pulsanti.
 - title: Heroic Havoc
   genere: Gioco di ruolo
   copertina: heroic-havoc.jpg
@@ -13,6 +13,7 @@
     gioco di ruolo senza master.
   pdf: https://ruolatorisolitari.itch.io/heroic-havoc
   carta: https://www.amazon.it/dp/B0CPP9PR12
+  srd: srd/index.html
 
 - title: Arcanastrum
   genere: Ambientazione
@@ -24,6 +25,7 @@
     preistoriche e aliene.
   pdf: https://ruolatorisolitari.itch.io/arcanastrum
   carta: https://www.amazon.it/dp/B0CP9G7YZ6
+  srd: srd/arcanastrum/index.html
 
 - title: Arcane Almanac
   genere: Zine
@@ -45,6 +47,7 @@
     confrontati con entità cosmiche.
   pdf: https://ruolatorisolitari.itch.io/galactic-havoc
   carta: https://www.amazon.it/dp/B0CXF4LCJH
+  srd: srd/galactic-havoc/index.html
 
 - title: Battlefield Havoc
   genere: Regole skirmish
@@ -56,6 +59,7 @@
     vostre narrazioni, sia in solitario che di gruppo.
   pdf: https://ruolatorisolitari.itch.io/battlefield-havoc
   carta: https://www.amazon.it/dp/B0CYW764NL
+  srd: srd/battlefield-havoc/index.html
 
 - title: Sovereign Havoc
   genere: Espansione gestionale
@@ -67,6 +71,7 @@
     avventure del tuo Eroe.
   pdf: https://ruolatorisolitari.itch.io/sovereign-havoc
   carta: https://www.amazon.it/dp/B0DJKQSJFJ
+  srd: srd/sovereign-havoc/index.html
 
 - title: La Foresta Incantata
   genere: Gazetteer
@@ -78,6 +83,7 @@
     Foreste, custodi di segreti millenari e guerrieri silenziosi.
   pdf: https://ruolatorisolitari.itch.io/la-foresta-incantata
   carta: https://www.amazon.it/dp/B0DHW88BLL
+  srd: srd/foresta-incantata/index.html
 
 - title: Le Paludi Maledette
   genere: Gazetteer
@@ -89,6 +95,7 @@
     meccanico-organici.
   pdf: https://ruolatorisolitari.itch.io/le-paludi-maledette
   carta: https://www.amazon.it/dp/B0DM897G26
+  srd: srd/paludi-maledette/index.html
 
 - title: Atomic Havoc
   genere: Gioco di ruolo

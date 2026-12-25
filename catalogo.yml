@@ -13,6 +13,14 @@ titoli:
     versione: "1.6"
     stato: da verificare
 
+  - id: galactic-havoc
+    titolo: Galactic Havoc
+    tipo: regolamento
+    sorgente: testi/regolamento/galactic-havoc.md
+    libro: galactic-havoc
+    versione: "1.0"
+    stato: pubblicato
+
   - id: sovereign-havoc
     titolo: Sovereign Havoc
     tipo: supplemento
@@ -20,6 +28,14 @@ titoli:
     libro: sovereign-havoc
     versione: "1.0"
     stato: da verificare
+
+  - id: battlefield-havoc
+    titolo: Battlefield Havoc
+    tipo: supplemento
+    sorgente: testi/supplementi/battlefield-havoc.md
+    libro: battlefield-havoc
+    versione: "1.0"
+    stato: pubblicato
 
   - id: marches-havoc
     titolo: Marches Havoc

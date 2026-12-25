@@ -13,6 +13,7 @@
     <p><%= t.testo %></p>
     <% if (t.pdf) { %><a class="btn btn-havoc" href="<%= t.pdf %>">PDF</a><% } %>
     <% if (t.carta) { %><a class="btn btn-havoc-vuoto" href="<%= t.carta %>">Cartaceo</a><% } %>
+    <% if (t.srd) { %><a class="btn btn-havoc-vuoto" href="<%= t.srd %>">Leggi online</a><% } %>
     <% if (t.pagina) { %><a class="btn btn-havoc" href="<%= t.pagina %>">Scopri la zine</a><% } %>
   </div>
 </article>
